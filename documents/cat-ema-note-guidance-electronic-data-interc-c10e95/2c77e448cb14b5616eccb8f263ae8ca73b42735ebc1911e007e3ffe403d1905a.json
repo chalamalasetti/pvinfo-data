@@ -1,0 +1,380 @@
+{
+  "schema_version": "public-document-key-info-v1",
+  "document_id": "cat-ema-note-guidance-electronic-data-interc-c10e95",
+  "metadata": {
+    "title": "Note for guidance on the electronic data interchange (EDI) of individual case safety reports (ICSRS)1 and medicinal product reports (MPRS) in pharmacovigilance during the pre-and post-authorisation ph",
+    "country": "EU",
+    "agency": "EMA",
+    "edition": "Superseded",
+    "norm": "Guidance",
+    "topic": "Guidance · PV / medicines safety",
+    "lifecycle": "Both",
+    "legal_basis": "Listed on the official EMA page 'change-management-eudravigilance-system' (EMA deep dive, 1 Dec 2026); the official text governs.",
+    "applicability": "See the official document for scope and applicability.",
+    "published_on": "",
+    "effective_on": "",
+    "source_status": "superseded"
+  },
+  "metadata_verification": "Source-register metadata; dates and legal status require human verification.",
+  "source_url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/note-guidance-electronic-data-interchange-edi-individual-case-safety-reports-icsrs1-and-medicinal-product-reports-mprs-pharmacovigilance-during-pre-and-post-authorisation-phase-european_en.pdf",
+  "original_sha256": "23830b2ea72b635dec24ba5014b48860554aa4c628b000ee17fafc7664276d56",
+  "content_kind": "pdf",
+  "parser_version": "normative-rules-v4-tables",
+  "extraction_status": "partial",
+  "candidate_count": 43,
+  "excluded_paragraphs": 0,
+  "candidate_limit_reached": true,
+  "review_status": "pending",
+  "limitations": [
+    "English rule-based extraction; no GPT or paid API.",
+    "Candidates are not approved requirements. Read the original, qualifications and exceptions.",
+    "Scans, tables, other languages and implicit obligations may be missed. Zero candidates does not establish zero requirements."
+  ],
+  "candidates": [
+    {
+      "ordinal": 1,
+      "anchor": "page-6-paragraph-14",
+      "statement": "SGML is based on the idea that documents have structural and other semantic elements that can be described without reference to how such elements should be displayed.",
+      "context": "II.30. Standard Generalized Markup Language (SGML): The Standard Generalized Markup Language (SGML) is an International Standard (ISO 8879) computer language for describing a document in terms of its content (text, image) and logical structure (chapters, paragraphs, etc.) It is a standard for how to specify a document markup language or tag set. Such a specification is itself a document type definition (DTD). SGML is not in itself a document language, but a description of how to specify one. It is a metalanguage.",
+      "fingerprint": "407c7555502e6c18b9234c216480661f82a55e2b987d63bb6cc4d8e3f7ca353f",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 2,
+      "anchor": "page-8-paragraph-2",
+      "statement": "III. Processing and Acknowledgement of Receipt of Safety Messages and Medicinal Product Repo rt Messages III.1. Processing and Acknowledgement of Receipt of Safety Messages The process flow is described in the flowchart in Annex 1, which should be read in association with this chapter.",
+      "context": "For routine electronic reporting a Safety Message including one or several ICSRs is sent by the Report Sender in internationally (ICH) agreed electronic format through an electronic Gateway to the Report Receiver, which for the purpose of this guideline is an EDI Partner as defined in chapter II. The electronic Gateway of the Report Sender encrypts the message and dispatches it through the Internet.",
+      "fingerprint": "e10bfa7076bee16b4854e1e6f85061c20bc73a9b38f09723aa4be90b9addd154",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 3,
+      "anchor": "page-8-paragraph-6",
+      "statement": "A Safety Message is successfully recognised and validated when: a) The Sender and the Receiver could be correctly identified in the Safety Message i.e. both the Sender and the Receiver must be a registered EDI Partner of the EudraVigilance Gateway, b) The Safety Message is well–formed i.e. a valid XML file, c) The Safety Message is in accordance with the ICH ICSR Document Type Definition (DTD) in the latest version as adopted at Community level (Annex 4) i.e. the message instances, which define each element of the ICSR being transmitted and reflect how the various data elements are related to each other, are correct, d) The Safety Message and the Safety Reports are in full compliance with the business rules adopted at Community level (Annex 4).",
+      "context": "In the Report Receiver’s locally established pharmacovigilance system the arriving Safety Message is processed following the Acknowledgement of Receipt procedure and a corresponding Acknowledgement Message (ICSRACK) is returned by the Report Receiver to the Report Sender. The ICSRACK will be transmitted from the Report Receiver’s Gateway to the Report Sender’s Gateway, which thereupon automatically returns a MDN upon receipt of the Acknowledgement Message. In the following this MDN will be referred to as ICSRACK-MDN. The EudraVigilance Gateway will reject Safety Messages automatically, if they are not in accordance with point a), b) and c). As a result, it is the sole responsibility of the Sender to ensure that the above criteria are fully met so that the Safety Message can be recognised successfully by the EudraVigilance Gateway.",
+      "fingerprint": "a421a71570d02317aa8a1d3f078423dd3a22eaab0ab38f8eae32a458bb4743ac",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 4,
+      "anchor": "page-9-paragraph-4",
+      "statement": "The sender of a message that has been rejected by the EudraVigilance Gateway in part or in total has the obligation to resubmit corrected versions immediately within the reporting timelines as defined in Community legislation, so that the message can be accepted in the locally established pharmacovigilance system of the Receiver. In validated and tested systems and after passing a production pilot testing this case should be a rare exception.",
+      "context": "In this procedure the Receiver verifies the semantics, syntax, format and content both on the message and the report level. The Acknowledgment Message, as defined in the frame of the ICH E2B(M) and M2 Expert Working Group is generated which indicates acceptance or rejection. A rejection in the Acknowledgement of Receipt procedure resulting in an acknowledgement code 02 or 03 does not constitute regulatory compliance. The detailed steps in the Acknowledgement of Receipt procedure are as follows:",
+      "fingerprint": "677ea0e5fb99d9b8c4b570ef01dcfd97545dfef7bae270cfefda648ab81bc91c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 5,
+      "anchor": "page-9-paragraph-13",
+      "statement": "An ICSR must be acknowledged by the Report Receiver with the ICSR acknowledgement code 01 when it is in full compliance with the ICH and Community guidance documents referred to in Annex",
+      "context": "ICSR code 02: ICSR not loaded into the Report Receiver’s locally established pharmacovigilance system. 4. Thereupon it will be loaded into the Report Receiver’s locally established pharmacovigilance system.",
+      "fingerprint": "930ecafce4dcf81cfe793390efea9849238065aa4aa780741358029fbfad97f7",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 6,
+      "anchor": "page-10-paragraph-2",
+      "statement": "In case the validation status of one or more ICSRs within one Safety Message is assigned the ICSR acknowledgement code 02, resulting in the transmission acknowledgement ACK code 02 i.e. ICSR error, not all ICSRs loaded into the Report Receiver’s locally established pharmacovigilance database, the Report Sender must retransmit, upon receipt of the Acknowledgement Message, immediately a corrected version of the affected ICSRs electronically, if the validation rules according to the technical documentation (referred to in Annex 4) are not met.",
+      "context": "If, following the receipt of the Acknowledgement Message, the transmission acknowledgement code is 03 in accordance with the relevant ICH standards and Community guidance documents as referred to in Annex 4, the entire corrected Safety Message needs to be immediately retransmitted electronically. Safety Messages with the transmission acknowledgement code 03 are not regarded as valid for reporting compliance purposes.",
+      "fingerprint": "5a3ee92a277d2fb7ca03e94e8f3392366fdf6633a9925a2fdcdbf6e39c5a8588",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 7,
+      "anchor": "page-10-paragraph-3",
+      "statement": "If, following the receipt of the Acknowledgement Message, the transmission acknowledgement code is 03 in accordance with the relevant ICH standards and Community guidance documents as referred to in Annex 4, the entire corrected Safety Message needs to be immediately retransmitted electronically. Safety Messages with the transmission acknowledgement code 03 are not regarded as valid for reporting compliance purposes.",
+      "context": "In case the validation status of one or more ICSRs within one Safety Message is assigned the ICSR acknowledgement code 02, resulting in the transmission acknowledgement ACK code 02 i.e. ICSR error, not all ICSRs loaded into the Report Receiver’s locally established pharmacovigilance database, the Report Sender must retransmit, upon receipt of the Acknowledgement Message, immediately a corrected version of the affected ICSRs electronically, if the validation rules according to the technical documentation (referred to in Annex 4) are not met. The Acknowledgement Message is sent by the Report Receiver of a Safety Message to the Report Sender of the Safety Message. At the Gateway level, an ICSRACK-MDN will be returned to the Sender of the Acknowledgement Message.",
+      "fingerprint": "296223e32c553042b2eb3b8b700c715a2252ee95f68c5b94b7164de80f62d21b",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 8,
+      "anchor": "page-10-paragraph-6",
+      "statement": "From a conceptual point of view the following principles apply: - The Report Receiver of a Safety Message, that requires an acknowledgement, shall not act upon the content of the Safety Message until such an ICSRACK is sent by the Report Receiver and successfully received by the Report Sender. If a Safety Message is entirely rejected (transmission acknowledgement code 03) by the Report Receiver, the Report Receiver of the Safety Message shall not act upon the content of the Safety Message until a corrected version is received and successfully acknowledged with an acknowledgement code 01.",
+      "context": "The date of the ICSRACK-MDN will serve as the official receipt date of the transmission of the Acknowledgement Message by the EudraVigilance Gateway. - If a Safety Message contains ICSR errors leading to a transmission acknowledgement code 02, the Report Receiver of the Safety Message shall not act upon the ICSRs with the ICSR acknowledgement code 02 of this Safety Message until a corrected version of the ICSR(s) with the ICSR acknowledgement code 02 is received and successfully acknowledged with an ICSR acknowledgement code 01.",
+      "fingerprint": "3c4e45bdbfaade454a451ae9fc92cc74c382f9c5dd449e8a9250c797c866fc18",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 9,
+      "anchor": "page-10-paragraph-7",
+      "statement": "- If a Safety Message contains ICSR errors leading to a transmission acknowledgement code 02, the Report Receiver of the Safety Message shall not act upon the ICSRs with the ICSR acknowledgement code 02 of this Safety Message until a corrected version of the ICSR(s) with the ICSR acknowledgement code 02 is received and successfully acknowledged with an ICSR acknowledgement code 01.",
+      "context": "From a conceptual point of view the following principles apply: - The Report Receiver of a Safety Message, that requires an acknowledgement, shall not act upon the content of the Safety Message until such an ICSRACK is sent by the Report Receiver and successfully received by the Report Sender. If a Safety Message is entirely rejected (transmission acknowledgement code 03) by the Report Receiver, the Report Receiver of the Safety Message shall not act upon the content of the Safety Message until a corrected version is received and successfully acknowledged with an acknowledgement code 01. However, if a rejected ICSR(s) within a Safety Message contains important safety information, which raises public health concerns, the Report Receiver in liaison with the Report Sender may act upon this ICSR(s).",
+      "fingerprint": "3638d495b1d1f4126d2b539fbfdeb25dd543a2818afa9385d9c63f22820e9464",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 10,
+      "anchor": "page-11-paragraph-5",
+      "statement": "If for technical reasons the Report Receiver does not return an MDN (being either an ICSR-MDN or an ICSRACK-MDN), alternative reporting measures may need to be taken by the Report Sender to maintain the compliance to reporting timelines as defined in Community legislation (please refer to chapter IV).",
+      "context": "The second, acknowledgement, is the Acknowledgement Message, which summarises the outcome of the Safety Message and ICSR validation by the Report Receiver. III.2. Processing and Acknowledgement of Receipt of Medicinal Product Report Messages The process flow is described in the flowchart in Annex 2, which should be read in association with this chapter.",
+      "fingerprint": "1b739cdbf907c7fafe1fba4949213314b2a2d5648b1b3981a9151f613dde4767",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 11,
+      "anchor": "page-11-paragraph-6",
+      "statement": "III.2. Processing and Acknowledgement of Receipt of Medicinal Product Report Messages The process flow is described in the flowchart in Annex 2, which should be read in association with this chapter.",
+      "context": "If for technical reasons the Report Receiver does not return an MDN (being either an ICSR-MDN or an ICSRACK-MDN), alternative reporting measures may need to be taken by the Report Sender to maintain the compliance to reporting timelines as defined in Community legislation (please refer to chapter IV). For routine electronic reporting a Medicinal Product Message including one or several Medicinal Product Reports is sent by the Report Sender in accordance with the agreed electronic format (Annex",
+      "fingerprint": "67dcc7e701dd1f1240ae5d24e7b43d02b21fce82720e472bcddc25509ea78234",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 12,
+      "anchor": "page-11-paragraph-10",
+      "statement": "A Medicinal Product Report Message is successfully recognised and validated when a) The Sender and the Receiver could be correctly identified in the Medicinal Product Report Message i.e. both the Sender and the Receiver must be a registered EDI Partner of the EudraVigilance Gateway,",
+      "context": "In the EudraVigilance DBMS the arriving Medicinal Product Report Message is processed following the Acknowledgement of Receipt procedure and a corresponding Acknowledgement Message (MPR- ACK) is returned by the Report Receiver to the Report Sender. The MPR-ACK will be transmitted from the Report Receiver’s Gateway (the EudraVigilance Gateway) to the Report Sender’s Gateway, which thereupon automatically returns a MDN upon receipt of the Acknowledgement Message. In the following this MDN will be referred to as MPR-MDN.",
+      "fingerprint": "d293da71015269dbac262a4e4988e1d9d6a78d14cdfd8308867870305b68a1d2",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 13,
+      "anchor": "page-13-paragraph-2",
+      "statement": "IV. Responsibility in Case of Communication Failure IV.1. Mechanical, programme, electronic or communication failure at the Report Sender side IV.1.1 Failure of Safety Message generation In case of any mechanical, programme, electronic or communication failure, which prevents an EDI Partner from physically generating a Safety Message to another EDI Partner, a paper report in an internationally acknowledged format (e.g. CIOMS 1) should be sent instead. The date of the Report Sender’s record of sending the paper report will be sufficient to prove regulatory compliance in an inspection of the Report Sender. The paper report will not be processed within the EDI Partner’s locally established pharmacovigilance system but only stored for compliance purposes. Therefore, once the mechanical, programme, electronic or communication failure has been restored by the Report Sender, the Report Sender will retransmit electronically the Safety Message(s) containing the same versions of the ICSRs in full compliance with the content and the format as specified by the documents listed in Annex 4 to the intended EDI Partner(s) for processing and uploading into the locally established pharmacovigilance system. In the electronically retransmitted ICSRs the ICH E2B(M) section A.1.11 ‘Other case identifiers in previous transmissions’ must be completed with all the identifiers used on the paper report.",
+      "context": "Upon receipt of the electronic version of the Safety Message the Report Receiver will return the corresponding ICSR MDN and Acknowledgement Message via the Report Receiver’s Gateway.",
+      "fingerprint": "01b937b30e0a50400053c1d4c9c21a2c602a4c8cbb3be8bedaa73f74dad574f6",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 14,
+      "anchor": "page-13-paragraph-5",
+      "statement": "The Report Receiver’s local administrator should be notified and paper report(s) in an internationally acknowledged format (e.g. CIOMS 1) should be transmitted. Electronic retransmission of the affected Safety Message(s) needs to occur after the correction of the problem. In the electronically retransmitted ICSRs the ICH E2B(M) section A.1.11 ‘Other case identifiers in previous transmissions’ must be completed with all the identifiers used on the paper report.",
+      "context": "This scenario also applies when a Safety Message can be physically generated and transmitted but the Safety Message is acknowledged with a transmission acknowledgement code 02 or 03 and the correction of the error is not feasible to meet the reporting compliance time frame as defined in Community legislation (e.g. error is caused by a software problem that needs more time to resolve). The paper report(s) transmitted in an internationally acknowledged format (e.g. CIOMS 1) should be clearly marked with ‘FAILURE OF ELECTRONIC SAFETY MESSAGE GENERATION AT SENDER’S SIDE’.",
+      "fingerprint": "c08ac39c41e83ac2b6219d531b4d46eb912c8cbe25be3300a2ad1ea08e8a2445",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 15,
+      "anchor": "page-13-paragraph-6",
+      "statement": "The paper report(s) transmitted in an internationally acknowledged format (e.g. CIOMS 1) should be clearly marked with ‘FAILURE OF ELECTRONIC SAFETY MESSAGE GENERATION AT SENDER’S SIDE’.",
+      "context": "The Report Receiver’s local administrator should be notified and paper report(s) in an internationally acknowledged format (e.g. CIOMS 1) should be transmitted. Electronic retransmission of the affected Safety Message(s) needs to occur after the correction of the problem. In the electronically retransmitted ICSRs the ICH E2B(M) section A.1.11 ‘Other case identifiers in previous transmissions’ must be completed with all the identifiers used on the paper report.",
+      "fingerprint": "f935b53cb4ce51e46b0b23d82255cc64c720b15df08a13dc46b4cee2c6146aac",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 16,
+      "anchor": "page-14-paragraph-3",
+      "statement": "IV.1.3 Failure of message transmission on the Gateway level In case of a prolonged communication failure on the Report Sender side for successfully generated Safety Message(s), these can be via physical media following the EWG M2 Recommendation to the ICH Steering Committee for the Electronic Standards for the Transfer of Regulatory Information (ESTRI) Physical Media - Recommendation 2.1 and 2.2. Before initiating this procedure the Report Receiver’s local administrator should be contacted. The Acknowledgement Messages will be returned on physical media. Since no ICSR-MDN will be generated in this process, the date of the Report Sender’s record of sending the paper report will be sufficient to prove regulatory compliance in an inspection of the Report Sender.",
+      "context": "IV.1.2 Failure of Medicinal Product Message generation In case of any mechanical, programme, electronic or communication failure, which prevents an EDI Partner from physically generating a Medicinal Product Report Message to the Report Receiver (EMEA), EVWEB or the EudraVigilance Access Simple Database (EVSDB) can be used by the Report Sender to create a Medicinal Product Report Message. Upon receipt of the electronic version of the Medicinal Product Report Message the Report Receiver will return the corresponding MPR- MDN and Acknowledgement Message via the Report Receiver’s Gateway. IV.2. Mechanical or communication failure at the EudraVigilance Gateway and/or Database Management System (DBMS) at the level of the EMEA IV.2.1 Failure of message receipt on the Gateway level In the event of a prolonged non-availability of the EudraVigilance Gateway, as confirmed by the EMEA, the Report Se",
+      "fingerprint": "d677e095894cbf2c594aa35be635b21e942c996011d427f126833a4a00714fc3",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 17,
+      "anchor": "page-14-paragraph-4",
+      "statement": "IV.2. Mechanical or communication failure at the EudraVigilance Gateway and/or Database Management System (DBMS) at the level of the EMEA IV.2.1 Failure of message receipt on the Gateway level In the event of a prolonged non-availability of the EudraVigilance Gateway, as confirmed by the EMEA, the Report Sender should send the - Safety Messages to the Report Receiver(s) via physical media following the EWG M2 Recommendation to the ICH Steering Committee for the Electronic Standards for the Transfer of Regulatory Information (ESTRI) Physical Media - Recommendation 2.1 and",
+      "context": "IV.1.3 Failure of message transmission on the Gateway level In case of a prolonged communication failure on the Report Sender side for successfully generated Safety Message(s), these can be via physical media following the EWG M2 Recommendation to the ICH Steering Committee for the Electronic Standards for the Transfer of Regulatory Information (ESTRI) Physical Media - Recommendation 2.1 and 2.2. Before initiating this procedure the Report Receiver’s local administrator should be contacted. The Acknowledgement Messages will be returned on physical media. Since no ICSR-MDN will be generated in this process, the date of the Report Sender’s record of sending the paper report will be sufficient to prove regulatory compliance in an inspection of the Report Sender. 2.2. - Medicinal Product Report Messages to the Report Receiver (EMEA) via physical media following the EWG M2 Recommendation to t",
+      "fingerprint": "e2900e637078cd4a006c496ff72a89b7449ec8cb65bda5f672184e64a3ba7d50",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 18,
+      "anchor": "page-14-paragraph-6",
+      "statement": "Before starting the alternative transmission process, the steps indicated below should be followed:",
+      "context": "2.2. - Medicinal Product Report Messages to the Report Receiver (EMEA) via physical media following the EWG M2 Recommendation to the ICH Steering Committee for the Electronic Standards for the Transfer of Regulatory Information (ESTRI) Physical Media - Recommendation 2.1 and 2.2.  E-mail as Document Transport Choice to the EudraVigilance Gateway If the Report Sender is using e-mail as the transport protocol and has not received an MDN for a sent Safety or Acknowledgement Message in over six hours and no rejected Safety or Acknowledgement Message arrived at the Report Sender’s Gateway, then there is a possibility that there is a mechanical, programme, electronic or communication failure at the EudraVigilance Gateway at the EMEA. In this case the Sender should contact immediately the EudraVigilance Gateway administrator at the EMEA.",
+      "fingerprint": "0c73077ec121d1382f6cfa9eed1e01edb29defc5e2001053b054661cb1165510",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 19,
+      "anchor": "page-14-paragraph-7",
+      "statement": " E-mail as Document Transport Choice to the EudraVigilance Gateway If the Report Sender is using e-mail as the transport protocol and has not received an MDN for a sent Safety or Acknowledgement Message in over six hours and no rejected Safety or Acknowledgement Message arrived at the Report Sender’s Gateway, then there is a possibility that there is a mechanical, programme, electronic or communication failure at the EudraVigilance Gateway at the EMEA. In this case the Sender should contact immediately the EudraVigilance Gateway administrator at the EMEA.",
+      "context": "Before starting the alternative transmission process, the steps indicated below should be followed:",
+      "fingerprint": "777b39f08c3328f779eddf8c55fab1856029e37e16e7a4157b44b8e8e4dbde3e",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 20,
+      "anchor": "page-16-paragraph-2",
+      "statement": "IV.3. Mechanical, programme, electronic or communication failure at the Report Receiver’s side In case of any mechanical, programme, electronic or communication failure, which prevents an EDI Partner from receiving any Safety or Acknowledgement Message, the Report Receiver should inform potential Report Sender(s) thereof immediately. In this case the following alternative transmission processes should be used between the Report Sender(s) and the Report Receiver until the services are restored to normal by the Receiver:",
+      "context": " The Report Sender(s) should submit to the Report Receiver a paper report in an internationally acknowledged format (e.g. CIOMS 1). The date of the Report Sender’s record of sending the paper report will be sufficient to prove regulatory compliance in an inspection of the Report Sender. The paper report(s) transmitted in an internationally acknowledged format (e.g.",
+      "fingerprint": "d5329c0f67b152052e554630998e3442445590b7ff554fc87a9b61ce65f59157",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 21,
+      "anchor": "page-16-paragraph-3",
+      "statement": " The Report Sender(s) should submit to the Report Receiver a paper report in an internationally acknowledged format (e.g. CIOMS 1). The date of the Report Sender’s record of sending the paper report will be sufficient to prove regulatory compliance in an inspection of the Report Sender. The paper report(s) transmitted in an internationally acknowledged format (e.g.",
+      "context": "IV.3. Mechanical, programme, electronic or communication failure at the Report Receiver’s side In case of any mechanical, programme, electronic or communication failure, which prevents an EDI Partner from receiving any Safety or Acknowledgement Message, the Report Receiver should inform potential Report Sender(s) thereof immediately. In this case the following alternative transmission processes should be used between the Report Sender(s) and the Report Receiver until the services are restored to normal by the Receiver: CIOMS 1) should be clearly marked with ‘FAILURE OF ELECTRONIC SAFETY MESSAGE GENERATION AT RECEIVER’S SIDE’. The paper report will not be processed within the EDI Partner’s locally established pharmacovigilance system but only stored for compliance purposes.",
+      "fingerprint": "bc82a192a17897e74771538c8f8e01b6ddd7482c403603015cd25ff6e8fd868e",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 22,
+      "anchor": "page-16-paragraph-4",
+      "statement": "CIOMS 1) should be clearly marked with ‘FAILURE OF ELECTRONIC SAFETY MESSAGE GENERATION AT RECEIVER’S SIDE’. The paper report will not be processed within the EDI Partner’s locally established pharmacovigilance system but only stored for compliance purposes.",
+      "context": " The Report Sender(s) should submit to the Report Receiver a paper report in an internationally acknowledged format (e.g. CIOMS 1). The date of the Report Sender’s record of sending the paper report will be sufficient to prove regulatory compliance in an inspection of the Report Sender. The paper report(s) transmitted in an internationally acknowledged format (e.g.  The Report Sender(s) should submit to the Report Receiver the identical data set on physical media following the EWG M2 Recommendation to the ICH Steering Committee for the Electronic Standards for the Transfer of Regulatory Information (ESTRI) Physical Media - Recommendation 2.1 and 2.2 allowing the Report Receiver to load the transmitted data into the local system once the services are restored to normal.",
+      "fingerprint": "aed1ccf870d446dfc175d5e55a757edcba5171586e382f21f4ed1654325a5c82",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 23,
+      "anchor": "page-16-paragraph-5",
+      "statement": " The Report Sender(s) should submit to the Report Receiver the identical data set on physical media following the EWG M2 Recommendation to the ICH Steering Committee for the Electronic Standards for the Transfer of Regulatory Information (ESTRI) Physical Media - Recommendation 2.1 and 2.2 allowing the Report Receiver to load the transmitted data into the local system once the services are restored to normal.",
+      "context": "CIOMS 1) should be clearly marked with ‘FAILURE OF ELECTRONIC SAFETY MESSAGE GENERATION AT RECEIVER’S SIDE’. The paper report will not be processed within the EDI Partner’s locally established pharmacovigilance system but only stored for compliance purposes. The Report Receiver will inform the Report Sender(s) immediately when the communication failure has been resolved and the regular EDI process can be established again.",
+      "fingerprint": "93c2d5ccd681d2c7e5f8cedfb4f4190920bedd282965107c1540df91383160d6",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 24,
+      "anchor": "page-17-paragraph-2",
+      "statement": "V. Security of Safety and Acknowledgement Messages To facilitate the secure transmission of Safety and Acknowledgement Messages over the Internet, each party implements and maintains security procedures and measures in order to ensure the protection of Safety and Acknowledgement Messages against the risks of unauthorised access, disclosure, alteration, delay, destruction or loss, ensuring the verification of integrity, the non-repudiation of origin and receipt and ensuring the confidentiality of the Safety and Acknowledgement Message. This includes the installation and operation of applications that allow for the successful transmission and receipt of encrypted and digitally signed Safety and Acknowledgement Messages via the EudraVigilance Gateway, or the use of service providers for this purpose. This software or service necessary to create, transmit, receive, translate, record and store Safety, Acknowledgement and MDN messages must be in full compliance with the documents listed in Annex 4.",
+      "context": "The EudraVigilance Gateway uses a combination of public/private key encryption, which is also known as asymmetric encryption and symmetric key encryption. It follows the widely adopted S/MIME standard for securing messages. The EudraVigilance Gateway supports RC2, RC4, DES (Data Encryption Standard) and Triple DES encryption algorithms. Only X.509 certificates are accepted.",
+      "fingerprint": "d7d8b15150779021664af43b15d3be658e95564c6b69d493015ec1e5a3294760",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 25,
+      "anchor": "page-17-paragraph-8",
+      "statement": "Before encrypted and signed Safety and Acknowledgement Messages can be exchanged each party must obtain the other’s public key. This will be done after each party has created it’s Gateway profile. Each party generates a self-signed certificate or obtains one from a certification authority. Either way, the process must result in the creation of a public/private key pair for each party. The private half of this key always remains with the party, the public half is provided to the other party.",
+      "context": "------------------------------------------------------------------- Symmetric algorithm for document encryption - Triple DES 168 bits ------------------------------------------------------------------- Asymmetric algorithm for authentication - RSA 1024 or 2048 bits ------------------------------------------------------------------ Dual keys will also be supported.",
+      "fingerprint": "604e78823d731fc218ed6dcc394071fe5245554f08cc25449efe8570ff67699e",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 26,
+      "anchor": "page-18-paragraph-2",
+      "statement": "In order for each party to be connected to the EudraVigilance Gateway, profile information must be exchanged between the EDI Partner and the EMEA. The following items are required for the proper creation of the EDI Partner’s profile on the EudraVigilance Gateway:",
+      "context": "- Company Name - Complete Address (Street, City, State, Post Code, Country) - Gateway Contact Name - Gateway Contact E-Mail Address - Gateway Contact Phone Number - Gateway E-Mail Address for receiving transmissions The corresponding EMEA-EudraVigilance information is supplied to the EDI Partner.",
+      "fingerprint": "e3e46462db1435c2ad2e99a98c72327eafcd23fa49fb867168e54ac7d5abad01",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 27,
+      "anchor": "page-18-paragraph-3",
+      "statement": "- Company Name - Complete Address (Street, City, State, Post Code, Country) - Gateway Contact Name - Gateway Contact E-Mail Address - Gateway Contact Phone Number - Gateway E-Mail Address for receiving transmissions The corresponding EMEA-EudraVigilance information is supplied to the EDI Partner.",
+      "context": "List governed by page-18-paragraph-2: In order for each party to be connected to the EudraVigilance Gateway, profile information must be exchanged between the EDI Partner and the EMEA. The following items are required for the proper creation of the EDI Partner’s profile on the EudraVigilance Gateway: There are 2 different scenarios for this exchange of information. - Gateway self-registration if using a product supporting such functions - Manual exchange of the above information via E-Mail with the addition of the EDI Partner’s public encryption certificate A new certificate must be generated or obtained by each party when - It becomes evident or it is suspected that a certificate has been compromised - A certificate needs to be replaced because it expires - The encryption key is changed at planned intervals If the use of the above security procedures and measures result in the rejection",
+      "fingerprint": "a4df55a43cfdc47891b64ccd6da2e9c0635b47cb6cfa4a2a288ceca05fd84e37",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 28,
+      "anchor": "page-18-paragraph-4",
+      "statement": "There are 2 different scenarios for this exchange of information. - Gateway self-registration if using a product supporting such functions - Manual exchange of the above information via E-Mail with the addition of the EDI Partner’s public encryption certificate A new certificate must be generated or obtained by each party when - It becomes evident or it is suspected that a certificate has been compromised - A certificate needs to be replaced because it expires - The encryption key is changed at planned intervals If the use of the above security procedures and measures result in the rejection of, or in the detection of an error in, a Safety or Acknowledgement Message(s) transmission, the Receiver shall inform the Sender thereof, within two business days. The Sender must initiate an alternative recovery procedure following the instructions of the EMEA and resubmit the Safety or Acknowledgement Message(s) until successful completion of this process as outlined in chapter III of this guideline.",
+      "context": "- Company Name - Complete Address (Street, City, State, Post Code, Country) - Gateway Contact Name - Gateway Contact E-Mail Address - Gateway Contact Phone Number - Gateway E-Mail Address for receiving transmissions The corresponding EMEA-EudraVigilance information is supplied to the EDI Partner.",
+      "fingerprint": "c4d09454aff49c2c31704acb03d2ca67341cc12d2e6e91049f06b5583e88089d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 29,
+      "anchor": "page-19-paragraph-2",
+      "statement": "VI. Recording and storage of Safety and Acknowl edgement Messages and Confidentiality and Protection of Data All Safety and Acknowledgement Messages must be stored and treated in the same way as other medical documents with appropriate respect for confidentiality. The EDI Message being a Safety or Acknowledgement Message, sent or received should, for the security of the Transaction, be stored completely and in a chronological order, in a secure way and without alteration.",
+      "context": "The data transferred using EDI shall be stored in the format in which it has been sent or in the format in which it has been received. This format has been provided as it is the only format of the data, which can be considered as the originally received and will constitute, if necessary evidence of the EDI Message being a Safety or Acknowledgment Message as it has been sent or received, before any alteration of the message has happened.",
+      "fingerprint": "00953b8121b6ead39c12c696e85d5d17deb08699e70d3f8b33d0d469d6b25659",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 30,
+      "anchor": "page-19-paragraph-3",
+      "statement": "The data transferred using EDI shall be stored in the format in which it has been sent or in the format in which it has been received. This format has been provided as it is the only format of the data, which can be considered as the originally received and will constitute, if necessary evidence of the EDI Message being a Safety or Acknowledgment Message as it has been sent or received, before any alteration of the message has happened.",
+      "context": "VI. Recording and storage of Safety and Acknowl edgement Messages and Confidentiality and Protection of Data All Safety and Acknowledgement Messages must be stored and treated in the same way as other medical documents with appropriate respect for confidentiality. The EDI Message being a Safety or Acknowledgement Message, sent or received should, for the security of the Transaction, be stored completely and in a chronological order, in a secure way and without alteration. Following final processing, data should be stored by the Receiver in a dedicated pharmacovigilance information system and data storage should ensure on-line accessibility at all reasonable times. The readability of, and the possibility to print out the messages are criteria that should be complied with.",
+      "fingerprint": "3ea8e318aa52f27340d6ccfa5f072f203532c85d6ed3de2b5fc42ec6a4140d56",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 31,
+      "anchor": "page-19-paragraph-4",
+      "statement": "Following final processing, data should be stored by the Receiver in a dedicated pharmacovigilance information system and data storage should ensure on-line accessibility at all reasonable times. The readability of, and the possibility to print out the messages are criteria that should be complied with.",
+      "context": "The data transferred using EDI shall be stored in the format in which it has been sent or in the format in which it has been received. This format has been provided as it is the only format of the data, which can be considered as the originally received and will constitute, if necessary evidence of the EDI Message being a Safety or Acknowledgment Message as it has been sent or received, before any alteration of the message has happened. To ensure that readability is maintained, any material, software or any other operational equipment which may be required to access the data and read it, should be retained by the parties, even in the case where updating of systems have occurred. The parties may wish or need, in such cases, to keep the availability of such equipment without retaining it themselves. Such possibility should only be relied on after verification of national/Community legislat",
+      "fingerprint": "03b202809b5b6e3bf0fa52175e846f7cb371dceffe0c7a3d01a60c2358cdc8c3",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 32,
+      "anchor": "page-19-paragraph-5",
+      "statement": "To ensure that readability is maintained, any material, software or any other operational equipment which may be required to access the data and read it, should be retained by the parties, even in the case where updating of systems have occurred. The parties may wish or need, in such cases, to keep the availability of such equipment without retaining it themselves. Such possibility should only be relied on after verification of national/Community legislation requirements. For the purposes of proof and to ensure the readability and reproduction of the EDI message being either a safety or an acknowledgement message, the relevant software should be also maintained accessible.",
+      "context": "Following final processing, data should be stored by the Receiver in a dedicated pharmacovigilance information system and data storage should ensure on-line accessibility at all reasonable times. The readability of, and the possibility to print out the messages are criteria that should be complied with. Conformity of stored data with the initial ICSR, if not received electronically, should be ensured by a quality control procedure, which provides for validation against the original data.",
+      "fingerprint": "f5dad55e811991f697025e3ea0cc678c89c1d0c9fc45d70ae55bd5e501ba8788",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 33,
+      "anchor": "page-19-paragraph-6",
+      "statement": "Conformity of stored data with the initial ICSR, if not received electronically, should be ensured by a quality control procedure, which provides for validation against the original data.",
+      "context": "To ensure that readability is maintained, any material, software or any other operational equipment which may be required to access the data and read it, should be retained by the parties, even in the case where updating of systems have occurred. The parties may wish or need, in such cases, to keep the availability of such equipment without retaining it themselves. Such possibility should only be relied on after verification of national/Community legislation requirements. For the purposes of proof and to ensure the readability and reproduction of the EDI message being either a safety or an acknowledgement message, the relevant software should be also maintained accessible. Storage should ensure traceability (audit trail) of all data entered or modified, including dates and sources of received data, dates and destinations of transmitted data.",
+      "fingerprint": "23252e32b9c518e3fb4c59ed9d7a3714b9cb0988b96e412689814cc50905d690",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 34,
+      "anchor": "page-19-paragraph-7",
+      "statement": "Storage should ensure traceability (audit trail) of all data entered or modified, including dates and sources of received data, dates and destinations of transmitted data.",
+      "context": "Conformity of stored data with the initial ICSR, if not received electronically, should be ensured by a quality control procedure, which provides for validation against the original data. All Safety and Acknowledgement Messages sent through the EudraVigilance Gateway will be saved for perpetuity in their original form by the EMEA. Incoming Safety and Acknowledgement Messages will be saved in their encrypted and signed format as they were received from the Sender. Outgoing documents will be saved in their original clear text format.",
+      "fingerprint": "f53822d987822274ece2490e186d866f375d67ab9a65f792bbe39086ea78edb8",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 35,
+      "anchor": "page-19-paragraph-9",
+      "statement": "Each party shall safeguard electronic data from tampering and unauthorised disclosure to ensure, at a minimum, the same level of protection as required for their paper equivalents.",
+      "context": "All Safety and Acknowledgement Messages sent through the EudraVigilance Gateway will be saved for perpetuity in their original form by the EMEA. Incoming Safety and Acknowledgement Messages will be saved in their encrypted and signed format as they were received from the Sender. Outgoing documents will be saved in their original clear text format. This protection must be extended beyond the Transactions to any files or databases that contain information conveyed via EDI. Each party must ensure and provide the security to maintain the confidentiality of the information. When applicable, both parties must also maintain the confidentiality of passwords and other codes required for accessing this information.",
+      "fingerprint": "e33eb1f334c2555c1f6920f8bf58f001fe506eddebf3998b62ee151500176eb1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 36,
+      "anchor": "page-19-paragraph-10",
+      "statement": "This protection must be extended beyond the Transactions to any files or databases that contain information conveyed via EDI. Each party must ensure and provide the security to maintain the confidentiality of the information. When applicable, both parties must also maintain the confidentiality of passwords and other codes required for accessing this information.",
+      "context": "Each party shall safeguard electronic data from tampering and unauthorised disclosure to ensure, at a minimum, the same level of protection as required for their paper equivalents. It is the responsibility of each party to maintain their own archive of individual Transactions in a format acceptable to themselves.",
+      "fingerprint": "ba4f383694b06edde27456496d065f4c8b47f4f716d8bb73bc4fd20ff6f69dfd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 37,
+      "anchor": "page-20-paragraph-2",
+      "statement": "Furthermore, any services performed by any intermediary in respect of such confidential information shall likewise be subject to the same degree of confidentiality.",
+      "context": "Directive 95/46/EC of the European Parliament and of the Council of 24 October 1995 on the protection of individuals with regard to the processing of personal data and on the free movement of such data (Official Journal L 281, 23/11/1995 P. 0031 – 0050) applies accordingly.",
+      "fingerprint": "9c13cb2d8cc5db125ca36214062b26f8891c73dddbe103a98764b46ae75bb6bd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 38,
+      "anchor": "page-21-paragraph-3",
+      "statement": "The Sender’s EDI system must comply with the following standards for the EudraVigilance Gateway certification:",
+      "context": "VII. Technical, organizational and procedural specifications and requirements to operate EDI VII.1. Technical Specifications This chapter describes the computer software and communications standards used by the EudraVigilance Gateway. Senders will be required to adopt hardware, software and data communications configurations to meet these standards, which are based on the recommendations of ICH. - S/MIME compatible email system using POP/SMTP, direct connection via HTTP(s) or FTP - Support for digitally signed MDN’s - X.509 digital certificate support - EDIINT/AS1 compliance certification or AS2 interoperability - Direct transmittal of XML documents The EMEA does not mandate any particular product for the EDI communication. If the Sender’s product adheres to the above standards and is fully interoperable with the EudraVigilance Gateway, then the Sender will receive certification from the",
+      "fingerprint": "cedcf79a8dc670ed772933f4c8efde2313089351b615a13699e470c6c2e59aac",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 39,
+      "anchor": "page-21-paragraph-4",
+      "statement": "- S/MIME compatible email system using POP/SMTP, direct connection via HTTP(s) or FTP - Support for digitally signed MDN’s - X.509 digital certificate support - EDIINT/AS1 compliance certification or AS2 interoperability - Direct transmittal of XML documents The EMEA does not mandate any particular product for the EDI communication. If the Sender’s product adheres to the above standards and is fully interoperable with the EudraVigilance Gateway, then the Sender will receive certification from the EMEA to use it. It is the direct responsibility of the Sender to conform to the EudraVigilance Gateway, as the EudraVigilance Gateway is a certified interoperable product.",
+      "context": "List governed by page-21-paragraph-3: The Sender’s EDI system must comply with the following standards for the EudraVigilance Gateway certification: Communications via the Sender’s and the Receiver’s Gateway will take place over the Internet. The parties must comply with the full set of the ICH endorsed security standards.",
+      "fingerprint": "00fc5ee93bdcb87e1df92aa29d2076df8f605a35583e9e79e5cd95a46d45107a",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 40,
+      "anchor": "page-21-paragraph-5",
+      "statement": "Communications via the Sender’s and the Receiver’s Gateway will take place over the Internet. The parties must comply with the full set of the ICH endorsed security standards.",
+      "context": "- S/MIME compatible email system using POP/SMTP, direct connection via HTTP(s) or FTP - Support for digitally signed MDN’s - X.509 digital certificate support - EDIINT/AS1 compliance certification or AS2 interoperability - Direct transmittal of XML documents The EMEA does not mandate any particular product for the EDI communication. If the Sender’s product adheres to the above standards and is fully interoperable with the EudraVigilance Gateway, then the Sender will receive certification from the EMEA to use it. It is the direct responsibility of the Sender to conform to the EudraVigilance Gateway, as the EudraVigilance Gateway is a certified interoperable product. Each EDI Partner is responsible for its own costs of obtaining and maintaining the services of Internet access from an Internet Service Provider (ISP). These costs will include initial hook up charges such as hardware and soft",
+      "fingerprint": "2a98a99af28774dfdcd169475a6c277d19fa413cd56824b4d69a389ff6f56cc9",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 41,
+      "anchor": "page-21-paragraph-8",
+      "statement": "EDI Partners, at their own expenses, shall provide and maintain the necessary equipment, software, services and testing necessary to effectively and reliably create, transmit and manage valid Safety and Acknowledgement Messages.",
+      "context": "VII.2. Organizational Specifications EDI Partners are responsible for the preparation of Safety or Acknowledgement Messages in full compliance with the documents listed in Annex 4.",
+      "fingerprint": "200e70de199d2411df87e002eaf3ff85a4099aca36035aba0587872fb31a5fd4",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 42,
+      "anchor": "page-23-paragraph-8",
+      "statement": "Any technical changes must be communicated immediately in writing between the EDI Partners.",
+      "context": "In the production phase the EDI Partners acknowledge the validity of a Safety or Acknowledgement Message or an MDN, to be the same as an equivalent paper document for all legal and regulatory purposes and will not contest the validity of a Safety or Acknowledgement Message or an MDN effected by the use of EDI in accordance with the terms and conditions of this Guideline on the sole ground that it was effected by EDI. Major technical changes may require the re-initiation of both test phases as described above.",
+      "fingerprint": "0f42e570f17db80155ce5b172e96723a84aab52655eee97ce48afe0081355920",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 43,
+      "anchor": "page-31-paragraph-2",
+      "statement": "Annex 5: XML Test Phase; 10 Sample cases Organisations should provide the following 10 sample cases, which should contain realistic data but do not need to be real cases:",
+      "context": "1. Fatal report with cause of death and autopsy sections filled in",
+      "fingerprint": "7e8e289034bbadd2fc7bd96a9bd407ee6bfbc47f7326ead3ff0cc16b204ac276",
+      "review_status": "pending"
+    }
+  ],
+  "retrieved_at": "2026-12-01T02:04:44.911Z"
+}
