@@ -1,0 +1,164 @@
+{
+  "schema_version": "public-document-key-info-v1",
+  "document_id": "cat-ema-use-edqm-terminologies-dose-forms-an-361a1e",
+  "metadata": {
+    "title": "Use of EDQM terminologies for Dose Forms and Routes of Administration for Individual Case Safety Reports in E2B(R3) message",
+    "country": "EU",
+    "agency": "EMA",
+    "edition": "Current · First published 11 Oct 2023; last updated 16 Jan 2024",
+    "norm": "Guidance",
+    "topic": "Guidance · PV / medicines safety",
+    "lifecycle": "Both",
+    "legal_basis": "Listed on the official EMA page 'eudravigilance-electronic-reporting' (EMA deep dive, 1 Dec 2026); the official text governs.",
+    "applicability": "See the official document for scope and applicability.",
+    "published_on": "2023-10-11",
+    "effective_on": "2023-10-11",
+    "source_status": "current"
+  },
+  "metadata_verification": "Source-register metadata; dates and legal status require human verification.",
+  "source_url": "https://www.ema.europa.eu/en/documents/other/use-edqm-terminologies-dose-forms-and-routes-administration-individual-case-safety-reports-e2br3-message_en.pdf",
+  "original_sha256": "efe441038120342c3b3e0ad1e9adf3fe11a2702f79c4fcc37198bffdf8357b5c",
+  "content_kind": "pdf",
+  "parser_version": "normative-rules-v4-tables",
+  "extraction_status": "candidates_extracted",
+  "candidate_count": 16,
+  "excluded_paragraphs": 0,
+  "candidate_limit_reached": false,
+  "review_status": "pending",
+  "limitations": [
+    "English rule-based extraction; no GPT or paid API.",
+    "Candidates are not approved requirements. Read the original, qualifications and exceptions.",
+    "Scans, tables, other languages and implicit obligations may be missed. Zero candidates does not establish zero requirements."
+  ],
+  "candidates": [
+    {
+      "ordinal": 1,
+      "anchor": "page-3-paragraph-1",
+      "statement": "1. Introduction This User Guide should be used in conjunction with the ICH E2B(R3) Implementation Guide (IG) and associated documents for electronic exchange of Individual Case Safety Reports (ICSRs) 1 . Specifically, this document applies only to the terms maintained by the European Directorate for the Quality of Medicines & HealthCare (EDQM) that relate to Pharmaceutical Dose Forms (DF) and Routes of Administration (RoA) in E2B(R3) format messages.",
+      "context": "1.1  Deleted snap- shot mechanism for retrieving EDQM terms; Addition of the method for extraction of the EDQM Standard Terms and codes by using EDQM API  Addition of Mapping table between ICH terms and EDQM Standard terms for route of administration E2B(R3) EWG/IWG 1.1. Purpose of this User Guide The purpose of this document is to provide supplementary information on DF and RoA specified in the ISO standard 11239:2012 2 , as used for the electronic exchange of ICSRs according to the ICH E2B(R3) IG. In addition to the DF and RoA standards, ISO 11239 provides standards for regulated information on units of presentation and packaging. The units of presentation and packaging are out of scope of this User Guide.",
+      "fingerprint": "0a737254ea7e0629588e2fff2497314f233e807ef527cc6bd3aeaaf2f106d869",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 2,
+      "anchor": "page-4-paragraph-6",
+      "statement": "The information about downloading the EDQM data using the API provided by EDQM is provided on the following page: https://standardterms.edqm.eu/api/api_doc However, in order to be able to access the above page you need to first register with EDQM: https://www.edqm.eu/register/ Then request free access to the standard term online lists:",
+      "context": "In 2016, an updated version of the EDQM Standard Terms database was released, introducing additional features such as units of presentation, mapped terms and APIs (application programme interfaces, or web services). In 2017, a further update was released in the form of the current database, which introduced the tagging system that allows the inclusion of ‘non-traditional’ Standard Terms that are intended only for specific uses such as adverse-event reporting. 3 ISO/TS 20440:2016 Health informatics -- Identification of medicinal products -- Implementation guide for ISO 11239 data elements and structures for the unique identification and exchange of regulated information on pharmaceutical dose forms, units of presentation, routes of administration and packaging.",
+      "fingerprint": "a00327719d5cfae74e4889faa98984139fadbc6f4725590b3d8f565d86d089c1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 3,
+      "anchor": "page-5-paragraph-1",
+      "statement": "Following registration a helpdesk request to EDQM asking for access to the EDQM API needs to be submitted.",
+      "context": "3 ISO/TS 20440:2016 Health informatics -- Identification of medicinal products -- Implementation guide for ISO 11239 data elements and structures for the unique identification and exchange of regulated information on pharmaceutical dose forms, units of presentation, routes of administration and packaging. There are two options for download formats (XML or JSON), the preferred format can be obtained by setting the appropriate parameter as part of the request to the API.",
+      "fingerprint": "2ea877c94db6e2430ca07e0fa43e5ccbbaf89ec5bf6b517571c35df52a4d2b1d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 4,
+      "anchor": "page-6-paragraph-2",
+      "statement": "See Appendix A for proper format. Note that any new E2B(R3) submission should not use deprecated terms. Terms that have a status of “pending” should be treated as “current” terms and are accepted.",
+      "context": "three letter code indicating the Concept Class followed by ‘-’ followed by Concept Code. During the transition from the ICH code list 14 for RoA to EDQM terms, refer to the Appendix A: Mapping Between Legacy ICH E2B and EDQM Route of Administration Terminology in this document for additional guidance.",
+      "fingerprint": "559cf472136ee259a37d27ed5df381dc6c9fe459f829daed3a4363b9a2fb4ff1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 5,
+      "anchor": "page-6-paragraph-12",
+      "statement": "G.k.4.r.9.2b Pharmaceutical Dose Form TermID User Guidance The pharmaceutical dose form should be provided as TermID using EDQM Basic Dose Form (BDF), Pharmaceutical Dose Form (PDF), Patient Friendly Term (PFT) or Combined Pharmaceutical Dosage Form (CDF) controlled vocabulary. Use the following",
+      "context": "Business Rule(s) Whereas each individual EDQM term has a version number and a version date it is not required to transmit this information. format: three letter code indicating the Dosage Form Concept Class followed by ‘-’ followed by Concept Code.’ If the appropriate EDQM Pharmaceutical Dose Form TermID is not available, free text in G.k.4.r.9.1 should be used.",
+      "fingerprint": "f0c7492ac7ff03c97166440fcd409c0fcd0cfa56dccc21c172b706de2f833525",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 6,
+      "anchor": "page-7-paragraph-1",
+      "statement": "format: three letter code indicating the Dosage Form Concept Class followed by ‘-’ followed by Concept Code.’ If the appropriate EDQM Pharmaceutical Dose Form TermID is not available, free text in G.k.4.r.9.1 should be used.",
+      "context": "G.k.4.r.9.2b Pharmaceutical Dose Form TermID User Guidance The pharmaceutical dose form should be provided as TermID using EDQM Basic Dose Form (BDF), Pharmaceutical Dose Form (PDF), Patient Friendly Term (PFT) or Combined Pharmaceutical Dosage Form (CDF) controlled vocabulary. Use the following Conformance Optional Data Type 15 AN OID 0.4.0.127.0.16.1.1.2.1 Value Allowed EDQM DF Concept Class-Concept Code Business Rule(s) Examples:",
+      "fingerprint": "2e2792dedfd92ec1d5f05fe27a32c652bfee95e1193a6a759d71ba25db7fa1c9",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 7,
+      "anchor": "page-7-paragraph-9",
+      "statement": "4.3. Migrating E2B(R2) Routes of Administration text to the EDQM Standard terms E2B(R2) provided code lists for relevant terms for data elements B.4.k.8 (Route of administration) and B.4.k.9 (Parent route of administration (in case of a parent child/foetus report)). For E2B(R3) formatted messages, data elements (G.k.4.r.10.2b (Route of Administration TermID) and G.k.4.r.11.2b (Parent Route of Administration TermID) should be coded using EDQM Standard Terms.",
+      "context": "If an appropriate term is unavailable, then populate G.k.4.r.10.1 (Route of Administration (free text)) or G.k.4.r.11.1 (Parent Route of Administration (free text)) as free text. 4.4. Details of ICH E2B(R3) Data Elements for RoA G.k.4.r.10.2a Route of Administration TermID Version Date/Number User Guidance This data element provides the version date/number for the Route of Administration TermID.",
+      "fingerprint": "777dcdc38f3b8f32a8a70a217e925d972fda5500b212db75a6121dea179cee1c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 8,
+      "anchor": "page-8-paragraph-2",
+      "statement": "G.k.4.r.10.2b Route of Administration TermID User Guidance The route of administration should be provided as TermID using EDQM Route of Administration (RoA) controlled vocabulary.",
+      "context": "Whereas each individual EDQM term has a version number and a version date it is not required to transmit this information. Use the following format: three letter code ROA indicating the Concept Class followed by ‘-’ followed by Concept Code.",
+      "fingerprint": "ac960a871bff2d9ec43bb1a84bb79d37c81f1a7f7686f492c3f05215c98d7468",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 9,
+      "anchor": "page-8-paragraph-4",
+      "statement": "If the appropriate EDQM Route of Administration TermID is not available, free text in G.k.4.r.10.1 should be used.",
+      "context": "Use the following format: three letter code ROA indicating the Concept Class followed by ‘-’ followed by Concept Code. For a parent-child/foetus report, this data element indicates the route of administration for the child/foetus (patient). This is usually an indirect exposure, such as transmammary, but can include more usual routes of administration for other drugs given to the child. The parent’s route of administration should be provided in G.k.4.r.11.",
+      "fingerprint": "ca2891cf23d4d92ace397e902245fce3e4bc554917a43391f606189be01090b1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 10,
+      "anchor": "page-8-paragraph-5",
+      "statement": "For a parent-child/foetus report, this data element indicates the route of administration for the child/foetus (patient). This is usually an indirect exposure, such as transmammary, but can include more usual routes of administration for other drugs given to the child. The parent’s route of administration should be provided in G.k.4.r.11.",
+      "context": "If the appropriate EDQM Route of Administration TermID is not available, free text in G.k.4.r.10.1 should be used. Conformance Optional Data Type 15 AN OID 0.4.0.127.0.16.1.1.2.6 Value Allowed EDQM RoA Concept Class-Concept Code Business Rule(s) Example:",
+      "fingerprint": "2b95cbcd744bf8ae56ad7bc4191e00409a2fd44be8b13b7105c1b7c0d798d280",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 11,
+      "anchor": "page-9-paragraph-1",
+      "statement": "G.k.4.r.11.2b Parent Route of Administration TermID User Guidance This data element captures the known route of administration of the drug as taken by the parent for the dosage described in G.k.4.r.1 to G.k.4.r.3. The parent’s route of administration should be provided as TermID using EDQM RoA controlled vocabulary. Use the following format: three letter code ROA indicating the Concept Class followed by ‘-’ followed by Concept Code.",
+      "context": "Business Rule(s) Whereas each individual EDQM term has a version number and a version date it is not required to transmit this information. If the appropriate EDQM Route of Administration TermID is not available, free text in G.k.4.r.11.1 should be used.",
+      "fingerprint": "36228fb5c46f1b3b4ca35d92aba138b5f49d09b3d50760154db6bcc5ad72a5fd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 12,
+      "anchor": "page-9-paragraph-2",
+      "statement": "If the appropriate EDQM Route of Administration TermID is not available, free text in G.k.4.r.11.1 should be used.",
+      "context": "G.k.4.r.11.2b Parent Route of Administration TermID User Guidance This data element captures the known route of administration of the drug as taken by the parent for the dosage described in G.k.4.r.1 to G.k.4.r.3. The parent’s route of administration should be provided as TermID using EDQM RoA controlled vocabulary. Use the following format: three letter code ROA indicating the Concept Class followed by ‘-’ followed by Concept Code. Conformance Optional Data Type 15 AN OID 0.4.0.127.0.16.1.1.2.6 Value Allowed EDQM RoA Concept Class-Concept Code Business Rule(s) Example:",
+      "fingerprint": "2adee1612d8d022c8bf305b7f407b5d49b8a09b2dc98dde90d13c2e9bfd6bc05",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 13,
+      "anchor": "page-11-paragraph-11",
+      "statement": "025 Intrahepatic This term should not be used for future submissions. For R2->R3 conversion: from a data quality perspective it is recommended to check the reporter verbatim and select most appropriate term available from EDQM. If this is not possible, copy 'intrahepatic' to the R3 free text data element for RoA",
+      "context": "024 Intradiscal (intraspinal) ROA-20031000 Intradiscal use 026 Intralesional ROA-20032000 Intralesional use",
+      "fingerprint": "3fcb617378d9abf8f69ea0f8d82149964f1cb720b2216948de7ae41e9f12af14",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 14,
+      "anchor": "page-12-paragraph-22",
+      "statement": "050 Other CHECK REPORTER’S VERBATIM TERM This term should not be used for future submissions.",
+      "context": "049 Oropharingeal ROA-20055000 Oropharyngeal use For R2->R3 conversion: from a data quality perspective it is recommended to check the reporter verbatim and select most appropriate term available from EDQM. If this is not possible, copy 'other' to the R3 free text data element for RoA.",
+      "fingerprint": "df842b184bd67265cd12ae0284528f0d1cf005543b856c443fda0e7b09fbafac",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 15,
+      "anchor": "page-13-paragraph-2",
+      "statement": "051 Parenteral CHECK REPORTER’S VERBATIM TERM This term should not be used for future submissions.",
+      "context": "For R2->R3 conversion: from a data quality perspective it is recommended to check the reporter verbatim and select most appropriate term available from EDQM. If this is not possible, copy 'other' to the R3 free text data element for RoA. For R2->R3 conversion: from a data quality perspective it is recommended to check the reporter verbatim and select most appropriate term available from EDQM. If this is not possible, copy 'parenteral' to the R3 free text data element for RoA.",
+      "fingerprint": "f7e85c643802d7dda540aa96b3f1100448c2143e126fd1e3b30c8fc0fa30dc86",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 16,
+      "anchor": "page-14-paragraph-9",
+      "statement": "065 Unknown This term should not be used for future",
+      "context": "064 Transplacental ROA-20083000 Transplacental This term is not intended to describe an authorised route of administration for use in marketing authorisations. It is intended for use in adverse event reporting for pharmacovigilan ce purposes. submissions. For R2->R3 conversion: from a data quality perspective it is recommended to check the reporter verbatim and select most appropriate term available from EDQM. If this is not possible, copy 'unknown' to the R3 free text data element for RoA.",
+      "fingerprint": "524c358fbc88f9246f2f735f3e84f03deb35194ef4a6c972aa56642561bf8d62",
+      "review_status": "pending"
+    }
+  ],
+  "retrieved_at": "2026-12-03T18:10:08.307Z"
+}
