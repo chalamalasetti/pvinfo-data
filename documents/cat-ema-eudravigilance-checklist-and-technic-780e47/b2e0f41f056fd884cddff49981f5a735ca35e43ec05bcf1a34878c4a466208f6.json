@@ -1,0 +1,244 @@
+{
+  "schema_version": "public-document-key-info-v1",
+  "document_id": "cat-ema-eudravigilance-checklist-and-technic-780e47",
+  "metadata": {
+    "title": "EudraVigilance checklist and technical support plan for marketing authorisation holders and sponsors of clinical trials in the EEA",
+    "country": "EU",
+    "agency": "EMA",
+    "edition": "EMA/306740/2017 – Superseded · First published 26 Jun 2017",
+    "norm": "Guidance",
+    "topic": "Guidance · PV / medicines safety",
+    "lifecycle": "Both",
+    "legal_basis": "Listed on the official EMA page 'change-management-eudravigilance-system' (EMA deep dive, 1 Dec 2026) (EMA/306740/2017); the official text governs.",
+    "applicability": "See the official document for scope and applicability.",
+    "published_on": "2017-06-26",
+    "effective_on": "2017-06-26",
+    "source_status": "superseded"
+  },
+  "metadata_verification": "Source-register metadata; dates and legal status require human verification.",
+  "source_url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/eudravigilance-checklist-and-technical-support-plan-marketing-authorisation-holders-and-sponsors-clinical-trials-eea_en.pdf",
+  "original_sha256": "aabba0f8730b1ea0a63b52da3db5c5a5b41b4a0ce898922e619e73c76237a711",
+  "content_kind": "pdf",
+  "parser_version": "normative-rules-v4-tables",
+  "extraction_status": "candidates_extracted",
+  "candidate_count": 26,
+  "excluded_paragraphs": 0,
+  "candidate_limit_reached": false,
+  "review_status": "pending",
+  "limitations": [
+    "English rule-based extraction; no GPT or paid API.",
+    "Candidates are not approved requirements. Read the original, qualifications and exceptions.",
+    "Scans, tables, other languages and implicit obligations may be missed. Zero candidates does not establish zero requirements."
+  ],
+  "candidates": [
+    {
+      "ordinal": 1,
+      "anchor": "page-3-paragraph-3",
+      "statement": "In addition, the ICH E2B(R3) Implementation Guide and the EU ICSR Implementation Guide provide important guidance on how to apply the new ISO Individual C ase Safety Report (IC SR) standard and how it should be used for the electronic reporting of suspected adverse reactions related to medicines in the European Economic Area (EEA). These documents can be accessed at EudraVigilance change management webpage : “ The new EudraVigilance database, where can I find detailed information and guidance? ” Reference is also made to the training and support offerings, which are available at the dedicated EudraVigilance training and support webpage , which provides detailed learnings on how to prepare for the changes to come.",
+      "context": "1. Introduction C omplimentary to the EudraVigilance Stakeholder Change Management Plan adopted through the pharmacovigilance governance (EMA/325783/2016) and published on the dedicated EudraVigilance change management webpage , this document has been prepared to provide general testing instructions as well as a summary of easy to follow steps to assist marketing authorisation holders (MAHs) and sponsors of clinical trials (sponsors) in preparing for the go - live of the new EudraVigilance (EV) system on 22 November 2017 . Note: − There will be no changes to the reporting of suspected unexpected serious adverse reactions during clinical trials 1 until the application of the Clinical Trial Regulation .",
+      "fingerprint": "968ce94bb5a2840e3974c7c5a8f253aa10b0cdc595945964c3c292f421b84380",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 2,
+      "anchor": "page-3-paragraph-9",
+      "statement": "2.1.1. Gateway users MAHs/sponsors that are using a local gateway connection to receive safety and acknowledgement messages electronically should prepare for the following:",
+      "context": "2.1. IT changes for the exchange of ICSRs and Acknowledgements  June 2017: Update the local pharmacovigilance/safety TEST system with the receiver identifiers that should be used in sending IC SR messages for processing by EVPM and EVC TM as described in section I.C .3.1.2 EudraVigilance Message Receiver Identifiers of the EU Individual C ase Safety Report (IC SR) Implementa tion Guide.",
+      "fingerprint": "2b7ce36fb82cc6f832fa1649e34e1ff1300f1d4ec59519c42fb015f02450f083",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 3,
+      "anchor": "page-3-paragraph-10",
+      "statement": " June 2017: Update the local pharmacovigilance/safety TEST system with the receiver identifiers that should be used in sending IC SR messages for processing by EVPM and EVC TM as described in section I.C .3.1.2 EudraVigilance Message Receiver Identifiers of the EU Individual C ase Safety Report (IC SR) Implementa tion Guide.",
+      "context": "2.1.1. Gateway users MAHs/sponsors that are using a local gateway connection to receive safety and acknowledgement messages electronically should prepare for the following:  June 2017: Update the local pharmacovigilance/safety TEST system to be able to accept additional message types used for IC SRs that are downloaded from EudraVigilance for further",
+      "fingerprint": "961b79dd50fdfef42d8552dad69ca29060b1bb884258343bb1248d85630a5b78",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 4,
+      "anchor": "page-4-paragraph-3",
+      "statement": "To set the destination of the safety and acknowledgement messages as the EudraVigilance gateway, you may need to include in your gateway configuration one of the following two XPATHs (direct or relative path) to be able to process E2B(R3) files correctly:",
+      "context": " By 26 June 2017: Update the gateway configuration in the XC OMP test environment based on the instructions provided below to ensure IC SRs can be transmitted to the new EudraV igilance system.  Direct path: Sender /MC C I_IN200100UV01/sender/device/id/@extension Receiver /MC C I_IN200100UV01/receiver/device/id/@extension  Relative path:",
+      "fingerprint": "e65038f87931ad9b742eafd376b7d24ad24ae28205fe6d4f61605f8be6bee7bd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 5,
+      "anchor": "page-4-paragraph-6",
+      "statement": " These paths need to be added in addition to the existing E2B(R2) XPATHs so that you are able to process both E2B(R2) and E2B(R3) ICSRs.",
+      "context": "Sender /*/sender/device/id/@extension Receiver /*/receiver/device/id/@extension IMPORTANT:  There is no change needed to the EV gateway certificates.  Note that the E2B(R3) ICSRs file size can be up to 20Mb.",
+      "fingerprint": "53900e30ca8e46760b35c63dba138074499a500727253057fcd3629d53d8a870",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 6,
+      "anchor": "page-5-paragraph-2",
+      "statement": " By 26 June 2017: Make sure that your technical experts are registered with EudraVigilance to have access to the XC OMP (test) environment. Existing users of the current EudraVigilance system will be automatically migrated to the new EudraVigilance system. However, existing users should check that their XC OMP userid and password are still valid by accessing the current XC OMP test environment. If the login credentials are no longer valid, the EudraVigilance Registration team should be contacted at",
+      "context": "E MA/306740/2017 P age 5 /9 msxsl “E2B(R3)_file.XML” downgrade-icsr.xsl –o “E2B(R2)_file_convert.xml” c. Refer to the ‘EU reference instances’ and ‘EU example instances’ available on the dedicated EudraVigilance change management webpage (see chapter 4.2. of this document) to obtain sample IC SRs for testing E2B(R3) transmissions to the EudraVigilance system.  26 June 2017: Start using the XC OMP test environment to access the new EudraVigilance functionalities and to start testing the processing of IC H E2B(R2) or(R3) messages as applicable. The new URL for the XC OMP environment is https://eudravigilance-human- xcomp.ema.europa.eu .",
+      "fingerprint": "ed3d0b6cb90648f1f1f88d79950f4e2d982e3ca8226a6a5253de371c991e21c0",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 7,
+      "anchor": "page-5-paragraph-4",
+      "statement": " By 22 November 2017: Update your local pharmacovigilance/safety PRODUC TION system with the receiver identifiers that should be used for sending IC SR messages for processing by the different EV modules, as described section I.C .3.1.2 EudraVigilance Message Receiver Identifiers of the EU Individual C ase Safety Report (IC SR) Implementation Guide.",
+      "context": " 26 June 2017: Start using the XC OMP test environment to access the new EudraVigilance functionalities and to start testing the processing of IC H E2B(R2) or(R3) messages as applicable. The new URL for the XC OMP environment is https://eudravigilance-human- xcomp.ema.europa.eu .  By 22 November 2017: update your local pharmacovigilance/safety PRODUC TION system to accepted additional message types used for IC SRs that are downloaded from EudraVigilance for further import into your local system, as described section I.C .3.1.1 Message Type of the EU Individual C ase Safety Report (IC SR) Implementation Guide.",
+      "fingerprint": "e3ca30598cac771fb65a8895e684b2dfc8c586f0f89f9bb87306eb55932e5f91",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 8,
+      "anchor": "page-5-paragraph-6",
+      "statement": " By 22 November 2017: Make sure that your experts are registered with EudraVigilance have access to the PRODUC TION environment. For the registration of new users in PRODUC TION, please follow the registration steps as outlined at the dedicated webpage EudraVigilance: how to register . Existing users of the current EudraVigilance system will be automatically migrated to the new EudraVigilance system. However, existing users should check that their userid and password are still valid by accessing the current PRODUC TION environment. If they are no longer valid, the EudraVigilance Registration team should be contacted at",
+      "context": " By 22 November 2017: update your local pharmacovigilance/safety PRODUC TION system to accepted additional message types used for IC SRs that are downloaded from EudraVigilance for further import into your local system, as described section I.C .3.1.1 Message Type of the EU Individual C ase Safety Report (IC SR) Implementation Guide. address and e-mail address of the Qualified Person for Pharmacovigilance (QPPV) or appointed deputy are still correct.",
+      "fingerprint": "470285ab7c53a26b845794c9c3a791a831628f0ebf40c93e60f9f7e83f495768",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 9,
+      "anchor": "page-6-paragraph-2",
+      "statement": "2.1.2. EVWEB users MAHs that are using EVWEB to receive safety and acknowledgement messages electronically should prepare for the following:",
+      "context": "E MA/306740/2017 P age 6 /9  By 26 June 2017: Make sure that your experts are registered with EudraVigilance to have access to the XC OMP (test) environment. For the registration of new users in the XC OMP test environment, follow the registration steps as outlined at the dedicated webpage EudraVigilance: how to register . Existing users of the current EudraVigilance system will be automatically migrated to the new EudraVigilance system. However, existing users should check that their XC OMP userid and password are still valid by accessing the current XC OMP test environment. If the login credentials are no longer valid, the EudraVigilance Registration team",
+      "fingerprint": "440cdffc802802ad9ae4c6af6832b9c616e214bd9d5b9fbc958b338ba7a674e1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 10,
+      "anchor": "page-6-paragraph-3",
+      "statement": " By 26 June 2017: Make sure that your experts are registered with EudraVigilance to have access to the XC OMP (test) environment. For the registration of new users in the XC OMP test environment, follow the registration steps as outlined at the dedicated webpage EudraVigilance: how to register . Existing users of the current EudraVigilance system will be automatically migrated to the new EudraVigilance system. However, existing users should check that their XC OMP userid and password are still valid by accessing the current XC OMP test environment. If the login credentials are no longer valid, the EudraVigilance Registration team",
+      "context": "2.1.2. EVWEB users MAHs that are using EVWEB to receive safety and acknowledgement messages electronically should prepare for the following:  26 June 2017: Use the XC OMP (test) environment to access the new EudraVigilance functionalities in EVWEB. The new URL for the XC OMP environment is https://eudravigilance- human-xcomp.ema.europa.eu .",
+      "fingerprint": "13b1db61b667fceea396a7ca9fcd3097e03748abbf33eee1e205c9e5415597e0",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 11,
+      "anchor": "page-7-paragraph-5",
+      "statement": " MAHs need to submit electronically to EVPM information on all serious suspected adverse reactions that occur in the Union and in third countries within 15 days following the day on which the MAH concerned gained knowledge of the event. In practice this applies to the reporting of serious suspected adverse reactions of which the MAH gained knowledge on 22 November 2017 and thereafter. MAHs should therefore stop sending IC SRs to the national competent authorities (NC As) as of 22 November 2017. Detailed guidance will be provided as part of the go -live plan.",
+      "context": "As of 22 November 2017 onwards, the following business process changes apply:  MAHs need to submit electronically to EVPM information on all non-serious suspected adverse reactions that occur in the Union, within 90 days following the day on which the MAH concerned gained knowledge of the event. In practice this applies to the reporting of non-serious suspected adverse reactions that occur in the EEA and of which the MAH gained knowledge on 22 November",
+      "fingerprint": "aa0961fefc63f473a636afa669b72a38ea860ce44d4917fb5a925c7ea87e025a",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 12,
+      "anchor": "page-7-paragraph-6",
+      "statement": " MAHs need to submit electronically to EVPM information on all non-serious suspected adverse reactions that occur in the Union, within 90 days following the day on which the MAH concerned gained knowledge of the event. In practice this applies to the reporting of non-serious suspected adverse reactions that occur in the EEA and of which the MAH gained knowledge on 22 November",
+      "context": " MAHs need to submit electronically to EVPM information on all serious suspected adverse reactions that occur in the Union and in third countries within 15 days following the day on which the MAH concerned gained knowledge of the event. In practice this applies to the reporting of serious suspected adverse reactions of which the MAH gained knowledge on 22 November 2017 and thereafter. MAHs should therefore stop sending IC SRs to the national competent authorities (NC As) as of 22 November 2017. Detailed guidance will be provided as part of the go -live plan. 2017 and thereafter. Detailed guidance will be provided as part of the go -live plan.",
+      "fingerprint": "06a301d38c6a654dd1e7542bd99831724b9b86426e1f033fc1926f6bd578c32b",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 13,
+      "anchor": "page-7-paragraph-8",
+      "statement": " MAHs need to use EVWEB functionalities to obtain access and to download reports of suspected adverse reactions which are reported by NC As to Eudra Vigilance.",
+      "context": "2017 and thereafter. Detailed guidance will be provided as part of the go -live plan.  MAHs need to access EVDAS to the extent necessary to comply with their pharmacovigilance obligations.",
+      "fingerprint": "f4261a1db160de3aa3f2da6a5773073b7b9f71e5e564ac1fcb835dbc0aea2795",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 14,
+      "anchor": "page-7-paragraph-9",
+      "statement": " MAHs need to access EVDAS to the extent necessary to comply with their pharmacovigilance obligations.",
+      "context": " MAHs need to use EVWEB functionalities to obtain access and to download reports of suspected adverse reactions which are reported by NC As to Eudra Vigilance.  MAHs need to comply with the provisions set out in Guideline on good pharmacovigilance practices : Module VI – Management and reporting of adverse reactions to medicinal products.",
+      "fingerprint": "6e3fcc2697a7908cf61159571b26152172d1e16f7175a9a6baa171a174b7d2ef",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 15,
+      "anchor": "page-7-paragraph-10",
+      "statement": " MAHs need to comply with the provisions set out in Guideline on good pharmacovigilance practices : Module VI – Management and reporting of adverse reactions to medicinal products.",
+      "context": " MAHs need to access EVDAS to the extent necessary to comply with their pharmacovigilance obligations. Revision 2 is planned to be adopted and published on the EMA website in July 2017.",
+      "fingerprint": "87bf3cb395b9b5fb8be71d4fb717f71405b6bdd3883ee6fc8edd47ca4aad74d6",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 16,
+      "anchor": "page-7-paragraph-12",
+      "statement": " MAHs need to comply with the provisions set out in Guideline on good pharmacovigilance practices : Module IX – Signal management Revision 1 is planned to be adopted and published on the EMA website in October 2017.",
+      "context": "Revision 2 is planned to be adopted and published on the EMA website in July 2017.  MAHs and sponsors need to ensure they comply with security and confidentiality principles that stakeholders using EudraVigilance need to comply with, as published on the EV webpages on EMA website.",
+      "fingerprint": "5d51ed01e1c422b1bffe5dd33fab12c696f59cad92e58648cdda6806f8c4059d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 17,
+      "anchor": "page-7-paragraph-13",
+      "statement": " MAHs and sponsors need to ensure they comply with security and confidentiality principles that stakeholders using EudraVigilance need to comply with, as published on the EV webpages on EMA website.",
+      "context": " MAHs need to comply with the provisions set out in Guideline on good pharmacovigilance practices : Module IX – Signal management Revision 1 is planned to be adopted and published on the EMA website in October 2017. Ongoing and continuing:  MAHs and sponsors of clinical trials need to ensure that the medicinal product data recorded in the Article 57 (XEVMPD) database are correct and kept up to date.",
+      "fingerprint": "3164f825af4fd8c50d29ffa422e9ac5e8c36cc7e63589fddf6ca380db8b14adc",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 18,
+      "anchor": "page-7-paragraph-14",
+      "statement": "Ongoing and continuing:  MAHs and sponsors of clinical trials need to ensure that the medicinal product data recorded in the Article 57 (XEVMPD) database are correct and kept up to date.",
+      "context": " MAHs and sponsors need to ensure they comply with security and confidentiality principles that stakeholders using EudraVigilance need to comply with, as published on the EV webpages on EMA website. E MA/306740/2017 P age 8 /9",
+      "fingerprint": "eba654a589b470b5d5e21d923fcbc649ed3a18dc64c9364f83fad29675a498ee",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 19,
+      "anchor": "page-8-paragraph-5",
+      "statement": "E2B(R2) test files should be submitted to the XC OMP environment to ensure that the files can be received and processed correctly by EudraVigilance. In addition, the acknowledgement messages returned by the XC OMP environment should be reviewed by MAHs or Sponsors of clinical trials to ensure that there are no errors.",
+      "context": "4.1. Testing of electronic exchange of ICSRs in E2B(R2) format Where the electronic submission of IC SRs to EudraVigilance is already established, it is important to perform the Gateway configuration and communicatio n testing (refer to chapter I.C .2.1.5.2 of the EU IC SR Implementation Guide) in advance of the go-live of the new EudraVigilance system on 22 November 2017. If MAHs or sponsors continue to use established E2B(R2) systems, they should use the E2B(R3) test files available for download from the XC OMP environment and test the upload of the files in their local pharmacovigilance/safety system with a BFC solution.",
+      "fingerprint": "f900af13946e4873f8112f5128948eb3fa9396a9f030942ae0a4f952b165a5c1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 20,
+      "anchor": "page-8-paragraph-6",
+      "statement": "If MAHs or sponsors continue to use established E2B(R2) systems, they should use the E2B(R3) test files available for download from the XC OMP environment and test the upload of the files in their local pharmacovigilance/safety system with a BFC solution.",
+      "context": "E2B(R2) test files should be submitted to the XC OMP environment to ensure that the files can be received and processed correctly by EudraVigilance. In addition, the acknowledgement messages returned by the XC OMP environment should be reviewed by MAHs or Sponsors of clinical trials to ensure that there are no errors. MAHs or sponsors do not need to contact the EMA for the purpose of this testing. EMA should only be contacted if issues are encountered (see chapter 7).",
+      "fingerprint": "56469962f4e435bc1df7266f406a4f9ed908893b6fac33fedcb0d9fe3aec15e6",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 21,
+      "anchor": "page-8-paragraph-19",
+      "statement": "If the electronic submission of ICSRs to EudraVigilance is to be initiated for the first time by MAHs or sponsors still using the E2B(R2) format, the instructions published on the webpage EudraVigilance: electronic reporting should be followed.",
+      "context": "10. A report with the section report duplicate (A.1.11.1) completed Test files are published on the dedicated webpage EudraVigilance: electronic reporting (Step 5a: XML test phase for organisations using the E2B(R2) format). A specific testing time slot can be book ed from 26 June 2017 by contacting EMA at",
+      "fingerprint": "d6ce5cc0620c55c497c33301a3e53521319e8e9829a6b759eb9498c44b7a37b8",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 22,
+      "anchor": "page-9-paragraph-2",
+      "statement": "4.2. Testing of electronic exchange of ICSRs in E2B(R3) format MAHs or Sponsors of C linical trials should perform testing in line with chapter I.C .2.1.5 System testing requirements of the EU IC SR Implementation Guide.",
+      "context": "E MA/306740/2017 P age 9 /9 As the electronic submission of ICSRs to EudraVigilance will be initiated for the first time by MAHs or sponsors using the E2B(R3) format, the instructions published on the webpage EudraVigilance: electronic reporting should be followed. A specific testing time slot can be",
+      "fingerprint": "72922745b3165a95a43542c7bec90152c369fbf3e9bc900cbd938107cfd13ced",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 23,
+      "anchor": "page-9-paragraph-3",
+      "statement": "As the electronic submission of ICSRs to EudraVigilance will be initiated for the first time by MAHs or sponsors using the E2B(R3) format, the instructions published on the webpage EudraVigilance: electronic reporting should be followed. A specific testing time slot can be",
+      "context": "4.2. Testing of electronic exchange of ICSRs in E2B(R3) format MAHs or Sponsors of C linical trials should perform testing in line with chapter I.C .2.1.5 System testing requirements of the EU IC SR Implementation Guide. However, ahead of this dedicated testing with EMA, MAHs or Sponsors of C linical trials can already perform preliminary testing of the electronic submission of IC SRs to the EudraVigilance XC OMP test environment in E2B (R3) format. E2B(R3) test files are being made available below by the EMA for reference, the sample files and scripts for E2B(R3) IC SRs/AC Ks testing include the following scenarios:",
+      "fingerprint": "a49787540f0517a586140f8e726e169454b00155c3995ebb53b22c80201bc140",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 24,
+      "anchor": "page-9-paragraph-15",
+      "statement": "6. Training and support  MAHs/sponsors should follow the learning pathway recommended by EMA:",
+      "context": "5. Stakeholder Communication  Establish internal and external communication plans to facilitate the communication within your organisation and business/contractual partners, who will be affected by the changes to come. − Introduction to EMA’s training offering (PhV-M0): ( https://www.youtube.com/watch?v=qvHZrmfZj80&feature=youtu.be )  MAHs/sponsors should consider attending face to face trainings and Information Days organised by EMA as applicable to them and as announced at the dedicated webpage EudraVigilance training and support.",
+      "fingerprint": "f659d1636982d70bfd69c4785ef7f9a390b358a3bff80f31fc10188b644ea4c1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 25,
+      "anchor": "page-9-paragraph-16",
+      "statement": "− Introduction to EMA’s training offering (PhV-M0): ( https://www.youtube.com/watch?v=qvHZrmfZj80&feature=youtu.be )  MAHs/sponsors should consider attending face to face trainings and Information Days organised by EMA as applicable to them and as announced at the dedicated webpage EudraVigilance training and support.",
+      "context": "6. Training and support  MAHs/sponsors should follow the learning pathway recommended by EMA:  MAHs/sponsors should attend support webinars organised by EMA as announced at the dedicated EudraVigilance training and support webpage.",
+      "fingerprint": "02976e29ea8494b7f9d591447638a68c9f6376f1b896b7a9518fb3f566c330e2",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 26,
+      "anchor": "page-9-paragraph-17",
+      "statement": " MAHs/sponsors should attend support webinars organised by EMA as announced at the dedicated EudraVigilance training and support webpage.",
+      "context": "− Introduction to EMA’s training offering (PhV-M0): ( https://www.youtube.com/watch?v=qvHZrmfZj80&feature=youtu.be )  MAHs/sponsors should consider attending face to face trainings and Information Days organised by EMA as applicable to them and as announced at the dedicated webpage EudraVigilance training and support. 7. Questions and enquiries  If you have pharmacovigilance/clinical trials reporting questions and other general enquiries:",
+      "fingerprint": "faba38ae6f6c8e0ce98291304eb1416f2712d7b6b4cd62b51210c044f5fb4166",
+      "review_status": "pending"
+    }
+  ],
+  "retrieved_at": "2026-12-03T15:09:08.864Z"
+}
