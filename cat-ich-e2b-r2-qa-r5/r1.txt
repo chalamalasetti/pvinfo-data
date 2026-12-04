@@ -1,0 +1,807 @@
+INTERNATIONAL CONFERENCE ON HARMONISATION OF TECHNICAL
+REQUIREMENTS FOR REGISTRATION OF PHARMACEUTICALS FOR HUMAN USE
+
+
+
+
+             E2B Implementation Working Group
+                  Questions & Answers (R5)
+
+
+
+
+                                Current version
+                              dated March 3, 2005
+
+
+
+
+    ICH Secretariat, c/o IFPMA,15, chemin Louis-Dunant, P.O. Box 195, 1211 Geneva 20, Switzerland
+                        Telephone: +41 (22) 338 32 06 Telefax: +41 (22) 338 32 30
+                   E-mail : admin@ich.org              Web site : http://www.ich.org
+                                                                                                                                            ICH E2B Q&As (R5)
+
+
+                      In order to facilitate the implementation of the E2B guideline, the ICH Experts have developed a series of Q&As:
+
+                                                                        E2B Q&As
+                                                                     Document History
+
+                  Version                  Date                                         Description                                    New
+                  Number                                                                                                            Codification
+                   (First                                                                                                          November 2005
+               Codification)
+              0.2                18 July 2003               Approval by the ICH Steering Committee                                E2B Q&As
+                                                            Approval by the ICH Steering Committee of the newly added             E2B Q&As (R1)
+              0.3                11 November 2003
+                                                            questions
+                                                            Approval by the ICH Steering Committee of the newly added             E2B Q&As (R2)
+              0.4                10 June 2004
+                                                            questions
+                                                            Approval by the ICH Steering Committee of the newly added             E2B Q&As (R3)
+              0.5                18 November 2004
+                                                            questions
+              1.0                7 January 2005             Deletion of the description for receiving questions on the            E2B Q&As (R4)
+                                                            introduction page. Revision of answer to question 30(a) (E2BM
+                                                            IWG 0050) in Q&A document.
+              1.1                3 March 2005               Correction of a mistyping :                                           E2B Q&As (R5)
+                                                            Response (a) of question # 30 (E2BM IWG0050) : 3rd line from the
+                                                            bottom of that paragraph :
+                                                            “… populating the corresponding duration (B.4.k.15.a) fields
+                                                            (B.4.k.15a) and <803> (week) populating the two unit fields
+                                                            (B.4.k.15b).”
+
+In November 2005, the ICH Steering Committee adopted a new codification system for ICH Guidelines. The purpose of this new codification is to ensure that the
+numbering / coding of ICH Guidelines is more logical, consistent and clearer. Because the new system applies to existing as well as new ICH Guidelines a history
+box has been added to the beginning of all Guidelines to explain how the Guideline was developed and what is the latest version.
+With the new codification revisions to an ICH Guideline are shown as (R1), (R2), (R3) depending on the number of revisions. Annexes or Addenda to Guidelines
+have now been incorporated into the core Guidelines and are indicated as revisions to the core Guideline (e.g., R1).
+
+
+
+
+                                                                                i
+                                                                                                                                    ICH E2B Q&As (R5)
+
+
+
+
+For better comprehension of the E2B references within the text, please see below the document change history for E2B guideline.
+
+                                                                       E2B
+                                                                  Document History
+
+                                                                                                                                    New Codification
+         First Codification                                          History                                            Date
+                                                                                                                                    November 2005
+               E2B                    Approval by the Steering Committee under Step 2 and release for               1 May 1996            E2B
+                                      public consultation.
+
+                E2B                   Approval by the Steering Committee under Step 4 and recommendation            17 July 1997          E2B
+                                      for adoption to the three ICH regulatory bodies.
+
+              E2B(M)                  Approval of the first revision by the Steering Committee, without          10 November 2000      E2B(R1)
+                                      further consultation, under Step 4 and recommendation for adoption to
+                                      the three ICH regulatory bodies.
+
+              E2B(M)                  Approval by the Steering Committee of minor Post-Step 4 editorial           5 February 2001      E2B(R2)
+                                      corrections (second revision).
+
+                                                               Current Step 2 version
+
+              E2B(R)                  Approval of the third revision by the Steering Committee under Step 2         12 May 2005        E2B(R3)
+                                      and release for public consultation.
+
+
+
+
+                                                                                ii
+                                                                                                                                  ICH E2B Q&As (R5)
+
+
+
+This Q&A document provides conventions for the harmonized interpretation of the E2B guideline version 4.4.1 and the M2 specification document
+version 2.3. This will facilitate the implementation of the electronic transmission of Individual Case Safety Reports (ICSRs) in the three ICH regions.
+
+Pharmaceutical companies, regulators and vendors were encouraged to submit implementation-related questions to the ICH E2B IWG.
+
+Answers to these questions were developed by the ICH E2B IWG in accordance with the ICH consensus process.
+
+Questions concerning the time frame and specific regional requirements currently not communicated in the E2B guidance are answered in guidance
+documents published for each region.
+
+
+Questions requiring immediate answers should be addressed directly to the appropriate regional regulatory authority(ies).
+
+
+
+
+                                                                          iii
+                                                                                                                   Last Update : March 2005
+
+
+
+
+                                       E2B Questions and Answers (R5)
+ Date of                              Questions                                                                   Answers
+Approval
+
+1   July   Question generated by the E2B Implementation Working Group :               Answer 1:
+    2003   E2BM IWG0001                                                               Compliant with the definition of field A.1.0.1, the ICH format of the
+           During the period of transition, as Health Authorities or pharmaceutical   worldwide unique case identifier (country code-company or
+           companies migrate from paper to electronic ICSR submissions and            regulator name-report number) should always be used, and copied
+           exchanges using E2BM/M2 standards, certain ICSRs will likely be            into field A.1.10.1 or A.1.10.2. as appropriate.
+           exchanged in both paper and electronic format.                             In the event that the ICSR either has been exchanged by the two
+           This could occur either because the initial ICSR was on paper and the      parties in the past using a different identifier or that it is exchanged
+           follow-up is in electronic format or because the two parties are in a      simultaneously with a different identifier, this other identifier should
+           pilot program where they are exchanging ICSRs in both paper and            be listed in field A.1.11.2 and the organizations name should be
+           electronic format.                                                         captured in field A.1.11.1, consistent with the definition of the
+                                                                                      A.1.11 field for the identification of duplicates.
+
+           Two questions arise:                                                       This recommendation applies to DTD version 2.0 and DTD version
+                                                                                      2.1.
+           Question 1: How can two or more exchanges of the same ICSR be
+           linked together to avoid a duplicate report?                               Answer 2:
+                                                                                      In case the ICH conforming worldwide unique case identifier cannot
+                                                                                      be accommodated on the paper forms, it is recommended that the
+           Question 2: How can the current paper forms accommodate the full           report number alone (without the country code or the company or
+           ICH format of the worldwide unique case identifier?                        regulator name) be used.
+
+
+2   July   Question generated by the E2B Implementation Working Group :
+    2003   E2BM IWG0002                                                               For the ICH E2BM fields B.1.7.1a, B.1.8f, B.1.8g, B.1.9.2, B.1.9.4,
+           For fields where only one MedDRA coding level is accommodated,             B.1.10.7.1a, B.1.10.8f, B.1.10.8g, B.4.k.11, B.4.k.17.2, B.4.k.18.1,
+           should I use PT or LLT?                                                    B.5.3 the following should be used:
+           Section B.2 contains fields B.2.i.0, B.2.i.1 and B.2.i.2 to capture the    for EU regulators: LLTs ;
+           verbatim term, LLT and PT, respectively. However, sections B.1.7.1a,       for FDA: PTs ;
+           B.1.8f, B.1.8g, B.1.9.2, B.1.9.4, B.1.10.7.1a, B.1.10.8f, B.1.10.8g,
+
+                                                                    1
+                                                                                                                     Last Update : March 2005
+
+
+
+
+                                         E2B Questions and Answers (R5)
+ Date of                               Questions                                                                  Answers
+Approval
+           B.4.k.11, B.4.k.17.2, B.4.k.18.1, B.5.3 contain only one field and do not    for MHLW: PTs.
+           specify whether the LLT or PT should be used.
+
+
+3   July   Question generated by the E2B Implementation Working Group :
+    2003   E2BM IWG0003                                                                 Currently these lists cannot be modified.
+           What is the process to maintain, add, modify, or delete entries in the
+           code lists in attachments 1 and 2 of E2BM?
+4   July   Question generated by the E2B Implementation Working Group :
+    2003   E2BM IWG0004                                                                 There is currently no harmonised vocabulary for pharmaceutical
+           The current definition of B.4.k.7 calls for the use of free text until a     dosage forms.
+           controlled vocabulary is available. Is a harmonized vocabulary for           Until an ICH vocabulary is available, the following should be used:
+           pharmaceutical dosage forms available?
+                                                                                        for EU Regulators: the European Pharmacopoeia standard list;
+                                                                                        for FDA: Free text;
+                                                                                        for MHLW: The list of pharmaceutical forms as made available by
+                                                                                        MHLW.
+
+5   July   Question generated by the E2B Implementation Working Group :
+    2003   E2BM IWG0005                                                                 A single transmission for administrative information of an ICSR to
+           How can I send product-specific registration or other regulatory             multiple receivers in the ICH regions is currently not possible.
+           administrative information to multiple receivers in a single transmission?   Various Health Authorities have engaged in production or pilot
+                                                                                        programs to implement E2BM.
+                                                                                        A need to capture in more detail registration–related information
+                                                                                        (similar to the existing paper submission process using fax cover
+                                                                                        sheets or regulatory forms) became evident. As a consequence, local
+                                                                                        guidance has been introduced to transmit additional information
+
+                                                                       2
+                                                                                                            Last Update : March 2005
+
+
+
+
+                                       E2B Questions and Answers (R5)
+ Date of                              Questions                                                          Answers
+Approval
+                                                                                accompanying each ICSR:
+                                                                                For EU Regulators: see E2B section B.4.k.4.
+                                                                                For FDA: Field B.4.k.4.1. should contain the NDA, BLA or STN
+                                                                                number in the appropriate format.
+                                                                                For MHLW: Each ICSR should be accompanied by a corresponding
+                                                                                J-file, as detailed in the relevant MHLW guidance documents.
+
+
+6   July   Question generated by the E2B Implementation Working Group :
+    2003   E2BM IWG0007                                                         For EU Regulators: ICSRs in English are generally accepted.
+           What language should I use for an ICSR transmission?                 However, there can be local requirements for a translation of the
+                                                                                case narrative in the official local language.
+                                                                                For FDA: English
+                                                                                For MHLW: Japanese
+
+7   July   Question generated by the E2B Implementation Working Group :
+    2003   E2BM IWG0008                                                         The current structure of E2BM includes fields B.4.k.18.1-4, which
+           How can I submit a causality or scientific assessment in either an   allow the sender to indicate such assessments for each drug-event
+           algorithmic or text representation in the current E2BM format?       combination.
+                                                                                Additionally, field B.5.4 can be used to further elaborate the
+                                                                                sender’s position or assessment. Local regulatory requirements
+                                                                                regarding expedited and periodic reporting determine whether
+                                                                                inclusion of sponsor assessments are necessary.
+
+
+
+
+                                                                    3
+                                                                                                                    Last Update : March 2005
+
+
+
+
+                                       E2B Questions and Answers (R5)
+ Date of                             Questions                                                                   Answers
+Approval
+
+8   July   Question generated by the E2B Implementation Working Group :
+    2003   E2BM IWG0009                                                              If no information on the primary source is available, section A.2.1
+           How can I identify the primary source and the reporter qualification      should identify the Health Authority as the primary source.
+           when an ICSR is forwarded by Health Authorities with minimal or no        Field A.2.1.4 ‘Qualification’ should be populated with a code of “3”
+           information on the primary source?                                        (Other health professional).
+                                                                                     Additionally, field A.1.4 ‘Type of report’ should be populated with a code
+                                                                                     of “4” (Not available to sender (unknown), if appropriate.
+
+
+9   July   Question generated by the E2B Implementation Working Group :
+    2003   E2BM IWG0010                                                              The code list of ‘Study type’ in field A.2.3.3. is very short, so the
+           How can I identify the study name, study number, the patient, and the     type of study should be characterised more clearly in the study
+           drug in clinical trials to be reported to the EU regulators and MHLW in   name. For a more explicit description of the study beyond 100
+           the E2BM format?                                                          characters, the full study name should be given in the case narrative.
+                                                                                     In addition, some regulatory authorities request the additional
+                                                                                     submission of a regulatory study number (e.g. EUDRACT number).
+                                                                                     For this situation, the study name in element A.2.3.1 should be a
+                                                                                     concatenation of the EUDRACT number and the ‘Study name’, i.e.,
+                                                                                     EUDRACT number-Study name.
+                                                                                     The ‘Study number’ in field A.2.3.2 should be the sponsor study
+                                                                                     number.
+                                                                                     The patient identification in a clinical trial can be transmitted in
+                                                                                     field B.1.1.1d ‘Patient investigation number’. Note that multiple
+                                                                                     elements from the source database, like Center- Patient and random
+                                                                                     number, should be concatenated in this element to assure a unique
+                                                                                     patient identification.
+                                                                                     The trial drug identification is possible through the usual elements
+
+                                                                   4
+                                                                                                                       Last Update : March 2005
+
+
+
+
+                                         E2B Questions and Answers (R5)
+ Date of                               Questions                                                                    Answers
+Approval
+                                                                                          for the description of the suspected drug B.4.k.2.1 and B.4.k.2.2. For
+                                                                                          some countries, the project-related regulatory drug identification
+                                                                                          number can be submitted in field B.4.k.4.
+                                                                                          The present version of E2BM allows for the distinction of unblinded
+                                                                                          vs. blinded information.
+
+10   July   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0011                                                                  The drug section B.4 is a repeatable block.
+            There might be cases where, for one drug, and more than one                   If for one drug there is information on multiple
+            formulation/dosage, lot number or indication are provided. How should         dosages/formulations or indications, the entire section should be
+            this information be presented in the electronic transmission?                 repeated to capture all the information.
+                                                                                          For lot numbers, the guidance allows for multiple batch/lot numbers
+                                                                                          in the same field B.4.k.3. However, it is recommended that the drug
+                                                                                          section B.4 be repeated.
+
+11   July   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0013
+                                                                                          If an incomplete date of birth is reported, then the field B.1.2.2.
+            Field B.1.2.1 ‘Patient birth date’ provides for population with a full date   ‘Age at the time of onset of reaction/event’ should be used, as
+            format including day, month, year. If incomplete dates are reported, how      indicated in the user guidance. Alternatively, field B.1.2.3 ‘Patient
+            should these be presented?                                                    age group (as per reporter)’ can be used to indicate the age of the
+                                                                                          patient.
+
+12   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0015
+                                                                                          All reports affecting a foetus or an unborn child should be recorded
+            Do the concepts of parent child reporting as described in the ICH             as parent-child reports with the appropriate sections of E2B(M)
+            E2B(M) guideline also apply to a foetus or an unborn child?                   completed.
+
+
+                                                                      5
+                                                                                                                        Last Update : March 2005
+
+
+
+
+                                         E2B Questions and Answers (R5)
+ Date of                                Questions                                                                    Answers
+Approval
+
+13   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0017                                                                  It might be advisable to obtain additional information from the
+            Where in the E2B(M) message should a patient's drug allergy history be        primary reporter.
+            reported e.g.,                                                                If it is the first allergic reaction for the patient and allergy testing
+            Reporter has stated that the patient has an allergy to aspirin. There is no   results are available, they can be recorded along with other ADR-
+            indication in the report as to whether the patient previously took the        related terms. For example, the reaction itself is coded to the PT
+            medication as treatment and had an allergic reaction or whether this          "Drug hypersensitivity" (or a more descriptive LLT) in B.2.i.1 or
+            knowledge came from patch testing.                                            B.2.i.2. In addition, the testing results are recorded by use of the PT
+            In addition, reports of drug allergy history are often subjective and can     "Skin test positive", or ”Allergy test positive" (or their more
+            be erroneous. MedDRA terms are available for allergies to insulin and a       descriptive LLTs) in B.2.i.1 or B.2.i.2.
+            few antibiotics (sulfonamide, penicillin) but few drugs are specifically      Relevant past drug history, such as a history of allergy to a
+            named in conjunction with the allergy.                                        particular drug, can be reported in repeatable section B.1.8, using
+                                                                                          the suspect drug name and MedDRA terms in the indication and
+                                                                                          reactions fields.
+                                                                                          The information could also be reported in section B.1.7.1,
+                                                                                          "Structured information on relevant medical history..." by using the
+                                                                                          PT "Drug hypersensitivity" (or a more descriptive LLT) under
+                                                                                          "Disease / surgical procedure / etc." , and the name of the drug
+                                                                                          under "comments". This latter field is not searchable in most
+                                                                                          databases and thus this is not the preferred option.
+
+14   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0018                                                                  This is a medical judgment that should be made by the medically-
+            What is the time frame for a drug to be included in the drug history          trained reporter and evaluator (e.g., in the company or health
+            section or as a concomitant drug?                                             authority).
+                                                                                          The decision should be based on the elimination half-life of the drug
+                                                                                          and the known pharmacodynamic effects of the drug in that
+
+                                                                       6
+                                                              Last Update : March 2005
+
+
+
+
+           E2B Questions and Answers (R5)
+ Date of   Questions                                       Answers
+Approval
+                               particular patient (for example, a patient with known renal or liver
+                               impairment).
+                               If it is unlikely that the product is still in the body and if there are no
+                               biologic effects known or suspected in that patient, the product
+                               should be listed in the medical history.
+                               If the drug is still in the body or if there is a suggestion of biologic
+                               activity (even if the kinetics suggest complete elimination already)
+                               and if the reporter or the evaluator feel there is a possibility that the
+                               product played a role in the AE, then the product should be listed as
+                               a suspect drug. If the reporter and evaluator both agree that it is not
+                               a suspect drug, it should be listed as a co-medication (concomitant
+                               medication).
+                               It is difficult to give an absolute time interval between the ingestion
+                               or use of the drug and the appearance of the AE. This is a medical
+                               judgment.
+                               Overall, a conservative approach should be taken and if there is any
+                               doubt, the product should be considered a suspect drug. If there are
+                               critical or controversial issues to be discussed in regard to this
+                               judgment they can be briefly mentioned in the narrative.
+                               As a general principal all drugs that were completed/discontinued
+                               before the start of the treatment with the suspect(ed) drug(s) should
+                               be included in the ‘Relevant drug history’ section (B.1.8). Any
+                               drug(s) that are not suspected of causing the event or reaction and
+                               that are administered to the patient at the time the case is reported
+                               should be listed as concomitant medication.
+
+
+
+
+                       7
+                                                                                                                     Last Update : March 2005
+
+
+
+
+                                          E2B Questions and Answers (R5)
+ Date of                                Questions                                                                  Answers
+Approval
+
+15   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0019                                                                 As a general principle it is recommended that the sender structure all
+            Based on current experience it has become evident that the information       available information on the case to the highest possible extent in
+            collected for many of the E2B(M) fields is exceeding the current field       the currently available E2B(M) fields.
+            lengths (e.g., A.1.8.2 ‘List of documents held by the sender’, A.2.3.1       The E2B(M) standards should be adhered to. Each sender is
+            ‘Study name’, B.4.k.6 ‘Dosage text’, B.2.i.0 ‘Reaction/event as reported     responsible for managing the information in the appropriate way.
+            by primary source’, B.5.1 Case narrative’, B.5.2 ‘Reporter comment’).
+            As the information can be critical to the report, there is the possibility
+            that the sender organisation could get into legal problems.
+
+16   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0022                                                                 This answer was revised on 18 November 2004; the revision is
+     And    We have an issue on reporting pregnancy cases which we would be very         indicated below in bolded text.
+     Nov.   happy to get your opinion on:                                                The User Guidance, section B.1 (patient characteristics) states that
+     2004   We have a study on pregnant women concerning diabetic patients.              in cases where a fetus or nursing infant sustains an adverse
+            Up to 60% of these deliver by caesarean section (CS) either planned or       reaction/event, information on both the parent and child/fetus should
+            emergency.                                                                   be provided (referred to as parent-child/fetus report). If there has
+            We suggest submitting linked serious adverse events reports as follows:      been no reaction/event affecting the child/fetus the parent-child
+                                                                                         fetus report does not apply. For those cases describing fetal demise
+            Scenario 1: Foetal distress and CS: One case on foetus (foetal distress),    or early spontaneous abortion, only a parent report is applicable. If
+            but none one the mother (CS). Follow-up on foetus: Event can be              both the parent and the child/fetus sustain adverse events, two
+            recoded to e.g., brain hypoxia: Outcome of event on foetus: e.g.,            reports should be provided, but they should be linked using sections
+            recovered or recovered with sequelae of brain damage. If the mother          A.1.12 in each report. When only the child/fetus has an adverse
+            suffers a complication e.g., an infection in the wound, this could be        reaction/event (other than early spontaneous abortion/fetal demise),
+            another adverse event.                                                       the information provided in this section applies to the child/fetus
+            Scenario 2: Mother suffers from pre-eclampsia and the child is fine. One     and the characteristics concerning the parent who was the source of
+            AE of pre-eclampsia on the mother. No event on the child.                    exposure should be provided in section B.1.10.
+
+
+                                                                        8
+                                                                                                                    Last Update : March 2005
+
+
+
+
+                                       E2B Questions and Answers (R5)
+ Date of                              Questions                                                                  Answers
+Approval
+
+            Scenario 3: Mother suffers from pre-eclampsia and the child is small and   Scenario 1: As the author of the question suggests, only one SAE
+            a complication on the child occurs. One AE of pre-eclampsia on the         report should be completed for the foetus mother, with the AE of
+            mother. Just one code of Pre-eclampsia? or two codes one of pre-           foetal distress (recoded later to brain hypoxia). The caesarean
+            eclampsia and one of CS, one or more events on the child.                  section should not be considered an AE for the mother. The
+                                                                                       mother’s characteristics, should be captured in B.1.10.1 with the
+                                                                                       caesarean section as relevant medical history (B.1.10.7).
+                                                                                       Scenario 2: As the author of the question suggests, only one SAE
+                                                                                       report should be completed for the mother, with the AE of pre-
+                                                                                       eclampsia. No events are reported for the child therefore a linked
+                                                                                       SAE report is not called for.
+                                                                                       Scenario 3: Two linked SAE reports should be submitted: The
+                                                                                       mother’s report should have the AE pre-eclampsia; the report for the
+                                                                                       foetus should have a term for foetal complication. The term pre-
+                                                                                       eclampsia would only apply to the mother’s case. Section A.1.12
+                                                                                       (ID number of the linked report) should be completed for both the
+                                                                                       mother and child’s case.
+
+17   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0026 and E2BM IWG0037                                              All adverse reactions/events that occur at any point after
+            Can you provide more detailed user guidance on the use of ‘Term            introduction of the suspect drug/vaccine should be reported in
+            highlighted by the reporter’ (B.2.i.3)?                                    E2B(M) section B.2 . Field B.2.i.0 should be used to report all
+                                                                                       reactions/events. Each reaction/event reported in the field B.2.i.0
+                                                                                       should be coded in the fields B.2.i.1 (MedDRA LLT) or B.2.i.2
+                                                                                       (MedDRA PT) or both, depending on regional preference. Field
+                                                                                       B.2.i.3 "Term highlighted by the reporter" is an optional field that, if
+                                                                                       used, should be correlated with medical concept(s) listed in field
+                                                                                       B.2.i.0. B.2.i.3 should be used to categorize the reactions/events as
+                                                                                       to (a) whether the medical concept was the reason the reporter
+
+
+                                                                    9
+                                                                                                                    Last Update : March 2005
+
+
+
+
+                                        E2B Questions and Answers (R5)
+ Date of                               Questions                                                                 Answers
+Approval
+                                                                                      contacted the company and (b) whether the medical concept is
+                                                                                      serious according to the company. If field B.2.i.3 is used, a single
+                                                                                      entry is selected from four listed numeric responses (1-4). The
+                                                                                      optional entries in B.2.i.3 should always map to entries in B.2.i.0.
+                                                                                      This field is intended for the identification of a specific diagnosis as
+                                                                                      identified by the reporter e.g., if the reporter specifies flu-like
+                                                                                      syndrome comprising of fever, chills, sneezing, myalgia and
+                                                                                      headache, then flu-like syndrome is the highlighted term.
+                                                                                      If only one event is cited in a case report, this one is by implication
+                                                                                      considered highlighted by the reporter.
+                                                                                      This field is optional for completion in the EU and US but is
+                                                                                      mandatory in Japan for all complete case report types. For details,
+                                                                                      please consult MHLW guidance.
+
+18   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0027                                                              DTD version 2.1 cannot currently be modified. Therefore, it is not
+            When is it intended to introduce a repeatable indication section within   possible to introduce a repeatable ‘indication’ section within the
+            the drug section?                                                         ‘Drug(s) information’ section B.4.
+                                                                                      If for one drug there is information on multiple indications, the
+                                                                                      entire section B.4 should be repeated to capture all the specified
+                                                                                      indications (please refer also to user guidance as provided in
+                                                                                      Question # 10, E2BMIWG0011).
+
+19   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0028                                                              The fields M.1.7a ‘Message date format’ and M.1.7b ‘Message date’
+            When is it intended to add the time zone information in M1.7 ‘Message     allow the specification of the exact message date including, year,
+            date’?                                                                    month, day, hour, minute and second.
+
+
+                                                                     10
+                                                                                                                      Last Update : March 2005
+
+
+
+
+                                         E2B Questions and Answers (R5)
+ Date of                               Questions                                                                   Answers
+Approval
+
+                                                                                         Information on the time zone cannot currently be accommodated in
+                                                                                         DTD version 2.0 or 2.1 since the specifications cannot be modified.
+                                                                                         In general, the time specified in M.1.7 should always reflect the
+                                                                                         sender’s time and time zone.
+
+20   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0029                                                                 All seriousness criteria as specified in field A.1.5.2 ‘Seriousness
+            Practical experience has shown that it is important to capture seriousness   criteria’ apply to the case as a whole.
+            criteria at reaction/event level.                                            Field B.2.i.3 ‘Term highlighted by the reporter’ can be used to
+            How can this be handled within the current E2B(M) guideline?                 identify the seriousness of each reaction/event that the primary
+                                                                                         source indicated was a major concern or reason for reporting the
+                                                                                         case.
+
+21   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0031                                                                 There is no ICH standard procedure for exchanging certificates (or
+            For some time I have been looking, unfortunately without success, for an     public keys) of encryption software. However, in general, the use of
+            official message definition for a message to exchange company profiles       safe and reliable procedures is recommended.
+            including certificates between the organisations.                            The procedures for exchanging certificates and public keys between
+            Is an official standardized message for this purpose available and if so     health authorities and industry are specified in the regional
+            where can I get the guideline / DTD / schema from?                           legislation or guidelines.
+                                                                                         EU: http://eudravigilance.emea.eu.int
+                                                                                         Japan: http://www.pharmasys.gr.jp/e2bm2/e2bm2_index.html
+                                                                                         (Notification No.0630004/No.0630006 dated on 30 June 2003).
+                                                                                         US: http://www.fda.gov/cder/aerssub
+
+
+
+
+                                                                     11
+                                                                                                                      Last Update : March 2005
+
+
+
+
+                                        E2B Questions and Answers (R5)
+ Date of                               Questions                                                                    Answers
+Approval
+
+22   Nov.   Question generated by the E2B Implementation Working Group :
+     2003   E2BM IWG0034                                                                The purpose of the E2B(M) document is to standardize the data
+            ICHE2B(M) refers to the basic elements for developing an electronic         elements for the transmission of ICSRs. For advice on describing
+            Serious Adverse Reaction Form.                                              syndromes, please refer to the latest edition of the ICH document
+            In section B.2, Reaction(s)/Event(s) Description, it seems that more than   "MedDRA Term Selection: Points to Consider" as published at
+            one reaction could be described.                                            http://www.ich.org. At the time of this writing, advice is provided
+            Does this mean that a syndrome should be divided into the different         in sections on "Diagnosis reported with signs and symptoms" and
+            symptomatologies defining this syndrome (e.g., should flu syndrome be       "Provisional diagnoses."
+            divided into headache, joint aches, etc.) In that case, and as far as I     B.2.i.1 and B.2.i.2 are repeatable fields, and a separate block should
+            understood, there is a concept discrepancy because requirements also        be used for each reaction/event term for the purpose of
+            says that a different form should be used for each serious adverse event.   accommodating multiple reactions within a single report. A
+                                                                                        separate form should not be used for each serious adverse event
+                                                                                        occurring in the same patient with the same suspect product.
+
+
+23   June   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0037                                                                (a)   Yes, the company should send a new message, updating the
+            A serious case was sent electronically by a company to a Regulatory               previous report with the new information, indicating that the
+            Authority. Meanwhile, due to follow-up information received at the                case is now non-serious. The new information should be
+            company, this case is now determined to be non-serious.                           provided and, in addition, the fields below should be populated
+            (a) Should the company send a new message indicating that the case is             as follows:
+                now non-serious?                                                              A.1.0.1: same identifier as in the initial report
+            (b) Should the company send a new message to nullify the case in the              A.1.10.2: same identifier as in the initial report
+                Regulatory Authority's database?                                              A.1.5.1: value = no
+            (c) If the case becomes serious again, should the company send a new              A.1.7: date of receipt of the most recent information.
+                message with the same <safetyreportid>?
+                                                                                        (b)   The company should not send a new message to nullify the
+
+
+                                                                    12
+                                                                                                                     Last Update : March 2005
+
+
+
+
+                                        E2B Questions and Answers (R5)
+ Date of                               Questions                                                                  Answers
+Approval
+                                                                                              case in the Regulatory Authority's database.
+                                                                                        (c)   Yes, this would be new information, and a follow-up report
+                                                                                              would be appropriate. The same identifiers A.1.0.1 and
+                                                                                              A.1.10.2 for the link to the initial ICSR should be used.
+
+24   June   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0038
+            In case of miscarriage:                                                     (a)   See the answer to Question E2B(M) Q&A # 16
+            (a) Should an ICSR be prepared for the parent, the fetus, or both the       (b)   Since the ICSR should be prepared only for the parent, the
+                parent and the fetus?                                                         seriousness criterion is “other medically important condition.”
+            (b) For the ICSR, should the seriousness criterion be "other medically            But, depending on the parent’s condition, the seriousness
+                important condition" rather than "result in death?"                           criterion could be life-threatening and/or hospitalization.
+            (c) Should the outcome of the parent’s condition be entered in B.2.i.8      (c)   Yes, the outcome of the parent’s condition should be entered
+                (outcome of reaction/event at the time of last observation)?                  in B.2.i.8.
+
+
+25   June   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0040
+            How should field A.1.6 (the date report was first received from source)     (a)   Field A.1.6 should be populated with the date the
+            be populated, taking into consideration the recommendations of the ICH-           information is received from the source. This information
+            E2D guideline:                                                                    should fulfill the recommendations of the current ICH
+            (a) Is it the date when the MAH receives a case report that fulfills              E2B(M)guideline, Section 1.5, “Minimum information” and
+                minimum criteria for reporting? Or, the date when the sender                  the ICH E2D guideline, Section 4.2, “Minimum information
+                receives the information that fulfills minimum criteria regardless of         for reporting.” The minimum information for the
+                reportability from the primary source?                                        transmission of a report should include at least one
+            (b) For example, what if the initial report was obtained on 01 May for            identifiable reporter (section A.2), identifiable patient
+                the non-serious case and was not reported to the relevant regulatory          (section B.1), one reaction/event (section B. 2), and one
+
+
+                                                                    13
+                                                                                                                      Last Update : March 2005
+
+
+
+
+                                        E2B Questions and Answers (R5)
+ Date of                              Questions                                                                    Answers
+Approval
+                agency; then on 10 May, what if follow-up information became                  suspect drug (section B.4).
+                available that necessitated expedited reporting because the case was    (b)   In this example, in the field A.1.6, the initial report date and
+                determined to be serious and unlabeled?                                       the follow-up report date are both 01 May. In the field
+                                                                                              A.1.7, the most recent information available date is 01 May
+                                                                                              for the initial report and 10 May for the follow-up report.
+                                                                                              Whether or not this case safety report should be reported to
+                                                                                              the relevant regulatory authority will depend on the local
+                                                                                              authorities.
+
+
+26   June   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0042                                                                Release 1.0 of v2.1 DTD had errors that were corrected, which
+            What is the difference between releases 1.0 and 2.0 of the v2.1 DTD? Is     resulted in release 2.0 of v2.1 DTD. Release 1.0 should not be used.
+            either one acceptable for use?                                              Release 2.0 should be used.
+
+
+27   Nov.   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0046                                                                When a case report A is to be linked to case report B by a company
+            Case A is linked with Case B.                                               X, the field A.1.12 of both reports should be populated. In case
+            When case B is transmitted in E2B format, should A.1.12 field in the file   report A the field A.1.12 should capture the value of the field
+            contain A.1.0.1 Safety Report Id or A.1.10 Company Number for case          A.1.10.1 (if the sender is a regulator) or A.1.10.2 (if the sender is a
+            A?                                                                          company) as the field appears in case report B.
+                                                                                        Similarly, in case report B, the field A.1.12 should capture the value
+                                                                                        of the field A.1.10.1 (if the sender is a regulator) or A.1.10.2 (if the
+                                                                                        sender is a company) as the field appears in case report A.
+
+
+
+
+                                                                    14
+                                                                                                                Last Update : March 2005
+
+
+
+
+                                         E2B Questions and Answers (R5)
+ Date of                                Questions                                                            Answers
+Approval
+
+
+28   Nov.   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0047
+            A man started medications before his partner became pregnant. But she   (a) Yes. In this case the ADR should be the miscarriage
+            has a miscarriage now.                                                      experienced by the mother.
+            (a) Is the ADR a miscarriage?                                           (b) The patient should be the mother. Per the user guidance, in case
+            (b) Is the patient of the report the father or mother?                      of fetal demise or early spontaneous abortion, only a parent
+            (c) Is the route of administration how the father took the medicine?        report is applicable. The sections B.1.1 to B.1.8 should be
+                                                                                        completed.
+                                                                                    (c) Yes. The route of administration should be how the father was
+                                                                                        given the suspect medication. But while the characteristics of
+                                                                                        the suspect drug should be captured in section B.4, it should be
+                                                                                        clearly mentioned in field B.4.k.19 (additional information on
+                                                                                        drug) that the suspect medication was taken by the father. Since
+                                                                                        it’s a mother’s report, the route of administration (B.4.k.8.)
+                                                                                        should be indicated as unknown.
+
+
+29   Nov.   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0048                                                            (a) Yes. The report should be submitted as a parent-child/fetus
+                                                                                        report. The patient should be the baby.
+            A man started medications before his partner became pregnant. The
+            baby was born with ADR. Are the following statements correct?           (b) Yes, B.1.10 should be populated with the father's data.
+            (a) A report should be submitted as a parent-child/fetus report.        (c) Yes, in this case, not enough information was provided to
+                                                                                        determine the route of administration of the suspected drug to
+            (b) B.1.10 captures the data of the father.                                 the baby. The route of administration should be indicated as
+            (c) Route of administration is unknown.                                     unknown.
+
+
+                                                                     15
+                                                                                                                      Last Update : March 2005
+
+
+
+
+                                         E2B Questions and Answers (R5)
+ Date of                               Questions                                                                    Answers
+Approval
+
+
+30   Nov.   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0050
+            Given the user guidance in the E2BM guideline and question # 10               (a) For scenario 1, if the drug treatment was continuous, drug “X“
+            (E2BM IWG 0011) in the Q&A document, please describe the preferred                should be listed in B.4.k.2 (B.4.k.2.1, Proprietary medicinal
+            use of B.4.k.15a for the following two scenarios. The reports are from            product name, and B.4.k.2.2, Active drug substance name) with
+            spontaneous sources and exact dates of drug administration are unknown            <3> populating field B.4.k.15a (Duration of drug
+            in both instances:                                                                administration) and <803> (week) populating field B.4.k.15b
+            Scenario 1: Identifiable patient received drug "X" p.o. in hospital for one       (Duration of drug administration unit). Fields B.4.k.15a and
+            week and then the same drug/form/dose for two weeks at home. There                B.4.k.15b would not need to be repeated. However, if treatment
+            was a serious, unexpected event and an identifiable reporter, etc.                was stopped between hospital and home, it would be preferred
+            (a) For scenario 1, would it be necessary to repeat B.4.k.15a? That is,           to repeat drug “X“ in block B.4.k.2 (repeat entries in both field
+                should a single entry of <3> populate the duration field (B.4.k.15b           B.4.k.2.1 and field B.4.k.2.2), with values of <1> and <2>
+                units entry <803> week) or should the related field repeat with the           populating the corresponding duration fields (B.4.k.15a) and
+                drug listed twice with <1> and <2> populating the corresponding               <803> (week) populating the two unit fields (B.4.k.15b).
+                B.4.k.15a field, respectively?                                            (b) For scenario 2, drug “X“ should be listed twice in the repeating
+            Scenario 2: Identifiable patient received drug "X" i.v. in hospital for one       block B.4.k.2 with values of <1> and <2> populating the two
+            week and then took the same dose but a different formulation of the               corresponding duration fields (B.4.k.15a) and <803> populating
+            same drug/dose p.o. for two weeks at home. There was a serious,                   both of the units fields (B.4.k.15b). The two routes of
+            unexpected event and an identifiable reporter, etc.                               administration can be indicated by providing separate entries of
+                                                                                              <042> (Intravenous not otherwise specified) and <048> (Oral)
+            (b) For scenario 2, would B.4.k.15a repeat? That is, should a single              in the corrresponding B.4.k.8 fields (Route of administration).
+                entry of <3> populate the duration field or would it be preferable to
+                show the two formulations separately and with two separate entries        (c) For Scenario 2, a duration value of <3> in field B.4.k.15a would
+                in the respective duration fields, <1> and <2> for the i.v. and p.o.          not be considered appropriate.
+                form/administration?
+            (c) Should, for Scenario 2, the drug be listed twice (different forms, per
+
+
+                                                                     16
+                                                                                                                    Last Update : March 2005
+
+
+
+
+                                        E2B Questions and Answers (R5)
+ Date of                               Questions                                                                 Answers
+Approval
+                Q&A 10) and the duration for BOTH show as 3?                           (d) An adjustment in the structured data fields need not be made for
+            (d) Should an adjustment be made in the E2B message if there was a             a known missed dose/day or two in either scenario (in
+                known missed dose/day or two in either scenario (to cover the              accordance with the "intermittent" user guidance); descriptive
+                "intermittent" user guidance)?                                             information can be provided in the dosage text field (B.4.k.6).
+
+
+31   Nov.   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0051                                                               (a) If an event is spontaneously reported to a company about the
+            ICH E2D states: For regulatory purposes, if an event is spontaneously          patient who took that company's drug, and the relationship is
+            reported, even if the relationship is unknown or unstated, it meets the        unstated, it implies a suspected causal relationship to the drug.
+            definition of an adverse drug reaction.                                        However, fields B.4.k.18.1 through B.4.k.18.4 should be left
+            (a) In the case of a spontaneous report with an unstated relationship,         blank unless otherwise required by local regulation.
+                does that imply that the fields B.4.k.18.1 through B.4.k.18.4 should   (b) The company's causality assessment can be captured in fields
+                be populated with the causality assessment “possible” for all the          B.4.k.18.1 through B.4.k.18.4 and the sender’s comments can be
+                drugs?                                                                     captured in field B.5.4.
+            (b) Can the company have a different opinion from the reporter and
+                state the causality with the same drug is unrelated or unlikely?
+
+
+32   Nov.   Question generated by the E2B Implementation Working Group :
+     2004   E2BM IWG0053                                                               The proprietary medicinal product name of the fixed combination
+            A company wishes to report a fixed combination medicinal product (e.g.,    product should be entered in B.4.k.2.1. The active substance for the
+            ace inhibitor 20 mg and diuretic 12.5 mg). How should we code this         ace inhibitor should be entered in B.4.k.2.2.
+            information in section B.4, taking into account the need to provide the    B.4.k.2.2 should be repeated and the active substance for the
+            structured dosage information for this combination?                        diuretic should be repeated.
+                                                                                       The dosage information should be entered in B.4.k.6 as free text.
+                                                                                       In Japan, codes are available for approved combination drugs and
+
+                                                                     17
+                                                                                                                      Last Update : March 2005
+
+
+
+
+                                           E2B Questions and Answers (R5)
+ Date of                                 Questions                                                                 Answers
+Approval
+                                                                                         can be used in the appropriate fields: B.4.k.2.1 (proprietary
+                                                                                         medicinal product name) and B.4.k.2.2 (active substance name).
+
+33   Nov.     Question generated by the E2B Implementation Working Group :
+     2004     E2BM IWG0054
+                                                                                         (a) and (b) By definition a spontaneous report contains suspected
+              If a report is forwarded to a company by a Health Authority, should the    adverse reactions (i.e., a possible causal relationship is suspected but
+              company consider that:                                                     not established). However, there is no universally accepted
+              (a) the Health Authority's causality assessment is at least “possible”?    definition for "possible" in the scale of causality assessment. It is
+              (b) the reporter’s causality assessment is also at least “possible”?       therefore not possible to provide a precise answer to this question.
+                                                                                         It is up to the company and receiver to define causality assessment
+                                                                                         method and classify the case-reports accordingly.
+
+34   Nov.     Question generated by the E2B Implementation Working Group :
+     2004     E2BM IWG0055                                                               To provide structured information in B.4.k.5 (Structured dosage
+              Use of Elements:                                                           information), the information should be provided in the relevant
+              -- B.4.k.5.3 <drugseparatedosagenumb>                                      fields. However, if the data are incomplete or difficult to structure,
+                                                                                         the available information should be provided in B.4.k.6 (Dosage
+              -- B.4.k.5.4 <drugintervaldosageunitnumb>                                  text).
+              -- B.4.k.5.5 <drugintervaldosagedefinition>
+            Can you confirm that it is the case that if any one of the above three
+            elements is provided then all three must be provided, as sending only some
+            of these elements gives information that cannot be interpreted?
+
+
+
+
+                                                                        18
+
