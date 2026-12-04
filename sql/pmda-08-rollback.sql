@@ -1,0 +1,15 @@
+-- PMDA set 08: sign-off of 7 past editions (history, shown as superseded) and 3 texts newly confirmed current. The 2006 EPPV notice copy is stamped draft (案１) and stays draft.
+-- Only if needed. Restores the library to its state before this set: rows this set published go back to draft (library revision 'rejected'), rows it withdrew or revised that were published at load go back to their load-time text.
+insert into public.pv_requirement_versions (requirement_key, revision, supersedes, body, review_status, review_note, reviewed_at, document_version_id)
+select l.requirement_key, l.revision + 1, l.id, p.body,
+  case when exists (select 1 from public.pv_curation_verifications z where z.pass in ('pmda-hist-signoff-1','pmda-hist-signoff-2') and z.state_before='published' and (z.curated_id=c.id or z.result_curated_id=c.id)) then 'approved' else 'rejected' end, 'Rollback of PMDA set 08 sign-off', clock_timestamp(), l.document_version_id
+from public.pv_curated_requirements c
+join lateral (select * from public.pv_requirement_versions x where x.requirement_key=c.requirement_key order by revision desc limit 1) l on true
+left join public.pv_requirement_versions p on p.id = coalesce(l.supersedes, l.id)
+where c.document_version_id in ('03888faa-dfb9-42ba-978a-fb6605d0a428','5e3e01a8-79ec-4152-b4d4-307d8544c853','2e35b079-3811-445e-814a-3a571f070b30','4002c447-b773-4b90-8ca2-0ecaa9a5223f','b7a36927-bca1-49e7-bd31-c45b4bb94c60','3cfed806-f931-40a1-a286-a55b63260201','825de6f1-5c80-402b-a64e-eaae9a93737f','1ce76da6-e958-4b4f-b6b0-16635e4e347a','062bf6e7-e9ce-435b-9416-eba072bb84a1','59beedb3-c2ac-4dc1-a7f6-9c60f46d5df1')
+  and (c.id in (select result_curated_id from public.pv_curation_verifications where pass in ('pmda-hist-signoff-1','pmda-hist-signoff-2')) or c.id in (select curated_id from public.pv_curation_verifications where pass in ('pmda-hist-signoff-1','pmda-hist-signoff-2')))
+  ;
+update public.pv_curated_requirements c set state=case when v.state_before='published' then 'published' else 'draft' end, decided_at=case when v.state_before='published' then c.decided_at else null end
+from (select distinct on (curated_id) curated_id, state_before from public.pv_curation_verifications where pass='pmda-hist-signoff-1' order by curated_id, verified_at) v where v.curated_id=c.id and c.document_version_id in ('03888faa-dfb9-42ba-978a-fb6605d0a428','5e3e01a8-79ec-4152-b4d4-307d8544c853','2e35b079-3811-445e-814a-3a571f070b30','4002c447-b773-4b90-8ca2-0ecaa9a5223f','b7a36927-bca1-49e7-bd31-c45b4bb94c60','3cfed806-f931-40a1-a286-a55b63260201','825de6f1-5c80-402b-a64e-eaae9a93737f','1ce76da6-e958-4b4f-b6b0-16635e4e347a','062bf6e7-e9ce-435b-9416-eba072bb84a1','59beedb3-c2ac-4dc1-a7f6-9c60f46d5df1');
+update public.pv_curated_requirements set state='rejected' where id in (select result_curated_id from public.pv_curation_verifications where pass in ('pmda-hist-signoff-1','pmda-hist-signoff-2') and result_curated_id is not null and result_curated_id <> curated_id);
+delete from public.pv_curation_verifications where pass in ('pmda-hist-signoff-1','pmda-hist-signoff-2');
