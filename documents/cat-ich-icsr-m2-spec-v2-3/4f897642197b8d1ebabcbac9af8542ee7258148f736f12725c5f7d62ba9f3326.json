@@ -1,0 +1,572 @@
+{
+  "schema_version": "public-document-key-info-v1",
+  "document_id": "cat-ich-icsr-m2-spec-v2-3",
+  "metadata": {
+    "title": "ICH M2 Electronic Transmission of Individual Case Safety Reports Message Specification (ICH ICSR DTD v2.1), v2.3",
+    "country": "INT",
+    "agency": "INT_ICH",
+    "edition": "Version 2.3 · with E2B(R2)",
+    "norm": "Technical instruction",
+    "topic": "Guideline · ICSR data elements",
+    "lifecycle": "Both",
+    "legal_basis": "Found in the ICH reconciliation (4 Dec 2026): ICH ICSR M2 Specification Document v2.3 (E2B(R2) DTD 2.1) The official text governs.",
+    "applicability": "See the official document for scope and applicability.",
+    "published_on": "",
+    "effective_on": "",
+    "source_status": "superseded"
+  },
+  "metadata_verification": "Source-register metadata; dates and legal status require human verification.",
+  "source_url": "https://admin.ich.org/sites/default/files/inline-files/ICH_ICSR_Specification_V2-3.pdf",
+  "original_sha256": "c11e5a681c16c13427585549f07095460bde179b45bc66ea546de0d5c0a21d8e",
+  "content_kind": "pdf",
+  "parser_version": "normative-rules-v4-tables",
+  "extraction_status": "partial",
+  "candidate_count": 67,
+  "excluded_paragraphs": 0,
+  "candidate_limit_reached": true,
+  "review_status": "pending",
+  "limitations": [
+    "English rule-based extraction; no GPT or paid API.",
+    "Candidates are not approved requirements. Read the original, qualifications and exceptions.",
+    "Scans, tables, other languages and implicit obligations may be missed. Zero candidates does not establish zero requirements."
+  ],
+  "candidates": [
+    {
+      "ordinal": 1,
+      "anchor": "page-4-paragraph-7",
+      "statement": "The guideline states that because of national and international agreements, rules, and regulations, ICSRs of adverse drug reactions and AE should be transmitted (e.g., US 21CFR314.80):",
+      "context": "To facilitate the standardization of the data elements for the transmission of ICSRs for both pre-approval and post-approval reporting periods, the ICH E2BM Expert Working Group prepared the guideline “Data Elements for Transmission of Individual Case Safety Reports.” The guideline standardizes the data elements for the transmission of ICSRs by identifying and defining the data elements for the transmission of all types of ICSRs, regardless of source and destination. This includes case safety reports for both pre- and post-approval periods and covers both adverse drug reaction and adverse event (AE) reports. • From identified reporting sources to regulatory authorities and pharmaceutical companies • Between regulatory authorities • Between pharmaceutical companies and regulatory authorities • Within authorities or pharmaceutical companies",
+      "fingerprint": "93c7b05e6c761584942f72def4ffce0ceb2f6f568f37cceda57850dea17650d7",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 2,
+      "anchor": "page-4-paragraph-8",
+      "statement": "• From identified reporting sources to regulatory authorities and pharmaceutical companies • Between regulatory authorities • Between pharmaceutical companies and regulatory authorities • Within authorities or pharmaceutical companies",
+      "context": "List governed by page-4-paragraph-7: The guideline states that because of national and international agreements, rules, and regulations, ICSRs of adverse drug reactions and AE should be transmitted (e.g., US 21CFR314.80): ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -5- • From clinical investigators, via the sponsor, to ethics committees • From authorities to the WHO Collaborating Centre for International Drug Monitoring.",
+      "fingerprint": "8dc216b69fb36436f2c500645d51d7b4d3d5f4096474d0c674e237b3fec8c3bb",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 3,
+      "anchor": "page-5-paragraph-8",
+      "statement": "2.1 Representation of the Electronic ICSR The ICH community agreed that the ICSRs, including pre-marketing and post-marketing adverse drug reactions and adverse drug events, should be gathered, managed, and distributed electronically, but there was a need to find consensus on how this should be done.",
+      "context": "This document also reflects modifications agreed to by the E2BM EWG during meetings from February 2000 through November 2000. The objective was to represent the document in a way that would make possible transfer of its contents from one database to another. In addition, the representation should use an international standard that is platform, application and vendor independent.",
+      "fingerprint": "b518c45426f4caae327b32578b853d0157c524246ef422c4492d70925179a2c7",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 4,
+      "anchor": "page-5-paragraph-9",
+      "statement": "The objective was to represent the document in a way that would make possible transfer of its contents from one database to another. In addition, the representation should use an international standard that is platform, application and vendor independent.",
+      "context": "2.1 Representation of the Electronic ICSR The ICH community agreed that the ICSRs, including pre-marketing and post-marketing adverse drug reactions and adverse drug events, should be gathered, managed, and distributed electronically, but there was a need to find consensus on how this should be done. This initiative relied on the previous work done by the EuroScape consortium that had defined the MEDADR safety report in EDIFACT (Electronic Data Interchange for Administration, Commerce and Transport). There was also a large tradition of standardization of health related messages in HL7 (Health Level Seven), a specification used for electronic data exchange of healthcare information. As a result, both EDIFACT and HL7 syntax were originally considered for the formal specification of the electronic message for the transmission of safety reports of adverse drug reactions and adverse drug even",
+      "fingerprint": "542f7c211dc2dc52814a6994b0393504819f8169c8b8605c4a31dea940b94ac2",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 5,
+      "anchor": "page-5-paragraph-11",
+      "statement": "However, the need to support multi-lingual characters and the time it takes to get a new message approved for use by the standards organizations made Standard Generalized Markup Language (SGML, ISO 8879:1986) a better alternative.",
+      "context": "This initiative relied on the previous work done by the EuroScape consortium that had defined the MEDADR safety report in EDIFACT (Electronic Data Interchange for Administration, Commerce and Transport). There was also a large tradition of standardization of health related messages in HL7 (Health Level Seven), a specification used for electronic data exchange of healthcare information. As a result, both EDIFACT and HL7 syntax were originally considered for the formal specification of the electronic message for the transmission of safety reports of adverse drug reactions and adverse drug events. SGML is an international standard for documents and it is also useful for the interchange of structured data. It presents some advantages:",
+      "fingerprint": "9bb6136ec82f5da1980240c5136dac49ecd71ef2292fbc1e0fe425e8af7d31fc",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 6,
+      "anchor": "page-7-paragraph-3",
+      "statement": "3.0 ESSENTIAL COMPONENTS Developing software specifications to meet requirements, such as those specified in the E2BM step 4 document version 4.4, requires an approach where the functional and procedural requirements are well understood and reflected accurately in the electronic message. The electronic message must constitute not only the definition of the data elements, but also maintain the required relationships between the elements for efficient information exchange. The development of the relational diagrams, an attribute list, numeric codes, and the ICH ICSR SGML DTD is a result of efforts to define software specifications to facilitate electronic submissions of ICSRs. The ICH ICSR message allows for the preparation of AE data sets that can accurately maintain and represent the intended purpose of the E2BM document. Section 3 of this ICSR specification document lists the essential components required to develop usable ICH ICSR messages.",
+      "context": "As a result of this activity, AE data can be extracted, populated, and electronically transmitted in the manner specified by the ICH ICSR message from safety and surveillance databases. 3.1 ICSR Relational Diagrams The following ICSR relational diagrams illustrate the relationship between the various sections and data elements defined in the E2BM step 4 document version 4.4 and the field attributes for the ICH ICSR message and DTD descriptors. A box in the relational view diagram represents the entire related section of the E2BM document and all the data elements in the related block of the attribute list. For example, box A.1 in the diagram, Identification of the Case Safety Report, represents the complete A.1 section of the E2BM document and the A.1 block of elements listed in the attribute list. To maintain the intent of the E2BM specifications and to represent the various mandatory,",
+      "fingerprint": "4d4c763b34aa2ea6f65dff6e10a1a6d0c8500754a40ee00c06d48be2e32cf9cd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 7,
+      "anchor": "page-10-paragraph-3",
+      "statement": "Fields within the single line border can occur once or not at all, while fields or blocks with a bold border might be repeated, and fields or blocks with a double line border might also be repeated, within the containing block. The ICH M2 field attribute list should be used to verify the accuracy and compliance of data entered when preparing an ICSR SGML data file.",
+      "context": "3.2 ICH ICSR Attribute List This ICSR specification document contains the ICH M2 attribute list with SGML descriptor names per the E2BM step 4 document version 4.4 in Attachment1. This ICSR attribute list contains the data element number, title, description, field length, field value, and DTD descriptor for each data element. The various elements are also grouped and numbered to match with the organization of the E2BM document. The attribute list has three types of blocks, depicted as a regular single line border, bold lined border, and double lined border. To help manage, route, identify, and track ICH ICSR messages in the three ICH regions, and to help automate electronic submissions of ICSRs, the M2 group has also defined the following elements for a message header section. The detailed specifications of these elements are mentioned in Appendix A.1.",
+      "fingerprint": "39a221d36174e679179b80e63efd606ffc7935f4a57d327a00ab635ba239b606",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 8,
+      "anchor": "page-10-paragraph-6",
+      "statement": "Message Type The message type contains information on the type of information being transmitted. It is specified in the M2 Recommendation 5.3. When creating an ICH ICSR message, the value of this field should be “ichicsr”.",
+      "context": "ICH ICSR Message Header This is a section header for the message header. This section assumes the establishment of an EDI trading partnership agreement that will help define the message number, sender ID, receiver ID, message date. Message Format Version The message format version contains the version number of the DTD and it is specified in M2 Recommendation 5.3. The value of the version number can be obtained from the documentation section of the ICH ICSR DTD.",
+      "fingerprint": "2d3168c76c11609a2cebe6873d513bee30daf0471da8bb03662b46217e960bf0",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 9,
+      "anchor": "page-13-paragraph-2",
+      "statement": "3.3 ICH ICSR DTD The DTD describes each element of the ICSR being transmitted and shows how the various elements relate to each other. Within the encoded text, the DTD specifies which elements are required and the order in which they should appear. According to the model specified in the DTD, each ICSR consists of one message header, followed by one or more ICSRs. Please refer to Appendix A.2 for a full text definition of this document. The original document can be obtained from the M2 website at the following URL: http://www.ifpma.org/m2-main.html.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -13- To make improvements to version 1.0 of the ICH ICSR DTD, the M2 Expert Working Group has made the following modifications that are reflected in ICH ICSR DTD, Version 2.0. The documentation section of version 2.0 contains the complete list of changes.",
+      "fingerprint": "d0a109e726c179fdbe336a12dc0123118613ab42f6a3aa179a8d2bf0424b2036",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 10,
+      "anchor": "page-15-paragraph-10",
+      "statement": "• There are several data elements that are MedDRA controlled fields. MedDRA version should be included for each term used. A data element for each MedDRA controlled field has been added to accommodate MedDRA version number. The ICSR attribute list and the DTD were changed to reflect these modifications.",
+      "context": "• A new data element was added to allow for reporting of events/reactions as reported, and as MedDRA Lowest Level Terms (LLT) and Preferred Terms (PT). The “as reported” and reaction term elements existed in the previous version. A new element was added allowing inclusion of both LLT and PT in the ICSR. The ICSR attribute list and the DTD were changed to reflect these modifications. • The use of report identification and sender identification elements has been clarified.",
+      "fingerprint": "da2bf85f7169bab2956d0d1f3cdcac24170772fe1e1e0b5ad3414af1c1e52d14",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 11,
+      "anchor": "page-15-paragraph-15",
+      "statement": "• Safety Report Version (ICH ICSR M2 Data Processing element) is not an E2BM data element, but rather should be used for technical transmission purposes.",
+      "context": "• The DCL (declaration) file for supporting the Shift JIS character set for encoding Japanese has been modified. ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -16-",
+      "fingerprint": "84c22ec7b71127480da87f5ef8d94f2b68fb7ea5d0b3aa24c826dc4083adcbe8",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 12,
+      "anchor": "page-16-paragraph-5",
+      "statement": "To meet the multi-language capabilities of the three regions, five different DCL files have been provided for use with the ICH ICSR, version 2.0 and the ICSR Acknowledgment Message DTDs. The receiver of the SGML message needs to know which of the five DCL files were used for the reports. For example, one way might be to use the trading partnership agreement to specify the type of DCL file that can be used for the submission.",
+      "context": "SGML was designed with the assumption that only one character set would be used within any one document. As such, an SGML declaration documents a single character set, and expects that any one SGML document will be encoded with a single character set. A single character set may be able to represent more than one language. The ASCII character set can only represent English, however the ISO 8858-1 character set can represent most of the Western European languages, and ISO 10646 (UNICODE) can represent almost all of the world’s currently written languages. The DCL files along with brief descriptions of their purpose are provided in Appendix A.3.",
+      "fingerprint": "a5b22ba61827508323386c44a11d9eeed373419f1ba01d3a45acca1011ed8dd4",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 13,
+      "anchor": "page-17-paragraph-2",
+      "statement": "3.5.1 ICH M2 Numeric Codes for Unit List (E2BM Attachment 1) The ICH M2 numeric codes, listed in Appendix A.4, must be used to populate fields that require the E2BM unit list, documented in Attachment 1 of the E2BM document. The three digit ICH M2 numeric codes represent unit measurements for mass, volume, radioactivity, other units, and unit intervals.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -17- 3.5.2 Routes of Administration (E2BM Attachment 2) The three digit numeric codes provided in Appendix A.5 must be used to populate fields that require the E2BM routes of administration, documented in Attachment 2 of the E2BM document. The M2 numeric codes represent various pre-defined routes of administration.",
+      "fingerprint": "7bc6b251797180e8c757107852cba8d4268cea4d46dd9bb39e68702b56907f10",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 14,
+      "anchor": "page-17-paragraph-3",
+      "statement": "3.5.2 Routes of Administration (E2BM Attachment 2) The three digit numeric codes provided in Appendix A.5 must be used to populate fields that require the E2BM routes of administration, documented in Attachment 2 of the E2BM document. The M2 numeric codes represent various pre-defined routes of administration.",
+      "context": "3.5.1 ICH M2 Numeric Codes for Unit List (E2BM Attachment 1) The ICH M2 numeric codes, listed in Appendix A.4, must be used to populate fields that require the E2BM unit list, documented in Attachment 1 of the E2BM document. The three digit ICH M2 numeric codes represent unit measurements for mass, volume, radioactivity, other units, and unit intervals. For example, the fields B.4.k.8 - drugadministrationroute and B.4.k.9 - drugparadministration require to be populated with the codes for the E2BM routes of administration.",
+      "fingerprint": "74a0f23aa605918787720a4d76aa2b0c265b3b100e8d4ece805fc91ffb6901cd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 15,
+      "anchor": "page-18-paragraph-4",
+      "statement": "The E2BM document must be referenced and thoroughly understood to derive the intent of each field and the ICSR.",
+      "context": "This section does not provide guidance on the interpretation of the E2BM field specifications. 4.1 Organization Required for Preparing ICSR SGML Data Sets Using the ICH ICSR DTD to prepare electronic ICSRs requires an organized approach and an understanding of the content and intended use of the ICH E2BM document and the various M2 products. As shown in Figure 4, the process should begin with an in-depth study of the E2BM document, to understand the intent of the report and interpret the content and appropriate use of the data definitions. The E2BM data elements should then be mapped to corresponding data elements in the AE databases, with the help of the M2 relational view diagram, entity relationship diagram, and attribute list. This is an important step and all measures must be taken to ensure that the correct data values are extracted from existing AE databases to populate the SGML d",
+      "fingerprint": "6e1cbee5d72dc747254bb3d817010bb2fb3ba328665d0c49d22b3425c8bafd9d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 16,
+      "anchor": "page-18-paragraph-5",
+      "statement": "4.1 Organization Required for Preparing ICSR SGML Data Sets Using the ICH ICSR DTD to prepare electronic ICSRs requires an organized approach and an understanding of the content and intended use of the ICH E2BM document and the various M2 products. As shown in Figure 4, the process should begin with an in-depth study of the E2BM document, to understand the intent of the report and interpret the content and appropriate use of the data definitions. The E2BM data elements should then be mapped to corresponding data elements in the AE databases, with the help of the M2 relational view diagram, entity relationship diagram, and attribute list. This is an important step and all measures must be taken to ensure that the correct data values are extracted from existing AE databases to populate the SGML data file. Once the AE data has been mapped to the ICSR schema, internal procedures and software routines must be used to extract, translate, populate, and prepare the SGML data file. The figure below shows the process for the electronic submission of ICSRs.",
+      "context": "The E2BM document must be referenced and thoroughly understood to derive the intent of each field and the ICSR. ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -19- AE Database E2B Step 4 Doc.",
+      "fingerprint": "d8fe6bf0825c84c41686d7fc69ef7a5492afbf599efa89d0fa66531bd6187de7",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 17,
+      "anchor": "page-19-paragraph-6",
+      "statement": "The E2BM document, the M2 relational view diagram, the ICSR attribute list, and the DTD descriptors must be used as a reference while entering data to verify the accuracy of the DTD descriptor and E2BM field definitions. AE data must be extracted from safety and Figure 4",
+      "context": "4.2 Step-By-Step Instructions on How to Prepare a Data File This section explains some basic steps to help prepare a SGML data set that is compliant with the ICH ICSR DTD and can be used for the electronic transmission of structured individual case safety data. ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -20- surveillance databases in a manner specified by the ICH ICSR message. Information for electronic submission is prepared by inserting data appropriately between the start and end tags so the information maintains the relationships specified by the DTD. Typically, SGML editing tools can be used to prepare a data set that is specific to an SGML DTD. The SGML tools check for valid SGML rules and provide efficient features, like automatic insertion of start and end tags to make the task of preparing data easier. However, in the absence of SGML editing tools, a word pro",
+      "fingerprint": "c6378c7852166f54df599f9dc5ba4a23c222d111ab2797eca4ff0ef42fbb6803",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 18,
+      "anchor": "page-20-paragraph-4",
+      "statement": "• AE data must be placed after the open tag of the appropriate descriptors defined in the new text file. To verify that data are populated appropriately, check the E2BM document and M2 field attribute spreadsheet (Appendix A.1) for field definitions, titles, field lengths, field values, and descriptor names.",
+      "context": "For example, in the new document, define tag as <ichicsr> for element defined in DTD as <!ELEMENT ichicsr - - (ichicsrmessageheader, safetyreport+) >. For example, in the populated SGML file – ich-icsr-v2.0-19981018-test-english.sgm, the value “US” is entered after the field descriptor <primarysourcecountry>, as <primarysourcecountry> US . This value was entered after verifying that the tag <primarysourcecountry> referred to the E2BM field A 1.1, identification of the country where the reaction/event, with DTD descriptor <primarysourcecountry>, field length of 2AN, and a country code compliant with ISO3166, US.",
+      "fingerprint": "3ea1eeef0c3b65d51cb38dcfdb23e4040324b83e25577de0808b6e04fe0d71d1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 19,
+      "anchor": "page-20-paragraph-6",
+      "statement": "• Make sure that there is an end tag for every start tag. For example, <tagname> must be followed by </tagname> <primarysourcecountry>US</primarysourcecountry> • Between the start and end tag of a large text field, such as 200AN or longer, you can have carriage returns to make the data more readable.",
+      "context": "For example, in the populated SGML file – ich-icsr-v2.0-19981018-test-english.sgm, the value “US” is entered after the field descriptor <primarysourcecountry>, as <primarysourcecountry> US . This value was entered after verifying that the tag <primarysourcecountry> referred to the E2BM field A 1.1, identification of the country where the reaction/event, with DTD descriptor <primarysourcecountry>, field length of 2AN, and a country code compliant with ISO3166, US. For example, <nullificationreason>invalid information regarding… ….. the drug reaction </nullificationreason> • The repeatable fields and sections (designated by a double line box in the M2 field attribute list) are populated by copying and pasting the DTD descriptors as necessary, then populating them with data.",
+      "fingerprint": "5e071903ed421135105f3b72686aa5afc513d06cad4dc1eff0e1a1ad54f69f91",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 20,
+      "anchor": "page-20-paragraph-8",
+      "statement": "Note: Each section that is repeated, must begin with the section name (e.g.",
+      "context": "For example, <nullificationreason>invalid information regarding… ….. the drug reaction </nullificationreason> • The repeatable fields and sections (designated by a double line box in the M2 field attribute list) are populated by copying and pasting the DTD descriptors as necessary, then populating them with data. <reportduplicate> and end with the corresponding end tag (back slash before the same title (e.g. </reportduplicate>)).",
+      "fingerprint": "1e9d70e3c62f0f80efa216f079a37a70cc8af5aeb560dee6474931ef04fe4cfc",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 21,
+      "anchor": "page-21-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -21- <duplicatesource>smith, coopers, barnies, and young pharmaceuticals</duplicatesource> <duplicatenumb>nmbr1234567891011121314151617181920</duplicatenumb> </reportduplicate> <reportduplicate> <duplicatesource>smith, coopers, barnies, and young pharmaceuticals</duplicatesource> <duplicatenumb>number12345678910111213141516171819</duplicatenumb> </reportduplicate> <linkedreport> <linkreportnumb>12345678910111213141516171819202122</linkreportnumb> </linkedreport> <linkedreport> <linkreportnumb>report number 123456789101234567891</linkreportnumb> </linkedreport> • However, if there is no data for an optional block, then the complete block must be omitted. For example, since reportduplicate is an optional block and if there is no report duplicate information, then the complete block shown above, beginning with <reportduplicate> and ending with the </reportduplicate> must be omitted.",
+      "context": "For example: <reportduplicate> • For further illustration, the following scripts are provided as an example of a DTD definition and the corresponding syntax of a populated SGML file. Appendices A.2 and A.7 provide the definitions of the ICH ICSR and ICSR Acknowledgment DTDs.",
+      "fingerprint": "d8d1bdda0f3bfa18f34ed6f921bc17d1c16aedc138ca6a80f8d98d7e06f2e370",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 22,
+      "anchor": "page-22-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -22- <occurcountry>US</occurcountry> <transmissiondateformat>102</transmissiondateformat> <transmissiondate>19980101</transmissiondate> <reporttype>1</reporttype> <serious>1</serious> <seriousnessdeath>1</seriousnessdeath> <seriousnesslifethreatening>1</seriousnesslifethreatening> <seriousnesshospitalization>1</seriousnesshospitalization> <seriousnessdisabling>2</seriousnessdisabling> <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali> <seriousnessother>2</seriousnessother> <receivedateformat>102</receivedateformat> <receivedate>19980102</receivedate> <receiptdateformat>102</receiptdateformat> <receiptdate>19970103</receiptdate> <additionaldocument>1</additionaldocument> Once all the E2BM compliant information is entered in the appropriate sections, the document must be saved as, “filename.SGM”. The SGML data file must then be parsed by an SGML parser, such as the James Clark SP parser, with reference to the ICH ICSR DTD, to ensure the file is syntactically error free. To parse the data file by using the James Clark SP parser, assuming that all of the files (DCL, DTD, and SGML) are in the same directory, the following command may be executed:",
+      "context": "<safetyreport> <safetyreportversion>1</safetyreportversion> <safetyreportid>US-XYZ-12345</safetyreportid> <primarysourcecountry>US</primarysourcecountry> nsgmls -s declaration-file.dcl dtd-file.dtd sgml-file.sgm. The \"-s\" is a flag that suppresses the normal output of \"nsgmls\". Only errors in the SGML files will be reported with the \"-s\" flag set and there shouldn't be any. The SGML data can be transmitted via physical media, such as CD-ROM, or via secure EDI. In the case of transmitting data via secure EDI over the Internet, the SGML data generally must be packaged by inserting it into an EDI envelope to facilitate the data transmission. The details of packaging data for EDI transmissions can be obtained from other sources, such as user manuals for EDI application software.",
+      "fingerprint": "8c8f287760f1cdc8c8958f9cc7b723d682157eade00e2fb89daac91a1b7a3345",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 23,
+      "anchor": "page-22-paragraph-2",
+      "statement": "nsgmls -s declaration-file.dcl dtd-file.dtd sgml-file.sgm. The \"-s\" is a flag that suppresses the normal output of \"nsgmls\". Only errors in the SGML files will be reported with the \"-s\" flag set and there shouldn't be any. The SGML data can be transmitted via physical media, such as CD-ROM, or via secure EDI. In the case of transmitting data via secure EDI over the Internet, the SGML data generally must be packaged by inserting it into an EDI envelope to facilitate the data transmission. The details of packaging data for EDI transmissions can be obtained from other sources, such as user manuals for EDI application software.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -22- <occurcountry>US</occurcountry> <transmissiondateformat>102</transmissiondateformat> <transmissiondate>19980101</transmissiondate> <reporttype>1</reporttype> <serious>1</serious> <seriousnessdeath>1</seriousnessdeath> <seriousnesslifethreatening>1</seriousnesslifethreatening> <seriousnesshospitalization>1</seriousnesshospitalization> <seriousnessdisabling>2</seriousnessdisabling> <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali> <seriousnessother>2</seriousnessother> <receivedateformat>102</receivedateformat> <receivedate>19980102</receivedate> <receiptdateformat>102</receiptdateformat> <receiptdate>19970103</receiptdate> <additionaldocument>1</additionaldocument> Once all the E2BM compliant information is entered in the appropriate sections, the document must be saved as, “filename.SGM”. The SGML data file",
+      "fingerprint": "774c9f17e50b7ff352dd4c8a16b18df99e856187ff587f22e6e42c38779112ea",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 24,
+      "anchor": "page-22-paragraph-4",
+      "statement": "• For each electronic transmission of an ICH ICSR message, the following information must be provided in the M2 message header section, when submitting via physical media or via secure EDI over the Internet.",
+      "context": "4.3 The Information Requirements for the Tracking and Routing of ICSRs Multiple ICSRs can be sent in a single transmission, via physical media or secure EDI over the Internet. It is also important to correctly populate specific data elements to provide a link that will help uniquely identify an ICSR and the transmission message that contains the single or multiple ICSRs. To accomplish this unique identification of each ICSR, it will be useful to adopt the following approach: Message Number, sender defined transmission number – specify a transmission number that is unique to the sender. This number can also be incremental.",
+      "fingerprint": "b47b2b7dcfdafec4fcfac6c52ffb1b78260f329d60841fd28e07115edad92445",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 25,
+      "anchor": "page-23-paragraph-3",
+      "statement": "Additionally, each ICSR should be uniquely identified. This is critical for message and report transmission. The data elements and their definitions for unique identification are described in the E2BM revised Step 4 document, version 4.4. The pertinent data elements include Sender’s (Case) Safety Report Unique Identifier (A.1.0.1), Date of receipt of the most recent information (A.1.7), Worldwide unique case identification number (A.1.10), and Other case identifiers in previous transmissions (A.1.11).",
+      "context": "Message Date – specify the date and time on which the transmission of the message was initiated in the format CCYYMMDDHHMMSS. 5.0 THE ICSR ACKNOWLEDGMENT MESSAGE The ICH M2 group has realized that to facilitate electronic submissions of ICSRs and to help pharmaceutical companies send useable data in a timely fashion, there is a need to provide feedback in an appropriate manner. The required feedback acknowledges receipt of the transmitted message as well as validating that each ICSR is syntactically correct and that data for all mandatory fields are provided.",
+      "fingerprint": "febccaa1af4fc323394fac303e6b040f90872f6fbb63509c83e3d77b9d46066d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 26,
+      "anchor": "page-23-paragraph-4",
+      "statement": "5.0 THE ICSR ACKNOWLEDGMENT MESSAGE The ICH M2 group has realized that to facilitate electronic submissions of ICSRs and to help pharmaceutical companies send useable data in a timely fashion, there is a need to provide feedback in an appropriate manner. The required feedback acknowledges receipt of the transmitted message as well as validating that each ICSR is syntactically correct and that data for all mandatory fields are provided.",
+      "context": "Additionally, each ICSR should be uniquely identified. This is critical for message and report transmission. The data elements and their definitions for unique identification are described in the E2BM revised Step 4 document, version 4.4. The pertinent data elements include Sender’s (Case) Safety Report Unique Identifier (A.1.0.1), Date of receipt of the most recent information (A.1.7), Worldwide unique case identification number (A.1.10), and Other case identifiers in previous transmissions (A.1.11). To provide the required feedback for the ICH ICSR message, M2 has developed a specification for an ICSR Acknowledgment Message and corresponding SGML DTD, with appropriate validation and acknowledgment procedures, to support the requirements. The overall objective of developing an ICSR Acknowledgment Message is to help automate the status tracking of the electronic submission of ICSRs.",
+      "fingerprint": "994ab3d1af1145ad216083cca9db924c6c309966c4a01085319b8454a8c696f7",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 27,
+      "anchor": "page-23-paragraph-9",
+      "statement": "Transmission file validation Once an EDI gateway decrypts and passes the file to the AE databases, an application parses the SGML data file to extract the structured information. If there is an SGML parsing error, the whole file is rejected and no further processing occurs. The sender must then re-transmit",
+      "context": "5.1 Validation and Automated Acknowledgments of EDI Submissions The ICSR Acknowledgment allows receivers of the SGML data, such as regulatory authorities, to provide valuable feedback about the usability of the data in the transmission message. The ICSR Acknowledgment allows senders, typically pharmaceutical companies, to track and correct SGML syntax errors prior to re-transmission. ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -24- the same data file, after correcting the SGML file for syntactical or structural errors. The application software may be able to provide information about parsing errors and the acknowledgment message is used to convey information on such errors.",
+      "fingerprint": "fbd27d4bf0bc12edec3bdf315c1eee88cfcf594a938a55136bceb4f16001ea18",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 28,
+      "anchor": "page-27-paragraph-2",
+      "statement": "6.0 MULTILINGUAL SUPPORT IN ICH ICSR MESSAGES There are two important features in version 2.0 that allow the development of an SGML data set that contains multi-language characters in a single SGML file. The first feature is that five different DCL files are distributed along with the ICH ICSR DTD, version 2.0. Correctly parsing an ICH ICSR message requires the selection of the correct SGML declaration, along with this DTD, and the ICH ICSR SGML instance. Depending upon the character sets being transmitted, a reference should be made to a specific DCL file. The specifics on the DCL files with brief descriptions of their purpose are provided in Appendix A.3. The ICH ICSR and the ICSR Acknowledgment DTDs also have a technical note with instructions on appropriate use of the five DCL files.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -27- The second feature is to know how to label the language being used in each field of an ICH ICSR message. This section describes the method to be used.",
+      "fingerprint": "e6ef51372aaa85d506e7ce22628bef6d45cf370b4f5aaf693c7a990dadf45797",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 29,
+      "anchor": "page-27-paragraph-8",
+      "statement": "• Rule 4: The root element of the document is required to have a language attribute.",
+      "context": "• Rule 3: If a “lang” attribute is not set, then the content of the element is assumed to be in the same language as the nearest containing element that does have a language attribute. 6.1 Directions on How to Use DTD to Support Multi-Language Characters To understand how these rules apply, it is first necessary to review a basic principle of SGML, namely that in SGML, documents consist of a collection of tagged elements that are nested within each other to form a hierarchy or tree. In the ICH ICSR message format the first, or root element of the tree is indicated in SGML by the tag <ichicsr>. The tag </ichicsr> indicates the end of the root element, and the end of the ICH ICSR message. Inside of these two tags all other ICH ICSR elements occur, each indicated by a tag that contains other tags, actual data, or a combination of the two.",
+      "fingerprint": "065d2b63084b29a9dc45aa0173b8f0e5d610a0f381de45951ff15c6923af1595",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 30,
+      "anchor": "page-28-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -28- ICH ICSR Document Tree <ichicsr> <ichicsrmessageheader> <safetyreport> <messagetype> ICSR 19980715 <messagedate> <primarysource> <primarysource> <reportergivenname> Katherine Carlos <reportergivenname> Sample SGML Data Set A new SGML message will now be constructed following the four rules outlined above. First, rule four states that the root element of the SGML document must have a lang attribute. For example, if the document will contain English, this would be indicated with the SGML attribute “lang” being set to the value “en” on the root element <ichicsr>, as illustrated in Example 2. Because of rule three, if no other language attributes, are set on any element, all document content is assumed to be in English, because <ichicsr> “contains” all other elements in the document tree.",
+      "context": "Graphically, a portion of the ICH ICSR document tree would look like Figure 6. In actuality, it would be represented in SGML as shown in Example 1, where indentation is used to highlight the nesting hierarchical structure of the SGML document. Figure 6 Example 1 <ichicsr> <ichicsrmessageheader> <messagetype>ICSR</messagetype> <messagedate>19980715</messagedate> … </ichicsrmessageheader> <safetyreport> <primarysource> <reportergivenname>Katherine</reportergivenname> </primarysource> <primarysource> <reportergivenname>Carlos</reportergivenname> </primarysource> </safetyreport> </ichicsr>",
+      "fingerprint": "6551941086349db748bb02e6b0007fe32181dd32ed333889c660f8ebdb20ca62",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 31,
+      "anchor": "page-29-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -29- Now assume that all of the information under <ichicsrmessageheader> should be in French. This would be accomplished by adding the attribute lang=”fr” to the <ichicsrmessageheader> element.",
+      "context": "Figure 6 Example 1 <ichicsr> <ichicsrmessageheader> <messagetype>ICSR</messagetype> <messagedate>19980715</messagedate> … </ichicsrmessageheader> <safetyreport> <primarysource> <reportergivenname>Katherine</reportergivenname> </primarysource> <primarysource> <reportergivenname>Carlos</reportergivenname> </primarysource> </safetyreport> </ichicsr> Now, all SGML elements subordinate to <ichicsrmessageheader> would be assumed to contain French. Finally look at <reportergivenname>Katherine</reportergivenname>. Indicate that this should be in Spanish by adding the now familiar lang attribute. It is important to note that <reportergivenname>Carlos</reportergivenname> is still assumed to be in English because its ancestor in the tree with a lang attribute is the root element <ichicsr>. The complete example is given below, both in the graphical representation, and SGML syntax.",
+      "fingerprint": "9016ef6e36712cd519cc3ea579f35c73059bfa0a45922987a1eb4db2d1e416e9",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 32,
+      "anchor": "page-29-paragraph-2",
+      "statement": "Now, all SGML elements subordinate to <ichicsrmessageheader> would be assumed to contain French. Finally look at <reportergivenname>Katherine</reportergivenname>. Indicate that this should be in Spanish by adding the now familiar lang attribute. It is important to note that <reportergivenname>Carlos</reportergivenname> is still assumed to be in English because its ancestor in the tree with a lang attribute is the root element <ichicsr>. The complete example is given below, both in the graphical representation, and SGML syntax.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -29- Now assume that all of the information under <ichicsrmessageheader> should be in French. This would be accomplished by adding the attribute lang=”fr” to the <ichicsrmessageheader> element. ICH ICSR Document Tree Using the Language Attribute Sample SGML Data Set Using the Language Attribute In summary, by following the four rules outlined in this section, multiple languages can be supported <ichicsr lang=\"en\"> <ichicsrmessageheader lang=\"fr\"> <safetyreport> <messagetype> ICSR 19980715 <messagedate> <primarysource> <primarysource> <reportergivenname> Katherine Carlos <reportergivenname lang=”es”> Figure 7 Example 2 <ichicsr lang=”en”> <ichicsrmessageheader lang=”fr”> <messagetype>ICSR</messagetype> <messagedate>19980715</messagedate> … </ichicsrmessageheader> <safetyreport> <primarysource> <reportergivenname lang=”es”>Kath",
+      "fingerprint": "aea0ddccb7e4cfe9d1ae1478bb10e79485cd388373ffadd609156169a9764c07",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 33,
+      "anchor": "page-31-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 -31- A.0 APPENDIX The following appendices contain specifications of the various components that have been referenced throughout the Electronic Transmission of ICSRs Message Specification document. These appendices provide the necessary details required to aid in the preparation of a valid ICH ICSR message, as well as ICSR Acknowledgment Message, for electronic submission. The appropriate appendices should be referenced along with the instructions provided in the specification document to understand the data requirements and the process for preparing a usable SGML message. The ICH M2 website (http://www.ifpma.org/m2-main.html) is the only source for obtaining the ICH ICSR DTD, ICSR Acknowledgment DTD, and the SGML DCL files for multi-language support.",
+      "context": "If the entire, ICH ICSR message is only in one language, then placing the “lang” attribute on the very first SGML tag <ichicsr> in the document is all that is required. Moreover, because of the hierarchical structure of the SGML document itself, and the fact that a given use of the “lang” attribute effects all elements subordinate to it, the use of the “lang” attributes can be minimized. It is incumbent on applications that process this data to know what language can be expected in each element. This can be accomplished by implementing a simple stack data structure to keep track of language information. The following references are for those preparing and sending ICH ICSRs:",
+      "fingerprint": "53d700b345c4ce3a540b306b7543569170d73bd0ccf8bc7cd8a459a7d9e9ddfe",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 34,
+      "anchor": "page-31-paragraph-3",
+      "statement": "• Appendix A.1 - ICSR Attribute List , used to verify the title, description, field length, field value, and DTD descriptor for each data element. The various elements are also grouped and numbered to match the organization of the E2BM document. The attribute list has three types of blocks, depicted as a regular single line border, bold lined border, and double lined border. Fields within the single line border can occur once or not at all, while fields or blocks with a bold border might be repeated, and fields or blocks with a double line border might also be repeated, within the containing block. This attribute list must be used to verify the accuracy and compliance of data entered when preparing an ICSR SGML data file.",
+      "context": "The following references are for those preparing and sending ICH ICSRs: • Appendix A.2 - ICH ICSR DTD , used to describe the elements of the ICSR being transmitted.",
+      "fingerprint": "4a4a6b2dc61bdb12b517027b4b55cfe4ff53400708c5ee6be1bad7e386f60019",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 35,
+      "anchor": "page-31-paragraph-7",
+      "statement": "To support the multi-language character set capability and to allow for the population of data in multiple languages in a single SGML message, several SGML declaration files are included in the distribution of the ICH ICSR DTD. The correct SGML declaration file must be selected along with the ICH ICSR DTD and the ICH ICSR SGML instance, to correctly parse an ICH ICSR message. The method by which an SGML parser is told to use a specific declaration is parser specific. Appendix A.3 lists the five DCL files that have been included in the distribution of ICH ICSR version 2.0. These DCL files are also to be used in a similar manner when preparing the ICSR Acknowledgment Messages.",
+      "context": "• Appendix A.3 - Declaration Files for Multi-language Character Sets , used to describe the capabilities of an SGML system and is intended for human interpretation. The DCL files provide information on character encoding used in the DTD and the document, the amount of system resources required by the DTD, the delimiters used in marking up the document, the SGML features used by the document markup, and other application-specific information. • Appendix A.4 - ICH M2 Numeric Codes for Unit List , used to populate fields that require the E2BM unit list, documented in Attachment 1 of the E2BM document. The three digit ICH M2 numeric codes represent unit measurements for mass, volume, radioactivity, other units, and unit intervals.",
+      "fingerprint": "9e643dca7c228f6914c9bd9ff95c91245b86704d3432fb7c5119386861e9db4c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 36,
+      "anchor": "page-32-paragraph-3",
+      "statement": "• Appendix A.6 - Requirements for the ICSR Acknowledgment Message , used to verify the field name, description, DTD descriptor, field length, and field value for each data element of the ICSR Acknowledgment Message. In addition, this document is used to verify repeatable blocks and communicate to the sender of the ICSR message the results of the validation of the transmitted data set. This list of data element requirements must be used to verify the accuracy and compliance of data entered when preparing an ICSR Acknowledgment Message.",
+      "context": "The references below help those receiving, validating, and acknowledging ICH ICSRs prepare ICSR Acknowledgment Messages: • Appendix A.7 - ICH ICSR Acknowledgment DTD , used to describe the SGML specifications of the elements and relationships of the acknowledgment message being transmitted. Within the encoded text, the DTD specifies which elements are required and where they may appear, as well as their order of appearance.",
+      "fingerprint": "67c8c91814de7489c7e667a6d48cf89059bb75002b2c2155618afb7c9742e476",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 37,
+      "anchor": "page-33-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 For Japan, field length must be two times the current length when AN or A.",
+      "context": "• Appendix A.8 - Sample SGML Data File for the ICH ICSR Acknowledgment DTD, used to provide an example of a valid SGML data file. This example represents a usable ICSR Acknowledgment SGML message that complies with ICSR Acknowledgment DTD, as well as the requirements specified for an acknowledgment message. -33- A.1 ICSR Attribute List (Ver 4.5, November 9, 2000 , E2bs4v44.doc) Data Element Title Description Field Length Field Value DTD Descriptor M.1 ICH ICSR Message Header Header/Entity ichicsrmessageheader M.1.1 Message Type Type of information being transmitted 16AN ichicsr messagetype M.1.2 Message Format Version Version number of Message Format 3AN messageformatversion M.1.3 Message Format Release Release number of the Message Format 3AN messageformatrelease M.1.4 Message Number Message Number 100AN messagenumb M.1.5 Message Sender Identifier Message Sender Identifier 60AN messages",
+      "fingerprint": "e0dce83f04b49c2f456ec83dce6e7a82094fd6d418227aee37cc50ec34ede58f",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 38,
+      "anchor": "page-35-paragraph-2",
+      "statement": "-35- Data Element Title Description Field Length Field Value DTD Descriptor A.1.9 Does this case fulfill the local criteria for an expedited report? 1N 1=Yes 2=No fulfillexpeditecriteria A.1.10 Worldwide unique case identification number Header A.1.10.1 Regulatory authority's case report number 100AN authoritynumb A.1.10.2 Other sender’s case report number 100AN companynumb A.1.11 Other case identifiers in previous transmissions 1N 1=Yes duplicate entity reportduplicate A.1.11.1 Source(s) of the case identifier 50AN Should be a repeatable block duplicatesource A.1.11.2 Case identifiers 100AN Should be a repeatable block duplicatenumb entity linkedreport A.1.12 Identification number of the report which is linked to this report 100AN Should be a repeatable field linkreportnumb entity (safetyreport) A.1.13 Report nullification 1N 1=Yes casenullification A.1.13.1 Reason for nullification 200AN nullificationreason A.1.14 Was the case medically confirmed, if not initially from health professional? 1N 1=Yes 2=No medicallyconfirm A.2 Primary source(s) of information Header/entity Area below should be a repeatable block primarysource A.2.1 Primary source(s) Header A.2.1.1a Reporter identifier Reporter title 50AN reportertitle A.2.1.1b Reporter identifier Reporter given name 35AN reportergivename A.2.1.1c Reporter identifier Reporter middle name 15AN reportermiddlename A.2.1.1d Reporter identifier Reporter family name 50AN reporterfamilyname",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 For Japan, field length must be two times the current length when AN or A. ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 For Japan, field length must be two times the current length when AN or A.",
+      "fingerprint": "b24a3882ec06f6cdba3087e079682ee50a7b5a310cf5b4b3e9e6e2ad8d31eca1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 39,
+      "anchor": "page-40-paragraph-4",
+      "statement": "602 - Format CCYY lastmenstrualdateformat B.1.6b Last menstrual period date 8N patientlastmenstrualdate B.1.7 Relevant medical history and concurrent conditions Header Area below should be a repeatable block medicalhistoryepisode B.1.7.1a.1 MedDRA version for Medical History 8AN patientepisodenamemeddraver sion B.1.7.1a.2 Structured information Disease / surgical procedure / etc.",
+      "context": "250AN patientepisodename B.1.7.1b Start Date Date format 3N 102 - Format CCYYMMDD,",
+      "fingerprint": "982fc32642f7318e6cac2e3ea93ff453e75e619f87a638507be586989535ff72",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 40,
+      "anchor": "page-41-paragraph-4",
+      "statement": "602 - Format CCYY patientmedicalenddateformat B.1.7.1f End Date 8N patientmedicalenddate B.1.7.1g Comments 100AN patientmedicalcomment entity (patient) B.1.7.2 Text for relevant medical history and concurrent conditions 10000AN patientmedicalhistorytext B.1.8 Relevant past drug history (repeat as necessary) Header/entity Area below should be a repeatable block patientpastdrugtherapy B.1.8a Name of Drug as Reported 100AN patientdrugname B.1.8b Start Date Date format 3N 102 - Format CCYYMMDD,",
+      "context": "",
+      "fingerprint": "a6c5e9298186f703ade3f7a725dd5da452577e0ea877e1582b874cf7491404bc",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 41,
+      "anchor": "page-42-paragraph-2",
+      "statement": "-42- Data Element Title Description Field Length Field Value DTD Descriptor entity patientdeathcause B.1.9.2.a MedDRA version for reported cause(s) of death 8AN patientdeathreportmeddraversi on B.1.9.2.b Reported cause(s) of death (repeat as necessary) 250AN Should be a repeatable field patientdeathreport entity (patientdeath) B.1.9.3 Was autopsy done? 1N 1=Yes 2=No 3=Unknown patientautopsyyesno entity patientautopsy B.1.9.4a MedDRA version for autopsy-determined cause(s) of death 8AN patientdetermautopsmeddraver sion B.1.9.4b Autopsy-determined cause(s) of death (repeat as necessary) 250AN Should be a repeatable field patientdetermineautopsy B.1.10 For a parent- child/fetus report, information concerning the parent Header/entity parent B.1.10.1 Parent identification Parent initials 10AN parentidentification B.1.10.2 Parent age information Header B.1.10.2.1a Date of birth of parent Date format 3N 102 – Format CCYYMMDD parentbirthdateformat B.1.10.2.1b Date of birth of parent 8N CCYYMMDD parentbirthdate B.1.10.2.2a Age of parent Age Value 2N parentage B.1.10.2.2b Age of parent Age unit 3N 801=Year parentageunit B.1.10.3a Last menstrual period date Date format 3N 102 – Format CCYYMMDD parentlastmenstrualdateformat B.1.10.3b Last menstrual period date 8N CCYYMMDD parentlastmenstrualdate B.1.10.4 Weight (kg) of parent 6N parentweight B.1.10.5 Height (cm) of parent 3N parentheight B.1.10.6 Sex of parent 1N ISO 5218 1=Male 2=Female parentsex B.1.10.7 Relevant medical history and concurrent conditions of parent Header/entity Area below should be a repeatable block parentmedicalhistoryepisode",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 For Japan, field length must be two times the current length when AN or A. ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 For Japan, field length must be two times the current length when AN or A.",
+      "fingerprint": "9241618c68a17a453fe22a29e83504584b38f6e006af1dae1cf1faa3d1c4daab",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 42,
+      "anchor": "page-43-paragraph-7",
+      "statement": "602 - Format CCYY parentmedicalenddateformat B.1.10.7.1f End Date 8N parentmedicalenddate B.1.10.7.1g Comments 100AN parentmedicalcomment entity (parent) B.1.10.7.2 Text for relevant medical history and concurrent conditions of parent (not including reaction/event) 10000AN parentmedicalrelevanttext B.1.10.8 Relevant past drug history Header/entity Area below should be a repeatable block parentpastdrugtherapy B.1.10.8a Name of drug as reported 100AN parentdrugname B.1.10.8b Start date Date format 3N 102 - Format CCYYMMDD,",
+      "context": "",
+      "fingerprint": "9c2a4dd2f8c70d43fd644684be77fe380da53b5645ae834b7b9557d74591d1b3",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 43,
+      "anchor": "page-44-paragraph-2",
+      "statement": "-44- Data Element Title Description Field Length Field Value DTD Descriptor indication sion B.1.10.8f.2 Indication 250AN parentdrugindication B.1.10.8g.1 MedDRA version for reaction 8AN parentdrgreactionmeddraversi on B.1.10.8g.2 Reactions (if any and known) 250AN parentdrugreaction B.2 Reaction(s)/Event(s) Header/entity Area below should be a repeatable block reaction B.2.i.0 Reaction/event as reported by primary source 200AN primarysourcereaction B.2.i.1.a MedDRA version for reaction/event term LLT 8AN reactionmeddraversionllt B.2.i.1.b Reaction/event in MedDRA terminology (LLT) 250AN reactionmeddrallt B.2.i.2.a MedDRA version for reaction/event term PT 8AN reactionmeddraversionpt B.2.i.2.b Reaction/event MedDRA term (PT) 250AN reactionmeddrapt B.2.i.3 Term highlighted by the reporter 1N 1=Yes, highlighted by the reporter, NOT serious 2=No, not highlighted by the reporter, NOT serious 3=Yes, highlighted by the reporter, SERIOUS 4=No, not highlighted by the reporter, SERIOUS termhighlighted B.2.i.4a Date of start of reaction/event Date format 3N 102 - Format CCYYMMDD,",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 For Japan, field length must be two times the current length when AN or A. 203 - Format CCYYMMDDHHMM,",
+      "fingerprint": "109e56e7653a1fcf56fdc6f464087397e809e766ac5b47d7202dd7aa7401c310",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 44,
+      "anchor": "page-46-paragraph-3",
+      "statement": "Header/entity Area below should be a repeatable block test B.3.1a Structured information (repeat as necessary) Date format 3N 102 - Format CCYYMMDD,",
+      "context": "-46- Data Element Title Description Field Length Field Value DTD Descriptor B.2.i.8 Outcome of reaction/event at the time of last observation 1N 1=recovered/resolved 2=recovering/resolving 3=not recovered/not resolved 4=recovered/resolved with sequelae 5=fatal 6=unknown reactionoutcome B.3 Results of tests and procedures relevant to the investigation of the patient:",
+      "fingerprint": "553db66e1628b84623ce1bd7ead6e7feac35ee7c754a4b948eebc9b66f685727",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 45,
+      "anchor": "page-46-paragraph-6",
+      "statement": "2000AN resultstestsprocedures B.4 Drug(s) Information Header/entity Area below should be a repeatable block drug B.4.k.1 Characterization of drug role 1N 1=Suspect 2=Concomitant 3=Interacting drugcharacterization B.4.k.2 Drug identification Header B.4.k.2.1 Proprietary medicinal product name 70AN medicinalproduct entity activesubstance B.4.k.2.2 Active Drug substance names 100AN activesubstancename entity (drug)",
+      "context": "602 - Format CCYY testdateformat B.3.1b Date 8N testdate B.3.1c Test 100AN testname B.3.1d Result 50AN testresult B.3.1e Unit 35AN testunit B.3.1.1 Normal low range 50AN lowtestrange B.3.1.2 Normal high range 50AN hightestrange B.3.1.3 More information available (Y/N) 1N 1=Yes 2= No moreinformation entity (patient) B.3.2 Results of tests and procedures relevant to the investigation of the patient: ICH ICSR Specifications ICH ICSR DTD Version 2.1 November 2000 For Japan, field length must be two times the current length when AN or A.",
+      "fingerprint": "f89dcee242ce37e0fed6b172f8359efb83579bd0f3e2039de547402a6e94f2dd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 46,
+      "anchor": "page-55-paragraph-4",
+      "statement": "This DTD is subject to the ICH M2 change control procedures. Version 1.0, Release 1.0, October 17, 1997 1998-04-21 Modifications made by JPMA",
+      "context": "The ICH is not responsible for any damage or financial loss resulting from use of this DTD. This version is tentative in nature and changes are expected. 1. Changed \"resultstestsprocedures\" to \"resultstestsprocedures?\".",
+      "fingerprint": "38095ab575994097696bb13a5e9a70bd093f4b3e55f4a357c12945d6c78bfbeb",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 47,
+      "anchor": "page-56-paragraph-3",
+      "statement": "Version 2.0, Release 1.0, Date to be decided Version 2.1, Release 1.0, agreed November 2000 Documentation of changes made in version 2.0 to version 2.1 should be completed for implementation.",
+      "context": "14. The relationship between \"drug\" and \"activesubstance\" is now one to zero or many. Safety Report Version (ICH ICSR M2 Data Processing element) is not an E2BM data element, but rather should be used for technical transmission purposes.",
+      "fingerprint": "8eca6248e4701af032a1092bdc213dc670a0edb02f37feefcaa69ed5e17c6911",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 48,
+      "anchor": "page-56-paragraph-4",
+      "statement": "Safety Report Version (ICH ICSR M2 Data Processing element) is not an E2BM data element, but rather should be used for technical transmission purposes.",
+      "context": "Version 2.0, Release 1.0, Date to be decided Version 2.1, Release 1.0, agreed November 2000 Documentation of changes made in version 2.0 to version 2.1 should be completed for implementation. Date of final release of Version 2.1 February 1, 2001 --> <!-- TECHNICAL NOTE ICH ICSR SGML Declaration To correctly parse an ICH ICSR SGML message requires the selection of the correct SGML declaration, along with this DTD, and the ICH ICSR SGML instance.",
+      "fingerprint": "aedc4f1851b49f73fb7ba10368abe6f41f0250cdb40340e9ef82121c07c26a27",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 49,
+      "anchor": "page-56-paragraph-11",
+      "statement": "To cover all of the languages necessary to support the ICH ICSR application,ISO 10646 (UNICODE) would have to be used. If this were the case, then only one SGML declaration would be needed to support all ICH ICSR languages. Because UNICODE support is not available in all popular computer application programs, the ICH M2 EWG has recommended that a variety of character sets be used at this time, instead of a single UNICODE character encoding. For each of these different character encodings a different SGML declaration needs to be generated and used.",
+      "context": "3. If the parser supports SGML Open catalogs, within the catalog file is a command that can tell the parser which declaration to use. SGML catalog files are an industry standard way to tell a parser how to find all of the pieces (declaration, DTD, SGML document instance) needed to successfully parse. Five SGML declarations are included with the ICH ICSR distribution. They are described briefly below.",
+      "fingerprint": "6509f116b5ac22e11004bbfc3aa895faedb94a51c236d3dd820b56ca4f8c61f9",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 50,
+      "anchor": "page-57-paragraph-4",
+      "statement": "This hack works because the character set documented within an SGML declaration is for the benefit of both the SGML parser and the programmer who implements the SGML application. The programmer needs detailed knowledge of all the characters being used to correctly code an application. The parser only really needs to know about some of the characters. In particular it needs to know which characters signify an SGML event. For instance that the \"<\" character starts an SGML open tag, and the \"</\" character sequence starts an SGML close tag. All told, the parser needs to know very little. Because of the particular combination of character sets being used within the ICH ICSR application, an SGML declaration can be defined that tells the parser just what it needs to know and still work across all of the different character sets. The catch is that this SGML declaration doesn't tell the programmer all that she or he needs to know to correctly code the rest of the application.",
+      "context": "ich-icsr-mult.dcl - This SGML declaration will support all of the currently defined ICHICSR languages, and it doesn't require the use of UNICODE. It is however a \"hack\" that relies on a fortuitous characteristic of the languages currently being used within the ICH ICSR SGML application. If this declaration is used, the programmer will have to get this detailed information from another source.",
+      "fingerprint": "b6fa0932e55e8be36e890aa8d6eb927bee5b9ca9cdbb0830310128eddfb85eeb",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 51,
+      "anchor": "page-57-paragraph-6",
+      "statement": "--> <!-- ================================================================== --> <!-- Entities --> <!-- ================================================================== --> <!-- Use the lang attribute to indicate the language of an elements -- -- content via an ISO 639 language Code. --> <!ENTITY % lang.att \"lang CDATA #IMPLIED\"> <!-- Standard Character Entities to escape SGML special characters. -- -- When \"<\", \">\", and \"&\" occur in text, they should be replaced -- -- by \"&lt;\", \"&gt;\", and \"&amp;\" respectively. --> <!-- Less Than \"<\" --> <!ENTITY lt \"&#38;#60;\"> <!-- Greater Than \">\" --> <!ENTITY gt \"&#62;\"> <!-- Ampersand \"&\" --> <!ENTITY amp \"&#38;#38;\"> <!-- ================================================================== --> <!-- Elements and Attributes --> <!-- ================================================================== --> <!ELEMENT ichicsr - - (ichicsrmessageheader, safetyreport+)>",
+      "context": "If this declaration is used, the programmer will have to get this detailed information from another source. ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -58- <!ATTLIST ichicsr lang CDATA #REQUIRED > <!-- M.1 ICH ICSR Message Header Information --> <!ELEMENT ichicsrmessageheader - - (messagetype , messageformatversion , messageformatrelease , messagenumb , messagesenderidentifier , messagereceiveridentifier , messagedateformat , messagedate)> <!ATTLIST ichicsrmessageheader %lang.att;",
+      "fingerprint": "73ce421942abba55bba2e9a2a8815c219c0448226db41edb99a76767de6909f2",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 52,
+      "anchor": "page-67-paragraph-10",
+      "statement": "> <!-- The A.1.10 - The worldwide unique case identification number must be populated as per the following user guidance:",
+      "context": "> <!-- A.1.9 Does this case fulfill the local criteria for an expedited report - -> <!ELEMENT fulfillexpeditecriteria - - (#PCDATA)> <!ATTLIST fulfillexpeditecriteria %lang.att; ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -68- Only A.1.10.1 or A.1.10.2 should be used. No case should ever have more than one of these items completed. The contents of whichever item is used should remain unchanged for any transmissions subsequent to the original transmission. When a regulator is the initial sender A.1.10.1 should be used.",
+      "fingerprint": "625fa0d25fff35f11e847fab7a50859959072a69985491bc69b55586d99d2627",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 53,
+      "anchor": "page-68-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -68- Only A.1.10.1 or A.1.10.2 should be used. No case should ever have more than one of these items completed. The contents of whichever item is used should remain unchanged for any transmissions subsequent to the original transmission. When a regulator is the initial sender A.1.10.1 should be used.",
+      "context": "> <!-- The A.1.10 - The worldwide unique case identification number must be populated as per the following user guidance: When an entity other than a regulator is the initial sender, A.1.10.2 should be used. When a sender has not previously received a valid E2B/M2 report electronically, the identifiers (content and format) in A.1.0.1 and A.1.10.1 or A.1.10.2 should be identical. Retransmitters should use their own sender's (case) safety report unique identifier (A.1.0.1), but not change A.1.10.1 or A.1.10.2. Examples are available in attachment 3 of the E2BM document.",
+      "fingerprint": "3d996fa8d31fd46354cd13a5c2668334e5b27c047a34153f7ce4c0b29cbc0a5c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 54,
+      "anchor": "page-68-paragraph-2",
+      "statement": "When an entity other than a regulator is the initial sender, A.1.10.2 should be used. When a sender has not previously received a valid E2B/M2 report electronically, the identifiers (content and format) in A.1.0.1 and A.1.10.1 or A.1.10.2 should be identical. Retransmitters should use their own sender's (case) safety report unique identifier (A.1.0.1), but not change A.1.10.1 or A.1.10.2. Examples are available in attachment 3 of the E2BM document.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -68- Only A.1.10.1 or A.1.10.2 should be used. No case should ever have more than one of these items completed. The contents of whichever item is used should remain unchanged for any transmissions subsequent to the original transmission. When a regulator is the initial sender A.1.10.1 should be used. The contents of the fields A.1.10.1 and/or A.1.10.2 should first list A.1.1 - Identification of the country of primary source and secondly list A.3.1.2 - Sender Identifier, Sender Organization, and lastly, the company international case report number, delimited by hyphens.",
+      "fingerprint": "76a771b3ed02fe3f4c23e8a83257a634ce1bbe53ade5faa280f2a4b882d14741",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 55,
+      "anchor": "page-68-paragraph-3",
+      "statement": "The contents of the fields A.1.10.1 and/or A.1.10.2 should first list A.1.1 - Identification of the country of primary source and secondly list A.3.1.2 - Sender Identifier, Sender Organization, and lastly, the company international case report number, delimited by hyphens.",
+      "context": "When an entity other than a regulator is the initial sender, A.1.10.2 should be used. When a sender has not previously received a valid E2B/M2 report electronically, the identifiers (content and format) in A.1.0.1 and A.1.10.1 or A.1.10.2 should be identical. Retransmitters should use their own sender's (case) safety report unique identifier (A.1.0.1), but not change A.1.10.1 or A.1.10.2. Examples are available in attachment 3 of the E2BM document. For example, a report transmitted by a US company to a regulatory authority would populate A.1.10.2 with \"US-Company Name-12345\", where \"12345\" is the company's unique case report number. In the event that the regulatory authority transmitted this ICSR to another regulatory authority, A.1.10.2 would remain the same. The regulatory authority would not populate A.1.10.1.",
+      "fingerprint": "6661f1eac2f046e44c7ab1e5f0c1f26dd1a5ff059d8e1f3a83e6e3dff114f718",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 56,
+      "anchor": "page-100-paragraph-2",
+      "statement": "This hack works because the character set documented within an SGML declaration is for the benefit of both the SGML parser, and the programmer who implements the SGML application. The programmer needs detailed knowledge of all the characters being used to correctly code an application. The parser only really needs to about some of the characters. In particular it needs to know which characters signify an SGML event.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -100- ichicsr-mult.dcl – Running in direct contradiction to what has been said up to this point, this SGML declaration will support all of the currently defined ICHICSR languages, and it doesn’t require the use of UNICODE. It is however a “hack” that relies on a fortuitous characteristic of the languages currently being used within the ICHICSR SGML application . For instance that the “<” character starts an SGML open tag , and the “</” character sequence starts an SGML close tag. All told, the parser needs to know very little. Because of the particular combination of character sets being used within the ICHICSR application, an SGML declaration can be defined that tells the parser just what it needs to know and still work across all of the different character sets. The catch is that this SGML declaration doesn’t tell the prog",
+      "fingerprint": "ca8af0e2fd8e8a560f3777362fa6fe1acc2385ae6ceae6b0168add1743087f00",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 57,
+      "anchor": "page-100-paragraph-3",
+      "statement": "For instance that the “<” character starts an SGML open tag , and the “</” character sequence starts an SGML close tag. All told, the parser needs to know very little. Because of the particular combination of character sets being used within the ICHICSR application, an SGML declaration can be defined that tells the parser just what it needs to know and still work across all of the different character sets. The catch is that this SGML declaration doesn’t tell the programmer all that she or he needs to know to correctly code the rest of the application. If this declaration is used, the programmer will have to get this detailed information from another source.",
+      "context": "This hack works because the character set documented within an SGML declaration is for the benefit of both the SGML parser, and the programmer who implements the SGML application. The programmer needs detailed knowledge of all the characters being used to correctly code an application. The parser only really needs to about some of the characters. In particular it needs to know which characters signify an SGML event. <!SGML \"ISO 8879:1986\" -- SGML Declaration for ICHICSR SGML Applications that will allow an SGML parser to parse SJIS, and ISO Latin 1-9 without an error.",
+      "fingerprint": "5e2ac7726d0cee689b94f9ad239e8db4ce7146d01bb81815699b02b5732095cd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 58,
+      "anchor": "page-108-paragraph-2",
+      "statement": "M.1.1 Message type The message type contains information on the type of information being transmitted. It is specified in ESTRI recommendation 5.3. When creating an ICSR Acknowledgment SGML message, the value of this field should be “ichicsrack”.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -108- Note: The double line border depicts a repeatable block Element Descriptions for Acknowledgment of ICSRs M.1 ICSR Message Header This is the standard ICH M2 message header, similar to the message header in the ICH ICSR DTD. This section specifies the message type, such as ICSR Acknowledgments, version, and release number of the DTD. This message header section assumes the establishment of an EDI trading partnership agreement that will help drive the designation of the message identification number, sender ID, receiver ID, message date, and the acknowledgment for the submission of the SGML file containing multiple ICSRs. M.1.2 Message Format Version The message format version contains the version number of the DTD and it is specified in ESTRI recommendation 5.3. The value of the version number can be obtained from the d",
+      "fingerprint": "35ed18e2f9b14e99127709bc5d853c2a32247c1a9740eae7427af2dc2c79728c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 59,
+      "anchor": "page-110-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -110- B.1.5 is a company unique identifier assigned by a company and is the same as the value assigned to E2BM field A.1.10.2. As the E2BM Step 4 document version 4.4 specifies, companies should ensure a single international number to facilitate the unique identification of a report that may have been sent to many places and subject to multiple re-transmissions.",
+      "context": "B.1.5 Other Sender’s case report number (E2BM: A.1.10.2) B.1.7 a and b Date of Receipt of the Most Recent Information (E2BM: A.1.7) This field must be used to record the date of the most recent information of the case. It is the same as the value assigned to the E2BM field A.1.7.",
+      "fingerprint": "d061923bfdda5ad876a34ac74d3ab759ec9c801ea07250100790eaaeb46c7085",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 60,
+      "anchor": "page-110-paragraph-2",
+      "statement": "B.1.7 a and b Date of Receipt of the Most Recent Information (E2BM: A.1.7) This field must be used to record the date of the most recent information of the case. It is the same as the value assigned to the E2BM field A.1.7.",
+      "context": "ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -110- B.1.5 is a company unique identifier assigned by a company and is the same as the value assigned to E2BM field A.1.10.2. As the E2BM Step 4 document version 4.4 specifies, companies should ensure a single international number to facilitate the unique identification of a report that may have been sent to many places and subject to multiple re-transmissions. B.1.8 Acknowledgment Code for a Report This field will be used to indicate if a report was successfully loaded into the application data base or if it failed the loading process. If there is an error, the application may indicate the nature of the error in the text field B.1.9. The field B.1.8 is 2AN and will contain one of following values:",
+      "fingerprint": "5232f8fae2e8f84a06a35498c5241a9e2f3c4a2a61aa0aafefb20726c625a219",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 61,
+      "anchor": "page-110-paragraph-5",
+      "statement": "02 = Report Not Loaded B.1.9 Error Message or Comment This field is a 250 character field that can be used to briefly describe the error message and the relevant field to help the sender of the ICSR correct the problem. This field is not intended to contain a complete list of errors found with a report. The extent of the error reporting is application dependent. As a minimum the application should describe the first error encountered when trying to load a report into the database.",
+      "context": "01 = Report Loaded Successfully ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -111- A.7 ICH ICSR Acknowledgment DTD <!DOCTYPE ichicsrack [ <!-- PUBLIC \"-//ICHM2//DTD ICH ICSR Acknowledgment Vers. 1.1//EN\" \"ich-icsrack-v1.1.dtd\" --> <!-- Individual Case Safety Report Acknowledgment Document Type Definition The DTD issued by the ICH M2 group and is public domain in nature.",
+      "fingerprint": "8d9f56d2b4517837b0248a89aa2527fcb033a75b3041a4b4e6af5da1f5b75543",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 62,
+      "anchor": "page-111-paragraph-4",
+      "statement": "This DTD is subject to the ICH M2 change control procedures. Version 1.0, Release 1.0 Version 1.1, Release 1.0, Date to be decided --> <!-- TECHNICAL NOTE ICH ICSR SGML Declaration To correctly parse an ICH ICSR SGML message requires the selection of the correct SGML declaration, along with this DTD, and the ICH ICSR SGML instance.",
+      "context": "The ICH is not responsible for any damage or financial loss resulting from use of this DTD. This version is tentative in nature and changes are expected. This technical note provides guidance on which of several SGML declarations included with the ICH ICSR application to select based on the language and character set used within the ICH ICSR SGML instance. The method by which an SGML parser is told to use a specific declaration is parser specific.",
+      "fingerprint": "829548a7997fca5c29e428601991b01c2d66e31704e6977a4db293421f6b3b99",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 63,
+      "anchor": "page-111-paragraph-11",
+      "statement": "Because UNICODE support is not available in all popular computer application programs, the ICH M2 EWG has recommended that a variety of character sets be used at this time, instead of a single UNICODE character encoding. For each of these different character encodings a different SGML declaration needs to be generated and used.",
+      "context": "To cover all of the languages necessary to support the ICH ICSR application, ISO 10646 (UNICODE) would have to be used. If this were the case, then only one SGML declaration would be needed to support all ICH ICSR languages. Five SGML declarations are included with the ICH ICSR distribution. They are described briefly below.",
+      "fingerprint": "177272fd7bbe2cc1c5d22311c8ad11f8ae11f78b1f8eca7cffa43623b8045916",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 64,
+      "anchor": "page-112-paragraph-6",
+      "statement": "This hack works because the character set documented within an SGML declaration is for the benefit of both the SGML parser, and the programmer who implements the SGML application. The programmer needs detailed knowledge of all the characters being used to correctly code an application. The parser only really needs to about some of the characters. In particular it needs to know which characters signify an SGML event. For instance that the \"<\" character starts an SGML open tag, and the \"</\" character sequence starts an SGML close tag. All told, the parser needs to know very little. Because of the particular combination of character sets being used within the ICH ICSR application, an SGML declaration can be defined that tells the parser just what it needs to know and still work across all of the different character sets.",
+      "context": "ich-icsr-mult.dcl - This SGML declaration will support all of the currently defined ICHICSR languages, and it doesn't require the use of UNICODE. It is however a \"hack\" that relies on a fortuitous characteristic of the languages currently being used within the ICH ICSR SGML application. The catch is that this SGML declaration doesn't tell the programmer all that she or he needs to know to correctly code the rest of the application. If this declaration is used, the programmer will have to get this detailed information from another source.",
+      "fingerprint": "2b56f66e089e936cee47c0936d37d210f467b5c5608851f950992414bfd9d7f0",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 65,
+      "anchor": "page-112-paragraph-7",
+      "statement": "The catch is that this SGML declaration doesn't tell the programmer all that she or he needs to know to correctly code the rest of the application. If this declaration is used, the programmer will have to get this detailed information from another source.",
+      "context": "This hack works because the character set documented within an SGML declaration is for the benefit of both the SGML parser, and the programmer who implements the SGML application. The programmer needs detailed knowledge of all the characters being used to correctly code an application. The parser only really needs to about some of the characters. In particular it needs to know which characters signify an SGML event. For instance that the \"<\" character starts an SGML open tag, and the \"</\" character sequence starts an SGML close tag. All told, the parser needs to know very little. Because of the particular combination of character sets being used within the ICH ICSR application, an SGML declaration can be defined that tells the parser just what it needs to know and still work across all of the different character sets. --> <!-- =============================================================",
+      "fingerprint": "521c3c9741fce4b7120cf18902e4d067f5615d4a20a2640942686f086db5c9dd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 66,
+      "anchor": "page-112-paragraph-8",
+      "statement": "--> <!-- ================================================================== --> <!-- Entities --> <!-- ================================================================== --> <!-- Use the lang attribute to indicate the language of an -- -- elements content via an ISO 639 language Code. --> <!ENTITY % lang.att \"lang CDATA #IMPLIED\"> <!-- Standard Character Entities to escape SGML special characters. -- -- When \"<\", \">\", and \"&\" occur in text, they should be replaced -- -- by \"&lt;\", \"&gt;\", and \"&amp;\" respectfully. --> <!-- Less Than \"<\" --> <!ENTITY lt \"&#38;#60;\"> <!-- Greater Than \">\" --> <!ENTITY gt \"&#62;\">",
+      "context": "The catch is that this SGML declaration doesn't tell the programmer all that she or he needs to know to correctly code the rest of the application. If this declaration is used, the programmer will have to get this detailed information from another source. ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -113- <!-- Ampersand \"&\" --> <!ENTITY amp \"&#38;#38;\"> <!-- ================================================================== --> <!-- Elements and Attributes --> <!-- ================================================================== --> <!ELEMENT ichicsrack - - (ichicsrmessageheader , acknowledgment)> <!ATTLIST ichicsrack lang CDATA #REQUIRED > <!-- M.1 ICH ICSR Message Header Information --> <!ELEMENT ichicsrmessageheader - - (messagetype , messageformatversion , messageformatrelease , messagenumb , messagesenderidentifier , messagereceiveridentifier , messagedateformat",
+      "fingerprint": "44d24e97cf0c30685920eccfcf804463ecfd5276d9618e01e0be99d1a00be59d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 67,
+      "anchor": "page-117-paragraph-1",
+      "statement": "ICH ICSR Specifications ICH ICSR DTD Version 2.10 November 2000 -117- A.8 Sample SGML Data File for the ICH ICSR Acknowledgment DTD <ichicsrack lang=\"en\"> <ichicsrmessageheader> <messagetype>ichicsrack</messagetype> <messageformatversion>1.0</messageformatversion> <messageformatrelease>1.0</messageformatrelease> <messagenumb>00000010016328</messagenumb> <messagesenderidentifier>FDA</messagesenderidentifier> <messagereceiveridentifier>pharmaceutical company</messagereceiveridentifier> <messagedateformat>204</messagedateformat> <messagedate>19980716</messagedate> </ichicsrmessageheader> <acknowledgment> <messageacknowledgment> <icsrmessagenumb>100052365478900</icsrmessagenumb> <localmessagenumb></localmessagenumb> <icsrmessagesenderidentifier>pharmaceutical company</icsrmessagesenderidentifier> <icsrmessagereceiveridentifier>FDA</icsrmessagereceiveridentifier> <icsrmessagedateformat>102</icsrmessagedateformat> <icsrmessagedate>19980715</icsrmessagedate> <transmissionacknowledgmentcode>02</transmissionacknowledgmentcode> <parsingerrormessage></parsingerrormessage> </messageacknowledgment> <reportacknowledgment> <safetyreportid></safetyreportid> <safetyreportversion></safetyreportversion> <localreportnumb>US-FDA-authority report number 10052410</localreportnumb> <authoritynumb></authoritynumb> <companynumb>US-pharmaceutical company-Report1</companynumb> <receiptdateformat>102</receiptdateformat> <receiptdate>19980701</receiptdate> <reportacknowledgmentcode>02</reportacknowledgmentcode> <errormessagecomment>there are several errors that must be corrected before re-submitting: check field lengths and ISO codes for REACTION section of report.</errormessagecomment>",
+      "context": "</reportacknowledgment> </acknowledgment> </ichicsrack>",
+      "fingerprint": "e768c2fc25b64da25360634818c42c2b04a08d34057d07583a6120f474d8b29c",
+      "review_status": "pending"
+    }
+  ],
+  "retrieved_at": "2026-12-04T20:21:24.333Z"
+}
