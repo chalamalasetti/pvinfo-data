@@ -1,0 +1,15 @@
+-- PMDA set 05 (4 Dec 2026): independent SME sign-off of the last 10 current PMDA texts (317 rows, incl. the 2014 ADR reporting Q&A).
+-- Only if needed. Restores the library to its state before this set: rows this set published go back to draft (library revision 'rejected'), rows it withdrew or revised that were published at load go back to their load-time text.
+insert into public.pv_requirement_versions (requirement_key, revision, supersedes, body, review_status, review_note, reviewed_at, document_version_id)
+select l.requirement_key, l.revision + 1, l.id, p.body,
+  case when exists (select 1 from public.pv_curation_verifications z where z.pass in ('pmda-b4-signoff-1','pmda-b4-signoff-2') and z.state_before='published' and (z.curated_id=c.id or z.result_curated_id=c.id)) then 'approved' else 'rejected' end, 'Rollback of PMDA set 03 sign-off', clock_timestamp(), l.document_version_id
+from public.pv_curated_requirements c
+join lateral (select * from public.pv_requirement_versions x where x.requirement_key=c.requirement_key order by revision desc limit 1) l on true
+left join public.pv_requirement_versions p on p.id = coalesce(l.supersedes, l.id)
+where c.document_version_id in ('019385b9-7831-433c-b4cb-87d8c24c0ac0','2604ee4e-72b2-4a60-a73b-df6d239b3328','ce17d419-c01e-46e5-ab19-c6cd5be618ea','116ab360-1795-49f5-ac21-07005606fc52','191c9f59-320b-4ad9-a0dc-f8cff289075d','ea736dba-94c0-4a52-ab40-79694cb8e034','05770792-3882-405d-8590-f2a13233000e','100fd185-aae3-4720-909f-0c305dbb3c02','bf22f11d-a22b-466f-bc84-9f5789dd5d7f','47ca6dde-75df-4c4f-8ece-3ab45d92b602')
+  and (c.id in (select result_curated_id from public.pv_curation_verifications where pass in ('pmda-b4-signoff-1','pmda-b4-signoff-2')) or c.id in (select curated_id from public.pv_curation_verifications where pass in ('pmda-b4-signoff-1','pmda-b4-signoff-2')))
+  ;
+update public.pv_curated_requirements c set state=case when v.state_before='published' then 'published' else 'draft' end, decided_at=case when v.state_before='published' then c.decided_at else null end
+from (select distinct on (curated_id) curated_id, state_before from public.pv_curation_verifications where pass='pmda-b4-signoff-1' order by curated_id, verified_at) v where v.curated_id=c.id and c.document_version_id in ('019385b9-7831-433c-b4cb-87d8c24c0ac0','2604ee4e-72b2-4a60-a73b-df6d239b3328','ce17d419-c01e-46e5-ab19-c6cd5be618ea','116ab360-1795-49f5-ac21-07005606fc52','191c9f59-320b-4ad9-a0dc-f8cff289075d','ea736dba-94c0-4a52-ab40-79694cb8e034','05770792-3882-405d-8590-f2a13233000e','100fd185-aae3-4720-909f-0c305dbb3c02','bf22f11d-a22b-466f-bc84-9f5789dd5d7f','47ca6dde-75df-4c4f-8ece-3ab45d92b602');
+update public.pv_curated_requirements set state='rejected' where id in (select result_curated_id from public.pv_curation_verifications where pass in ('pmda-b4-signoff-1','pmda-b4-signoff-2') and result_curated_id is not null and result_curated_id <> curated_id);
+delete from public.pv_curation_verifications where pass in ('pmda-b4-signoff-1','pmda-b4-signoff-2');
