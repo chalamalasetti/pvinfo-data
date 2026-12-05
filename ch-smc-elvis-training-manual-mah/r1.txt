@@ -1,0 +1,230 @@
+Training Manual for MAH
+
+ElViS (Electronic Vigilance System)
+
+
+
+
+Swissmedic • Schweizerisches Heilmittelinstitut • Hallerstrasse 7 • CH-3000 Bern 9 • www.swissmedic.ch   1
+What is ElViS?
+
+Development and implementation of an application for the electronic
+exchange of ADR incl. attachments between Healthcare Professionals
+(HCP) and Regional Pharmacovigilance Centres (RPVC) as well as
+between Swissmedic (SMC) and Marketing Authorization Holders (MAH)
+without PV-gateway in Switzerland.
+
+The receipt of the Individual Case Safety Reports (ICSR) will be
+acknowledged electronically.
+The project supports the strategic objectives of SMC and is an
+important part of the IT-roadmap concerning the electronic information
+exchange with stakeholders.
+
+                                                                         2
+Architecture
+
+
+
+
+          CH-LOGIN
+
+
+
+
+                     3
+Objectives
+
+
+•   Improvement of quality of ICSR by structured and checked data
+    recording (completeness, plausibility)
+•   Earlier and improved detection of risk signals
+•   Enhanced PV: proactive collecting of information
+•   Safe record and exchange of sensitive patient data incl. attachments
+    (e.g. laboratory tests, hospital letters)
+•   Assistance by reduction of data recording, faster processing,
+    reduction of paper burden and simplification of archiving
+
+
+
+
+                                                                           4
+Characteristics
+
+
+•   Explorer (min. Version 9) or Firefox (min. Version 24)
+•   Registration of 2 administrators/MAH (SMC Portal)
+•   Direct data insert or upload of E2B-files
+•   Language: English             Login: mTAN required
+•   MedDRA coding required
+•   Initial and FU-reports incl. attachments, queries and messages
+•   No database, local archiving necessary (acknowledgment, ICSR as
+    E2B-file and pdf)
+•   Support: Hotline Mo. - Fr. 7:30 – 17:30 h
+
+
+
+                                                                      5
+MAH – Registration
+
+1.   Webform on https://www.swissmedic.ch/swissmedic/de/home/services/egov-services/portal/egov-portal-registration.html
+2.   ISCS (Informatik Service Center Swissmedic) creates contract for the Swissmedic-
+     Portal
+3.   Company signs the contract and delegates a Partner-Administrator
+4.   ISCS creates the Partner-Administrator Account
+
+
+
+
+                                                   Informatik
+                                                    Service
+                                                     Center
+                                                  Swissmedic
+
+
+
+
+                                                                                                                       6
+    MAH – Registration
+
+To use the ELVIS application, you will need
+•   A CH-LOGIN user account to verify your identity/authorisation
+•   You will receive an email with your onboarding code to associate your CH-LOGIN user
+    account with the applications released in the eIAM portal (such as ELVIS)
+•   Short instruction for your registration and onboarding here
+•   Read here more about how an administrator can set up a new ELVIS user in eIAM Portal
+
+
+
+
+                                                                                          7
+Login in ELVIS
+
+
+
+
+                 8
+9
+Red star: mandatory field   Grey star: one of the fields is mandatory
+                                                                        10
+Age at onset, age group: will automatically be calculated from 'onset date of reaction' and 'date of birth' if both those dates
+are completely entered; may be entered also.                                                                                    11
+Death cause: MedDRA terminology
+12
+13
+Test type: MedDRA terminology
+
+
+
+
+                                14
+15
+16
+Diagnosis: MedDRA terminology
+
+
+
+
+                                17
+18
+19
+Drug name: brand (preferred) or active substance
+Indication, Reaction: MedDRA terminology
+
+
+                                                   20
+21
+22
+Reaction term: MedDRA terminology
+Duration: calculated automatically if onset date and end date are different and completely entered; may also be entered.
+                                                                                                                           23
+24
+25
+26
+Indication: MedDRA terminology
+Duration: calculated automatically if start date and end date are completely entered; may also be entered.
+                                                                                                             27
+28
+29
+Causality assessment by MAH is expected. Further details of the medical assessment should be given in
+sender comments.
+                                                                                                        30
+31
+Risk minimizing measures are not required.
+
+
+
+
+                                             32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+Creation of follow up reports, when initial reports are still sored in ELVIS
+
+
+
+
+                                Do not forget!
+
+
+
+
+                                                                               43
+44
+45
+46
+47
+Creation of follow up reports, when initial reports are no longer sored in ELVIS
+
+
+
+
+                                                                                   48
+49
+You will be notified by e-mail about new reports, queries and messages!
+
+                                                                          50
+51
+52
+53
+54
+55
+56
+57
+Please contact the ElViS Hotline if you
+would like to upload E2B-files because tests
+are required before!
+
+
+
+
+                                               58
+59
+60
+61
+62
+63
+64
+URL Productive Environment
+
+ MAH Registration:
+ https://www.swissmedic.ch/swissmedic/de/home/services/egov-
+ services/portal/egov-portal-registration.html
+
+ MAH Login:
+ https://www.gate.swissmedic.ch/elvis
+
+ MAH Login Swissmedic Portal (User creation):
+ https://www.portal.eiam.admin.ch
+
+
+
+
+                                                               65
+
