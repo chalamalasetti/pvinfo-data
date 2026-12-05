@@ -11,7 +11,7 @@ on:
         type: string
         default: ""
       admin_capture:
-        description: Optional admin-supplied PDF or Word file on the data repository's admin-captures branch, as <document-id>/<sha256>.pdf (or .doc/.docx) (for agencies that block automated downloads)
+        description: Optional admin-supplied PDF or Word file on the data repository's admin-captures branch, as <document-id>/<sha256>.pdf (or .doc/.docx, or .html for a saved official web page) (for agencies that block automated downloads)
         type: string
         default: ""
 permissions:
@@ -62,15 +62,15 @@ jobs:
         continue-on-error: true
         timeout-minutes: 7
         run: node scripts/attachment-capture.mjs --budget-seconds=300
-      - name: Deliver an admin-supplied copy of an official PDF
+      - name: Deliver an admin-supplied copy of an official PDF, Word file or web page
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.admin_capture }}
         env:
           ADMIN_CAPTURE: ${{ inputs.admin_capture }}
         run: |
-          [[ "$ADMIN_CAPTURE" =~ ^[a-z0-9][a-z0-9-]{2,79}/[a-f0-9]{64}\.pdf$ ]] || { echo "Invalid admin capture path"; exit 1; }
+          [[ "$ADMIN_CAPTURE" =~ ^[a-z0-9][a-z0-9-]{2,79}/[a-f0-9]{64}\.(pdf|docx?|html)$ ]] || { echo "Invalid admin capture path"; exit 1; }
           git fetch --depth=1 origin admin-captures
-          git show "FETCH_HEAD:$ADMIN_CAPTURE" > /tmp/admin-capture.pdf
-          node scripts/document-collector.mjs --admin-capture="$ADMIN_CAPTURE" --admin-file=/tmp/admin-capture.pdf
+          git show "FETCH_HEAD:$ADMIN_CAPTURE" > /tmp/admin-capture.bin
+          node scripts/document-collector.mjs --admin-capture="$ADMIN_CAPTURE" --admin-file=/tmp/admin-capture.bin
       - name: Publish public key information even when some sources fail
         if: ${{ !cancelled() }}
         uses: actions/github-script@v7
