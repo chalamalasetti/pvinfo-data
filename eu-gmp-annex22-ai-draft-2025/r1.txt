@@ -1,0 +1,287 @@
+1   Annex 22: Artificial Intelligence
+
+2   Reasons for changes: Not applicable (new annex).
+
+3   Document map
+
+      1. Scope
+
+      2. Principles
+
+      3. Intended Use
+
+      4. Acceptance Criteria
+
+      5. Test Data
+
+      6. Test Data Independency
+
+      7. Test Execution
+
+      8. Explainability
+
+      9. Confidence
+
+      10. Operation
+
+      Glossary
+
+
+
+
+                                                       Page 1 of 6
+4    1. Scope
+
+5    This annex applies to all types of computerised systems used in the manufacturing of medicinal products
+6    and active substances, where Artificial Intelligence models are used in critical applications with direct
+7    impact on patient safety, product quality or data integrity, e.g. to predict or classify data. The document
+8    provides additional guidance to Annex 11 for computerised systems in which AI models are embedded.
+
+ 9   The document applies to machine learning (AI/ML) models which have obtained their functionality
+10   through training with data, rather than being explicitly programmed. Models may consist of several
+11   individual models, each automating specific process steps in GMP.
+
+12   The document applies to static models, i.e. models that do not adapt their performance during use by
+13   incorporating new data. The use of dynamic models which continuously and automatically learn and
+14   adapt performance during use, is not covered by this document, and should not be used in critical GMP
+15   applications.
+
+16   The document applies to models with a deterministic output which, when given identical inputs, provide
+17   identical outputs. Models with a probabilistic output which, when given identical inputs, might not
+18   provide identical outputs are not covered by this document and should not be used in critical GMP
+19   applications.
+
+20   Following the above, the document does not apply to Generative AI and Large Language Models
+21   (LLM), and such models should not be used in critical GMP applications. If used in non-critical GMP
+22   applications, which do not have direct impact on patient safety, product quality or data integrity,
+23   personnel with adequate qualification and training should always be responsible for ensuring that the
+24   outputs from such models are suitable for the intended use, i.e. a human-in-the-loop (HITL) and the
+25   principles described in this document may be considered where applicable.
+
+26   2. Principles
+
+27       2.1.    Personnel. In order to adequately understand the intended use and the associated risks of
+28               the application of an AI model in a GMP environment, there should be close cooperation
+29               between all relevant parties during algorithm selection, and model training, validation,
+30               testing and operation. This includes but may not be limited to process subject matter experts
+31               (SMEs), QA, data scientists, IT, and consultants. All personnel should have adequate
+32               qualifications, defined responsibilities and appropriate level of access.
+
+33       2.2.    Documentation. Documentation for activities described in this section should be available
+34               and reviewed by the regulated user irrespective of whether a model is trained, validated and
+35               tested in-house or whether it is provided by a supplier or service provider.
+
+36       2.3.    Quality Risk Management Activities described in this document should be implemented
+37               based on the risk to patient safety, product quality and data integrity.
+
+38   3. Intended Use
+
+39       3.1.    Intended use. The intended use of a model and the specific tasks it is designed to assist or
+40               automate should be described in detail based on an in-depth knowledge of the process the
+41               model is integrated in. This should include a comprehensive characterisation of the data the
+42               model is intended to use as input and all common and rare variations; i.e. the input sample
+                                                                                                     Page 2 of 6
+43             space. Any limitations and possible erroneous and biased inputs should be identified. A
+44             process subject matter expert (SME) should be responsible for the adequacy of the
+45             description, and it should be documented and approved before the start of acceptance
+46             testing.
+
+47      3.2.   Subgroups. Where applicable, the input sample space should be divided into subgroups
+48             based on relevant characteristics. Subgroups may be defined by characteristics like the
+49             decision output (e.g. ‘accept’ or ‘reject’), process specific baseline characteristics (e.g.
+50             geographical site or equipment), specific characteristics in material or product, and
+51             characteristics specific to the task being automated (e.g. types and severity of defects).
+
+52      3.3.   Human-in-the-loop. Where a model is used to give an input to a decision made by a human
+53             operator (human-in-the-loop), and where the effort to test such model has been diminished,
+54             the description of the intended use should include the responsibility of the operator. In this
+55             case, the training and consistent performance of the operator should be monitored like any
+56             other manual process.
+
+57   4. Acceptance Criteria
+
+58      4.1.   Test metrics. Suitable, case dependent test metrics, should be defined to measure the
+59             performance of the model according to the intended use. As an example, suitable test metrics
+60             for a model used to classify products (e.g. ‘accept’ or ‘reject’) may include, but may not be
+61             limited to, a confusion matrix, sensitivity, specificity, accuracy, precision and/or F1 score.
+
+62      4.2.   Acceptance criteria. Acceptance criteria for the defined test metrics should be established
+63             by which the performance of the model should be considered acceptable for the intended
+64             use. The acceptance criteria may differ for specific subgroups within the intended use. A
+65             process subject matter expert (SME) should be responsible for the definition of the
+66             acceptance criteria, which should be documented and approved before the start of
+67             acceptance testing.
+
+68      4.3.   No decrease. The acceptance criteria of a model, should be at least as high as the
+69             performance of the process it replaces. This implies, that the performance should be known
+70             for the process which is to be replaced by a model (see Annex 11 2.7).
+
+71   5. Test Data
+
+72      5.1.   Selection. Test data should be representative of and expand the full sample space of the
+73             intended use. It should be stratified, include all subgroups, and reflect the limitations,
+74             complexity and all common and rare variations within the intended use of the model. The
+75             criteria and rationale for selection of test data should be documented.
+
+76      5.2.   Sufficient in size. The test dataset, and any of its subgroups, should be sufficient in size to
+77             calculate the test metrics with adequate statistical confidence.
+
+78      5.3.   Labelling. The labelling of test data should be verified following a process that ensures a
+79             very high degree of correctness. This may include independent verification by multiple
+80             experts, validated equipment or laboratory tests.
+
+81      5.4.   Pre-processing. Any pre-processing of the test data, e.g. transformation, normalisation, or
+                                                                                                   Page 3 of 6
+82              standardisation, should be pre-specified and a rationale should be provided, that it represents
+83              intended use conditions.
+
+84       5.5.   Exclusion. Any cleaning or exclusion of test data should be documented and fully justified.
+
+85       5.6.   Data generation. Generation of test data or labels, e.g. by means of generative AI, is not
+86              recommended and any use hereof should be fully justified.
+
+87    6. Test Data Independency
+
+88       6.1.   Independence. Effective measures consisting of technical and/or procedural controls should
+89              be implemented to ensure the independency of test data, i.e. that data which will be used to
+90              test a model, is not used during development, training or validation of the model. This may
+91              be by capturing test data only after completion of training and validation, or by splitting test
+92              data from a complete pool of data before training has started.
+
+93       6.2.   Data split. If test data is split from a complete pool of data before training of the model, it
+94              is essential that employees involved in the development and training of the model have
+95              never had access to the test data. The test data should be protected by access control and
+96              audit trail functionality logging accesses and changes to these. There should be no copies of
+97              test data outside this repository.
+
+98       6.3.   Identification. It should be recorded which data has been used for testing, when and how
+99              many times.
+
+100      6.4.   Physical objects. When test data originates from physical objects, it should be ensured, that
+101             the objects used for the final test of the model have not previously been used to train or
+102             validate the model, unless features are independent.
+
+103      6.5.   Staff independency. Effective procedural and/or technical controls should be implemented
+104             to prevent staff members who have had access to test data from being involved in training
+105             and validation of the same model. In organisations where it is impossible to maintain this
+106             independency, a staff member who might have had access to test data for a model, should
+107             only have access to training and validation of the same model when working together (in
+108             pair) with a colleague who has not had this access (4-eyes principle).
+
+109   7. Test Execution
+
+110      7.1.   Fit for intended use. The test should ensure that a model is fit for intended use and is
+111             ‘generalising well’, i.e. that the model has a satisfactory performance with new data from
+112             the intended use. This includes detecting possible over- or underfitting of the model to the
+113             training data.
+
+114      7.2.   Test plan. Before the test is initiated, a test plan should be prepared and approved. It should
+115             contain a summary of the intended use, the pre-defined metrics and acceptance criteria, a
+116             reference to the test data, a test script including a description of all steps necessary to
+117             conduct the test, and a description of how to calculate the test metrics. A process subject
+118             matter expert (SME) should be involved in developing the plan.
+
+119      7.3.   Deviation. Any deviation from the test plan, failure to meet acceptance criteria, or omission
+                                                                                                    Page 4 of 6
+120             to use all test data should be documented, investigated, and fully justified.
+
+121      7.4.   Test documentation. All test documentation should be retained along with the description
+122             of the intended use, the characterisation of test data, the actual test data, and where relevant,
+123             physical test objects. In addition, documentation for access control to test data and related
+124             audit trail records, should be retained similarly to other GMP documentation.
+
+125   8. Explainability
+
+126      8.1.   Feature attribution. During testing of models used in critical GMP applications, systems
+127             should capture and record the features in the test data that have contributed to a particular
+128             classification or decision (e.g. rejection). Where applicable, techniques like feature
+129             attribution (e.g. SHAP values or LIME) or visual tools like heat maps should be used to
+130             highlight key factors contributing to the outcome.
+
+131      8.2.   Feature justification. In order to ensure that a model is making decisions based on relevant
+132             and appropriate features and based on risk, a review of these features should be part of the
+133             process for approval of test results.
+
+134   9. Confidence
+
+135      9.1.   Confidence score. When testing a model used to predict or classify data, the system should,
+136             where applicable, log the confidence score of the model for each prediction or classification
+137             outcome.
+
+138      9.2.   Threshold. Models used to predict or classify data should have an appropriate threshold
+139             setting to ensure predictions or classifications are made only when suitable. If the
+140             confidence score is very low, it should be considered whether the model should flag the
+141             outcome as ‘undecided’, rather than making potentially unreliable predictions or
+142             classifications.
+
+143   10. Operation
+
+144      10.1. Change control. A tested model, the system it is implemented in, and the whole process it
+145            is automating or assisting should be put under change control before it is deployed in
+146            operation. Any change to the model itself, the system, or the process in which it is used,
+147            including any change to physical objects the model is using as input, should be documented
+148            and evaluated to determine if the model needs to be retested. Any decision not to conduct
+149            such retest should be fully justified.
+
+150      10.2. Configuration control. A tested model should be put under configuration control before
+151            being deployed in operation, and effective measures should be used to detect any
+152            unauthorised change.
+
+153      10.3. System performance monitoring. The performance of a model as defined by its metrics
+154            should be regularly monitored to detect any changes in the computerised system (e.g.
+155            deterioration or change of a lighting condition).
+
+156      10.4. Input sample space monitoring. It should be regularly monitored whether the input data are
+157            still within the model sample space and intended use. Metrics should be defined for
+                                                                                                     Page 5 of 6
+158              monitoring any drift in the input data.
+
+159       10.5. Human review. When a model is used to give an input to a decision made by a human
+160             operator (human-in-the-loop), and where the effort to test such model has been diminished,
+161             records should be kept from this process. Depending on the criticality of the process and the
+162             level of testing of the model, this may imply a consistent review and/or test of every output
+163             from the model, according to a procedure.
+
+164   Glossary
+
+165   Artificial Intelligence – ‘AI system’ means a machine-based system that is designed to operate with
+166   varying levels of autonomy and that may exhibit adaptiveness after deployment, and that, for explicit
+167   or implicit objectives, infers, from the input it receives, how to generate outputs such as predictions,
+168   content, recommendations, or decisions that can influence physical or virtual environments;
+
+169   Deep Learning – Approach to creating rich hierarchical representations through the training of neural
+170   networks with many hidden layers
+
+171   Feature – A pattern in data that can be reduced to a simpler higher-level representation
+
+172   LIME – Local Interpretable Model-Agnostic Explanations; a technique that approximates any black
+173   box machine learning model with a local, interpretable model to explain each individual prediction.
+
+174   Machine Learning – Machine learning refers to the computational process of optimising the parameters
+175   of a model from data, which is a mathematical construct generating an output based on input data.
+176   Machine learning approaches include, for instance, supervised, unsupervised and reinforcement
+177   learning, using a variety of methods including deep learning with neural networks.
+
+178   Model – Mathematical algorithms with parameters (weights) arranged in an architecture that allows
+179   learning of patterns (features) from training data
+
+180   Overfitting – Learning details from training data that cannot be generalised to new data
+
+181   SHAP – Shapley Additive Explanations; an explainable AI (XAI) framework that can provide model-
+182   agnostic local explainability for tabular, image, and text datasets
+
+183   Static – Frozen model: A model where all parameters have been finally set, not allowing further
+184   adaption to new data.
+
+185   Test dataset – The "hold-out" data that is used to estimate performance of the final ML model.
+
+186   Training dataset – The data used to train the ML model.
+
+187   Validation dataset (in AI) – The dataset used during model development, to inform on how to optimally
+188   train the model from training data. size smaller than the training set
+
+
+
+
+                                                                                                   Page 6 of 6
+
