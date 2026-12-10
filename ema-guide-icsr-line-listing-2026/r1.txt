@@ -1,0 +1,116 @@
+04 December 2026
+EMA/275580/2026
+Quality and Safety of Medicines Department
+Version 1
+
+
+
+
+User Guide – How to Populate the Harmonised Line
+Listing
+
+This User Guide provides instructions for Marketing Authorisation Holders (MAHs) on how
+to populate the Harmonized Line Listing (LL). The LL is structured into Case Level, Event
+Level and Reporting Level datasets.
+1. General Principles
+• One row represents one case, product-event, or reporting version depending on the
+table.
+• All dates must be provided in ISO 8601 format (YYYY-MM-DD).
+• Fields mapped to ICH E2B (R3) should follow the definitions in the standard.
+• Do not merge fields.
+
+
+2. Case Level Instructions
+The Case Level table captures regulatory-relevant information at the ICSR level, including
+validity, seriousness, and specific timelines.
+You can find all instructions in the specific “description“ Tab.
+
+
+3. Product-Event Level Instructions
+The Event Level table captures medical and clinical information per adverse event.
+You can find all instructions in the specific “description“ Tab.
+
+
+4. Reporting Level Instructions
+The Reporting Level table documents transmission and versioning history. (if multiple
+transmissions to EMA exist for the same case version, each would be represented in a
+separate line.)
+You can find all instructions in the specific “description“ Tab.
+
+
+
+
+Official address Domenico Scarlattilaan 6 ● 1083 HS Amsterdam ● The Netherlands
+Address for visits and deliveries Refer to www.ema.europa.eu/how-to-find-us
+Send us a question Go to www.ema.europa.eu/contact                Telephone +31 (0)88 781 6000   An agency of the European Union
+
+
+              © European Medicines Agency, 2026. Reproduction is authorised provided the source is acknowledged.
+5. Data Quality Expectations
+MAHs are expected to ensure that:
+• Data are internally consistent across tables.
+• Case, Product-Event and Reporting Levels can be linked via Case ID / WWUID.
+• CSV formatting rules are applied where multiple values exist.
+
+
+Separators:
+| as 1st level separator (e.g between suspect products)
+|| as 2nd level separator (e.g. between different substances of the same product)
+
+
+6. Additional Expectations
+• Fields marked in yellow are optional and are required by specific NCAs.
+• Please contact the relevant NCA, if you have any questions prior to the
+announced inspection
+
+
+
+
+User Guide – How to Populate the Harmonised Line Listing
+                                                                                    Page 2/3
+Guidance for Populating Excel Fields in Line with CSV Formatting
+Rules
+
+
+When completing the Harmonised Line Listing (LL) in Microsoft Excel, all data fields must
+be populated in accordance with CSV formatting rules to ensure successful data processing
+and consistency across Case Level, Event Level, and Reporting Level datasets. By following
+these principles, Marketing Authorisation Holders can ensure that the Harmonised Line
+Listing is populated correctly, maintains structural integrity across all levels, and meets the
+expected data quality standards.
+As outlined in the User Guide, each row within the LL represents a distinct data entity, such
+as a case, an adverse event, or a reporting version.
+Formatting Principles
+CSV files do not support Excel-specific formatting such as formulas, colours, or cell
+formatting. Therefore, the content of each cell must be prepared carefully to avoid
+misinterpretation. In particular, values that contain delimiters, such as commas or
+semicolons (depending on the regional CSV standard), must be enclosed in double
+quotation marks. This is especially relevant for free-text fields such as the Narrative, where
+descriptive content may naturally include punctuation. Any double quotation marks within
+the text itself must be escaped by doubling them to maintain the integrity of the data.
+In line with the LL requirements, all dates must be provided in ISO 8601 format (YYYY-
+MM-DD). Care should be taken to ensure that Excel does not automatically reformat dates
+into a different structure.
+Use of Standardised Terminology
+Special attention should be given to fields containing coded or structured values, such as
+causality, seriousness, or expectedness. These fields must be populated in accordance with
+the defined standard terminology to ensure compliance with ICH E2B (R3) requirements.
+Where multiple values are required within a single field, they must be formatted in
+accordance to CSV rules (e.g., using the correct separator and quoting where necessary)
+to avoid unintended column splitting.
+Maintaining Identifier Integrity
+To maintain data integrity across the three dataset levels, identifiers such as Case ID or
+WWUID must be used consistently throughout the LL. These identifiers should always be
+treated as text to prevent Excel from altering their format (for example, by removing
+leading zeros or converting long numbers into scientific notation).
+Handling Empty Fields
+Empty fields should remain blank; however, their position within the row must still be
+preserved by maintaining the correct number of delimiters. This ensures that all columns
+remain aligned and that the dataset can be processed accurately.
+
+
+
+
+User Guide – How to Populate the Harmonised Line Listing
+                                                                                        Page 3/3
+
