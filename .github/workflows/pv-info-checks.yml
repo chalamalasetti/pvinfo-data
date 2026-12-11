@@ -144,7 +144,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.targets != '[]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Mark the PV-Info commit as being checked
         uses: actions/github-script@v7
@@ -198,6 +198,8 @@ jobs:
           node test/browser/icsr-validator.smoke.cjs
           node test/browser/triage.smoke.cjs
           node test/browser/home-subtopics.smoke.cjs
+          node test/browser/home-req-overview.smoke.cjs
+          node test/browser/req-library-overview.smoke.cjs
           node test/browser/quick-triage.smoke.cjs
           node test/browser/home-attachments.smoke.cjs
           node test/browser/home-tabs.smoke.cjs
@@ -237,6 +239,7 @@ jobs:
           node test/browser/admin-summaries.smoke.cjs
           node test/browser/admin-service-management.smoke.cjs
           node test/browser/admin-risks.smoke.cjs
+          node test/browser/admin-harness.smoke.cjs
           node test/browser/pulse-edition.smoke.cjs
           node test/browser/pv-roles.smoke.cjs
           node test/browser/account-layout.smoke.cjs
