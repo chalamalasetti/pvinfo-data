@@ -178,6 +178,7 @@ jobs:
           trap 'kill "$server_pid"' EXIT
           npm run content:bundle
           node test/browser/stable-navigation.smoke.cjs
+          node test/browser/page-width.smoke.cjs
           node test/browser/content-studio.smoke.cjs
           node test/browser/task-entry.smoke.cjs
           node test/browser/process-flow.smoke.cjs
