@@ -1,0 +1,945 @@
+{
+ "checked_at": "2026-12-12T13:36:34.457Z",
+ "source": "data/agency-fact-pages-input.json",
+ "summary": {
+  "facts": 34,
+  "reached": 11,
+  "reached_with_all_words": 7,
+  "not_reached": 23
+ },
+ "results": [
+  {
+   "id": 70,
+   "agency_id": "FDA",
+   "field": "industry",
+   "claim": "https://www.safetyreporting.hhs.gov/ resolves",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "Safety Reporting Portal"
+   ],
+   "pages": [
+    {
+     "url": "https://www.safetyreporting.hhs.gov/",
+     "ok": false,
+     "status": 500,
+     "final_url": "https://safetyreporting.fda.gov/SRP2/en/Home.aspx?sid=3fe01e52-0fa0-4520-877c-7bc9d253b911",
+     "redirected": true,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 3494,
+     "tries": 3,
+     "title": "Runtime Error",
+     "text_chars": 1176,
+     "text_head": "Runtime Error Server Error in '/SRP2' Application. Runtime Error Description: An application error occurred on the server. The current custom error settings for this application prevent the details of the application error from being viewed remotely (for security reasons). It could, however, be viewed by browsers running on the local server machine. Details: To enable the details of this specific error message to be viewable on remote machines, please create a <customErrors> tag within a \"web.config\" configuration file located in the root directory of the current web application. This <customE",
+     "found": {
+      "Safety Reporting Portal": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "agency_id": "FDA",
+   "field": "references",
+   "claim": "eCFR 21 CFR 600.80 URL resolves",
+   "reached": true,
+   "words_found": [
+    "600.80",
+    "Postmarketing reporting of adverse experiences"
+   ],
+   "words_missing": [],
+   "pages": [
+    {
+     "url": "https://www.ecfr.gov/current/title-21/section-600.80",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-F/part-600/subpart-D/section-600.80",
+     "redirected": true,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 125980,
+     "tries": 1,
+     "title": "eCFR :: 21 CFR 600.80 -- Postmarketing reporting of adverse experiences.",
+     "text_chars": 26026,
+     "text_head": "eCFR :: 21 CFR 600.80 -- Postmarketing reporting of adverse experiences. Site Feedback You are using an unsupported browser &times; You are using an unsupported browser. This web site is designed for the current versions of Microsoft Edge, Google Chrome, Mozilla Firefox, or Safari. × Site Feedback The Office of the Federal Register publishes documents on behalf of Federal agencies but does not have any authority over their programs. We recommend you directly contact the agency associated with the content in question. If you have comments or suggestions on how to improve the www.ecfr.gov websit",
+     "found": {
+      "600.80": "eCFR :: 21 CFR 600.80 -- Postmarketing reporting of adverse experiences. Site Feedback You are using an unsupported browser &times; You are using an unsupported browser. This web si",
+      "Postmarketing reporting of adverse experiences": "eCFR :: 21 CFR 600.80 -- Postmarketing reporting of adverse experiences. Site Feedback You are using an unsupported browser &times; You are using an unsupported browser. This web site is designed for the current versions of Microso"
+     }
+    }
+   ]
+  },
+  {
+   "id": 192,
+   "agency_id": "AU_TGA",
+   "field": "headquarters",
+   "claim": "136 Narrabundah Lane, Symonston ACT 2609",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "Narrabundah",
+    "Symonston",
+    "PO Box 100"
+   ],
+   "pages": [
+    {
+     "url": "https://www.tga.gov.au/contact-us",
+     "ok": false,
+     "error": "timeout",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 195,
+   "agency_id": "AU_TGA",
+   "field": "method",
+   "claim": "Candidate feed URLs (/feeds/alert/*.xml etc.)",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "RSS"
+   ],
+   "pages": [
+    {
+     "url": "https://www.tga.gov.au/news/email-subscriptions/rss-feeds",
+     "ok": false,
+     "error": "timeout",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 196,
+   "agency_id": "AU_TGA",
+   "field": "consumer",
+   "claim": "report-adverse-event-or-safety-problem URL",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "Report an adverse event"
+   ],
+   "pages": [
+    {
+     "url": "https://www.tga.gov.au/safety/report-problem/report-adverse-event-or-safety-problem",
+     "ok": false,
+     "error": "timeout",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 197,
+   "agency_id": "AU_TGA",
+   "field": "references",
+   "claim": "E2B user-guide page URL",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "individual case safety report",
+    "E2B"
+   ],
+   "pages": [
+    {
+     "url": "https://www.tga.gov.au/resources/resources/user-guide/electronic-submission-individual-case-safety-reports",
+     "ok": false,
+     "error": "timeout",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 171,
+   "agency_id": "CN_NMPA",
+   "field": "industry",
+   "claim": "https://e-submission.cde.org.cn/ is the trial submission route",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "药品审评中心",
+    "临床试验",
+    "申请人之窗"
+   ],
+   "pages": [
+    {
+     "url": "https://e-submission.cde.org.cn/",
+     "ok": false,
+     "error": "ENOTFOUND",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 173,
+   "agency_id": "CN_NMPA",
+   "field": "homepage",
+   "claim": "https://www.nmpa.gov.cn/",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "国家药品监督管理局"
+   ],
+   "pages": [
+    {
+     "url": "https://www.nmpa.gov.cn/",
+     "ok": false,
+     "status": 412,
+     "final_url": "https://www.nmpa.gov.cn/",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 2474,
+     "tries": 1,
+     "title": null,
+     "text_chars": 0,
+     "text_head": "",
+     "found": {
+      "国家药品监督管理局": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 174,
+   "agency_id": "CN_NMPA",
+   "field": "news",
+   "claim": "ypsmsxdgg/ is the label revision notices index",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "说明书修订"
+   ],
+   "pages": [
+    {
+     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypsmsxdgg/",
+     "ok": false,
+     "status": 412,
+     "final_url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypsmsxdgg/",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 2551,
+     "tries": 1,
+     "title": null,
+     "text_chars": 0,
+     "text_head": "",
+     "found": {
+      "说明书修订": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 175,
+   "agency_id": "CN_NMPA",
+   "field": "withdrawals",
+   "claim": "ypggtg/ notices index",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "药品公告",
+    "注销"
+   ],
+   "pages": [
+    {
+     "url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/",
+     "ok": false,
+     "status": 412,
+     "final_url": "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 2517,
+     "tries": 1,
+     "title": null,
+     "text_chars": 0,
+     "text_head": "",
+     "found": {
+      "药品公告": null,
+      "注销": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 176,
+   "agency_id": "CN_NMPA",
+   "field": "registry",
+   "claim": "datasearch/home-index.html",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "数据查询",
+    "药品"
+   ],
+   "pages": [
+    {
+     "url": "https://www.nmpa.gov.cn/datasearch/home-index.html",
+     "ok": false,
+     "status": 412,
+     "final_url": "https://www.nmpa.gov.cn/datasearch/home-index.html",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 2516,
+     "tries": 1,
+     "title": null,
+     "text_chars": 0,
+     "text_head": "",
+     "found": {
+      "数据查询": null,
+      "药品": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 178,
+   "agency_id": "CN_NMPA",
+   "field": "guidelines",
+   "claim": "xxgk/fgwj/",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "法规文件"
+   ],
+   "pages": [
+    {
+     "url": "https://www.nmpa.gov.cn/xxgk/fgwj/",
+     "ok": false,
+     "status": 412,
+     "final_url": "https://www.nmpa.gov.cn/xxgk/fgwj/",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 2580,
+     "tries": 1,
+     "title": null,
+     "text_chars": 0,
+     "text_head": "",
+     "found": {
+      "法规文件": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 184,
+   "agency_id": "CN_NMPA",
+   "field": "pvContact",
+   "claim": "NMPA +86 10 8833 1114",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "88331114",
+    "8833 1114",
+    "电话"
+   ],
+   "pages": [
+    {
+     "url": "https://www.nmpa.gov.cn/hudong/lxwm/index.html",
+     "ok": false,
+     "status": 412,
+     "final_url": "https://www.nmpa.gov.cn/hudong/lxwm/index.html",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 2529,
+     "tries": 1,
+     "title": null,
+     "text_chars": 0,
+     "text_head": "",
+     "found": {
+      "88331114": null,
+      "8833 1114": null,
+      "电话": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "agency_id": "GB_MHRA",
+   "field": "industry",
+   "claim": "https://submissions.mhra.gov.uk/",
+   "reached": true,
+   "words_found": [],
+   "words_missing": [
+    "MHRA",
+    "Submissions",
+    "ICSR"
+   ],
+   "pages": [
+    {
+     "url": "https://submissions.mhra.gov.uk/",
+     "ok": false,
+     "error": "ENOTFOUND",
+     "tries": 3
+    },
+    {
+     "url": "https://icsrsubmissions.mhra.gov.uk/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://icsrsubmissions.mhra.gov.uk/",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 706,
+     "tries": 1,
+     "title": "Loading...",
+     "text_chars": 10,
+     "text_head": "Loading...",
+     "found": {
+      "MHRA": null,
+      "Submissions": null,
+      "ICSR": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 159,
+   "agency_id": "GB_MHRA",
+   "field": "adrDatabase",
+   "claim": "https://info.mhra.gov.uk/drug-analysis-profiles/ (iDAP)",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "Drug Analysis Profile",
+    "iDAP"
+   ],
+   "pages": [
+    {
+     "url": "https://info.mhra.gov.uk/drug-analysis-profiles/",
+     "ok": false,
+     "error": "UND_ERR_CONNECT_TIMEOUT",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 163,
+   "agency_id": "JP_PMDA",
+   "field": "fatal",
+   "claim": "7-day clinical trial pathway (fatal or life-threatening unexpected cases)",
+   "reached": true,
+   "words_found": [
+    "7日"
+   ],
+   "words_missing": [
+    "死亡",
+    "死亡のおそれ"
+   ],
+   "pages": [
+    {
+     "url": "https://www.pmda.go.jp/review-services/trials/0011.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.pmda.go.jp/review-services/trials/0011.html",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 130607,
+     "tries": 1,
+     "title": "治験中の副作用及び不具合等報告制度 | 独立行政法人 医薬品医療機器総合機構",
+     "text_chars": 8094,
+     "text_head": "治験中の副作用及び不具合等報告制度 | 独立行政法人 医薬品医療機器総合機構 Language 言語選択 Language switch 日本語 English 当サイトでは、機械的な自動翻訳サービスを使用しています。 Notification This site may not be accurate due to machine translation, and all files (PDF, Excel, Word, PowerPoint) are not translated. 本文へ ホーム English site サイトマップ お問い合わせ先 文字サイズ変更 標準 拡大 Language 言語選択 Language switch 日本語 English 当サイトでは、機械的な自動翻訳サービスを使用しています。 Notification This site may not be accurate due to machine translation, and all files (PDF, Excel, Word, PowerPoint) are not translated. English --> メニュー 閉じる よく見るページ一覧 検索 安全性情報・回収情報等 添付文書等検索 各種様式ダウンロード PMDAについて PMDAについて 各種様式ダウンロード 安全性",
+     "found": {
+      "7日": "等）及び医師又は歯科医師（自ら治験を実施する者）は、厚生労働大臣への治験中の副作用、不具合等の情報を報告することが義務づけられています。 治験中に治験依頼者又は自ら治験を実施する者が入手した副作用、不具合等の情報のうち、医薬品医療機器法施行規則等で定められているものは、治験依頼者又は自ら治験を実施する者が知ったときから7日又は15日以内（不具合のみの場合30日以内）にPMDAに報告することが求められています。 報告義務期間は、治験計画届を提出する場合、届出日から承認日又は開発中止届出の提出日までです。また、治験計画届の提出を要しない場合、治験実施計画書の治験開始日から承認日又は開発中止届出の提出日までです。 当該報告は、PMDAに提出さ",
+      "死亡": null,
+      "死亡のおそれ": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 168,
+   "agency_id": "JP_PMDA",
+   "field": "withdrawals",
+   "claim": "https://www.info.pmda.go.jp/kaisyuu/kaisyuu.html recalls index",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "回収"
+   ],
+   "pages": [
+    {
+     "url": "https://www.info.pmda.go.jp/kaisyuu/kaisyuu.html",
+     "ok": false,
+     "status": 404,
+     "final_url": "https://www.info.pmda.go.jp/kaisyuu/kaisyuu.html",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 3888,
+     "tries": 1,
+     "title": "医薬品医療機器情報提供ホームページ",
+     "text_chars": 227,
+     "text_head": "医薬品医療機器情報提供ホームページ 医薬品・医療機器等の安全な使用に役立てていただくため、 医薬品・医療機器等に関する最新の情報を提供しています。 --> ＰＭＤＡは医薬品医療機器情報提供ホームページを リニューアル いたしました。 新しいウェブサイトには、10秒後に移動します。 画面が変わらない場合は、下記URLをクリックしてください。 http://www.pmda.go.jp/ Copyright 2015 独立行政法人 医薬品医療機器総合機構",
+     "found": {
+      "回収": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 240,
+   "agency_id": "IN_CDSCO",
+   "field": "industry",
+   "claim": "https://cdscoonline.gov.in/",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "SUGAM",
+    "CDSCO"
+   ],
+   "pages": [
+    {
+     "url": "https://cdscoonline.gov.in/",
+     "ok": false,
+     "error": "UND_ERR_CONNECT_TIMEOUT",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 241,
+   "agency_id": "IN_CDSCO",
+   "field": "pvPortal",
+   "claim": "https://www.ipc.gov.in/PvPI/pv_home.html",
+   "reached": true,
+   "words_found": [
+    "PvPI",
+    "Pharmacovigilance"
+   ],
+   "words_missing": [],
+   "pages": [
+    {
+     "url": "https://www.ipc.gov.in/PvPI/pv_home.html",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.ipc.gov.in/PvPI/pv_home.html",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 10392,
+     "tries": 1,
+     "title": "Pharmacovigilance Programme of India",
+     "text_chars": 1078,
+     "text_head": "Pharmacovigilance Programme of India Home About Us ADR Reporting Training & Education Publications PvPI Toolkit Order & Circulars News & Events PvPI Outcome CDSCO Alerts To be the leading national authority protecting national health from adverse effects of medicine Previous Next News & Highlights Toll Free No. PvPI Workshop-cum-Training Programme on Pharmacovigilance for NABH-Accredited Hospitals in Delhi NCR Newsletter Vol 9 Issue 26 2019 PDF e-Annual Performance Report 2018-2019 PvPI is now a WHO collaborating Centre for Pharmacovigilance in Health Programmes and Regulatory Services Secreta",
+     "found": {
+      "PvPI": "Pharmacovigilance Programme of India Home About Us ADR Reporting Training & Education Publications PvPI Toolkit Order & Circulars News & Events PvPI Outcome CDSCO Alerts To be the leading national authority protecting national health from adverse effects of medic",
+      "Pharmacovigilance": "Pharmacovigilance Programme of India Home About Us ADR Reporting Training & Education Publications PvPI Toolkit Order & Circulars News & Events PvPI Outcome CDSCO Alerts To be t"
+     }
+    }
+   ]
+  },
+  {
+   "id": 244,
+   "agency_id": "IN_CDSCO",
+   "field": "complaints",
+   "claim": "+91 11 2323 6965",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "2323 6965",
+    "23236965",
+    "23236973"
+   ],
+   "pages": [
+    {
+     "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/",
+     "ok": false,
+     "error": "ETIMEDOUT",
+     "tries": 3
+    },
+    {
+     "url": "https://cdsco.gov.in/",
+     "ok": false,
+     "error": "ETIMEDOUT",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 245,
+   "agency_id": "IN_CDSCO",
+   "field": "guidelines",
+   "claim": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "Acts",
+    "Rules"
+   ],
+   "pages": [
+    {
+     "url": "https://cdsco.gov.in/opencms/opencms/en/Acts-and-rules/",
+     "ok": false,
+     "error": "ETIMEDOUT",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 247,
+   "agency_id": "IN_CDSCO",
+   "field": "references",
+   "claim": "New Drugs and Clinical Trials Rules 2019 PDF",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "New Drugs and Clinical Trials Rules"
+   ],
+   "pages": [
+    {
+     "url": "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/NewDrugs_CTRules_2019.pdf",
+     "ok": false,
+     "error": "ETIMEDOUT",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 248,
+   "agency_id": "IN_CDSCO",
+   "field": "references",
+   "claim": "2018 advisory PDF on PSUR submission through SUGAM",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "PSUR",
+    "SUGAM",
+    "Periodic Safety Update"
+   ],
+   "pages": [
+    {
+     "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2018/UploadPublic_NoticesFiles/Advisory.pdf",
+     "ok": false,
+     "error": "ETIMEDOUT",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 216,
+   "agency_id": "KR_MFDS",
+   "field": "alerts",
+   "claim": "CCBAC01/getList is the safety letters index",
+   "reached": true,
+   "words_found": [
+    "안전성 서한",
+    "안전성서한"
+   ],
+   "words_missing": [],
+   "pages": [
+    {
+     "url": "https://nedrug.mfds.go.kr/pbp/CCBAC01/getList",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://nedrug.mfds.go.kr/pbp/CCBAC01/getList",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 336481,
+     "tries": 1,
+     "title": "의약품안전나라 &gt; 고시/공고/알림 &gt; 안전성정보 &gt; 안전성서한(속보)",
+     "text_chars": 9623,
+     "text_head": "의약품안전나라 > 고시/공고/알림 > 안전성정보 > 안전성서한(속보) 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 --> ENG --> 식품의약품안전처 의약품통합정보시스템 전자민원/보고 --> 전자민원/보고 전자민원/보고 서브메인 바로가기 --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> 전자민원 전자민원 이용안내 제출서류 자가검증 전자결제 및 수수료안내 자가치료용 마약류 휴대 반입 민원 신청(Permit To Bring In Narcotics For Self-treatment) eCTD eCTD 이용안내 eCTD 자료실 eCTD 자주하는질문 전자보고 전자보고 이용안내 이상사례 이상사례보고란? 이상사례보고동향 오프라인보고 국내이상사례보고(일반인) 국내이상사례보고(일반인)의약외품 실마리정보알리미 의약품부작용보고원시자료 지역의약품안전센터 의약품 부작용 ",
+     "found": {
+      "안전성 서한": "보) 게시물 검색 제목 요약 검색 초기화 총 322건 엑셀다운로드 10개씩보기 10개씩보기 20개씩보기 30개씩보기 40개씩보기 50개씩보기 안전성서한(속보) 테이블 :: 순번, 제목, 요약, 담당부서, 조회수, 공고일 정보 제공 순번 제목 요약 담당부서 조회수 공고일 1 제목 의약품 안전성 서한 배포 알림 요약 담당부서 의약품안전국 의약품안전과 조회수 2963 공고일 2026-11-10 2 제목 안전성속보 배포 알림 요약 미래바이오제약(주)에 대한 잠정 출하 중지 또는 회수·폐기 등 명령하고, 속보 배포 담당부서 의약품안전국 의약품관리과 조회수 4699 공고일 2026-05-",
+      "안전성서한": "의약품안전나라 > 고시/공고/알림 > 안전성정보 > 안전성서한(속보) 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 --"
+     }
+    }
+   ]
+  },
+  {
+   "id": 218,
+   "agency_id": "KR_MFDS",
+   "field": "homepage",
+   "claim": "https://www.drugsafe.or.kr/",
+   "reached": true,
+   "words_found": [
+    "한국의약품안전관리원"
+   ],
+   "words_missing": [],
+   "pages": [
+    {
+     "url": "https://www.drugsafe.or.kr/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://www.drugsafe.or.kr/",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 192,
+     "tries": 1,
+     "title": "한국의약품안전관리원",
+     "text_chars": 10,
+     "text_head": "한국의약품안전관리원",
+     "found": {
+      "한국의약품안전관리원": "한국의약품안전관리원"
+     }
+    }
+   ]
+  },
+  {
+   "id": 219,
+   "agency_id": "KR_MFDS",
+   "field": "pvPortal",
+   "claim": "https://nedrug.mfds.go.kr/",
+   "reached": true,
+   "words_found": [],
+   "words_missing": [
+    "의약품안전나라",
+    "이상사례"
+   ],
+   "pages": [
+    {
+     "url": "https://nedrug.mfds.go.kr/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://nedrug.mfds.go.kr/",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 214,
+     "tries": 1,
+     "title": null,
+     "text_chars": 0,
+     "text_head": "",
+     "found": {
+      "의약품안전나라": null,
+      "이상사례": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 221,
+   "agency_id": "KR_MFDS",
+   "field": "registry",
+   "claim": "https://nedrug.mfds.go.kr/searchDrug",
+   "reached": true,
+   "words_found": [
+    "의약품",
+    "검색"
+   ],
+   "words_missing": [],
+   "pages": [
+    {
+     "url": "https://nedrug.mfds.go.kr/searchDrug",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://nedrug.mfds.go.kr/searchDrug",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 488328,
+     "tries": 1,
+     "title": "의약품안전나라 &gt; 통합검색 &gt; 의약품등 정보검색",
+     "text_chars": 20915,
+     "text_head": "의약품안전나라 > 통합검색 > 의약품등 정보검색 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 --> ENG --> 식품의약품안전처 의약품통합정보시스템 전자민원/보고 --> 전자민원/보고 전자민원/보고 서브메인 바로가기 --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> 전자민원 전자민원 이용안내 제출서류 자가검증 전자결제 및 수수료안내 자가치료용 마약류 휴대 반입 민원 신청(Permit To Bring In Narcotics For Self-treatment) eCTD eCTD 이용안내 eCTD 자료실 eCTD 자주하는질문 전자보고 전자보고 이용안내 이상사례 이상사례보고란? 이상사례보고동향 오프라인보고 국내이상사례보고(일반인) 국내이상사례보고(일반인)의약외품 실마리정보알리미 의약품부작용보고원시자료 지역의약품안전센터 의약품 부작용 피해구제 피해구제 제도",
+     "found": {
+      "의약품": "의약품안전나라 > 통합검색 > 의약품등 정보검색 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 ",
+      "검색": "의약품안전나라 > 통합검색 > 의약품등 정보검색 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법"
+     }
+    }
+   ]
+  },
+  {
+   "id": 224,
+   "agency_id": "KR_MFDS",
+   "field": "references",
+   "claim": "https://nedrug.mfds.go.kr/pbp/CCBAI01",
+   "reached": true,
+   "words_found": [
+    "회수",
+    "폐기"
+   ],
+   "words_missing": [],
+   "pages": [
+    {
+     "url": "https://nedrug.mfds.go.kr/pbp/CCBAI01",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://nedrug.mfds.go.kr/pbp/CCBAI01",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 349529,
+     "tries": 1,
+     "title": "의약품안전나라 &gt; 고시/공고/알림 &gt; 안전성정보 &gt; 회수·폐기",
+     "text_chars": 10499,
+     "text_head": "의약품안전나라 > 고시/공고/알림 > 안전성정보 > 회수·폐기 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 --> ENG --> 식품의약품안전처 의약품통합정보시스템 전자민원/보고 --> 전자민원/보고 전자민원/보고 서브메인 바로가기 --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> 전자민원 전자민원 이용안내 제출서류 자가검증 전자결제 및 수수료안내 자가치료용 마약류 휴대 반입 민원 신청(Permit To Bring In Narcotics For Self-treatment) eCTD eCTD 이용안내 eCTD 자료실 eCTD 자주하는질문 전자보고 전자보고 이용안내 이상사례 이상사례보고란? 이상사례보고동향 오프라인보고 국내이상사례보고(일반인) 국내이상사례보고(일반인)의약외품 실마리정보알리미 의약품부작용보고원시자료 지역의약품안전센터 의약품 부작용 피해구제",
+     "found": {
+      "회수": "의약품안전나라 > 고시/공고/알림 > 안전성정보 > 회수·폐기 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 -->",
+      "폐기": "의약품안전나라 > 고시/공고/알림 > 안전성정보 > 회수·폐기 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 --> EN"
+     }
+    }
+   ]
+  },
+  {
+   "id": 225,
+   "agency_id": "KR_MFDS",
+   "field": "withdrawals",
+   "claim": "CCBAI01 recalls list",
+   "reached": true,
+   "words_found": [
+    "회수",
+    "폐기"
+   ],
+   "words_missing": [],
+   "pages": [
+    {
+     "url": "https://nedrug.mfds.go.kr/pbp/CCBAI01",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://nedrug.mfds.go.kr/pbp/CCBAI01",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 349529,
+     "tries": 1,
+     "title": "의약품안전나라 &gt; 고시/공고/알림 &gt; 안전성정보 &gt; 회수·폐기",
+     "text_chars": 10499,
+     "text_head": "의약품안전나라 > 고시/공고/알림 > 안전성정보 > 회수·폐기 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 --> ENG --> 식품의약품안전처 의약품통합정보시스템 전자민원/보고 --> 전자민원/보고 전자민원/보고 서브메인 바로가기 --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> --> 전자민원 전자민원 이용안내 제출서류 자가검증 전자결제 및 수수료안내 자가치료용 마약류 휴대 반입 민원 신청(Permit To Bring In Narcotics For Self-treatment) eCTD eCTD 이용안내 eCTD 자료실 eCTD 자주하는질문 전자보고 전자보고 이용안내 이상사례 이상사례보고란? 이상사례보고동향 오프라인보고 국내이상사례보고(일반인) 국내이상사례보고(일반인)의약외품 실마리정보알리미 의약품부작용보고원시자료 지역의약품안전센터 의약품 부작용 피해구제",
+     "found": {
+      "회수": "의약품안전나라 > 고시/공고/알림 > 안전성정보 > 회수·폐기 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 -->",
+      "폐기": "의약품안전나라 > 고시/공고/알림 > 안전성정보 > 회수·폐기 현재메뉴 > 3차메뉴 > 2차메뉴 > 1차메뉴 > 식품의약품안전처 의약품통합정보시스템2 --> --> --> --> 본문바로가기 주메뉴바로가기 --> 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 로그인 */ 로그인 --> 회원가입 사이트맵 고객지원 법령/자료실 --> EN"
+     }
+    }
+   ]
+  },
+  {
+   "id": 226,
+   "agency_id": "KR_MFDS",
+   "field": "otherEndpoints",
+   "claim": "https://nedrug.mfds.go.kr/",
+   "reached": true,
+   "words_found": [],
+   "words_missing": [
+    "의약품안전나라"
+   ],
+   "pages": [
+    {
+     "url": "https://nedrug.mfds.go.kr/",
+     "ok": true,
+     "status": 200,
+     "final_url": "https://nedrug.mfds.go.kr/",
+     "redirected": false,
+     "content_type": "text/html",
+     "pdf": false,
+     "bytes": 214,
+     "tries": 1,
+     "title": null,
+     "text_chars": 0,
+     "text_head": "",
+     "found": {
+      "의약품안전나라": null
+     }
+    }
+   ]
+  },
+  {
+   "id": 230,
+   "agency_id": "SA_SFDA",
+   "field": "consumer",
+   "claim": "https://ade.sfda.gov.sa/",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "Saudi Vigilance",
+    "SFDA",
+    "Report"
+   ],
+   "pages": [
+    {
+     "url": "https://ade.sfda.gov.sa/",
+     "ok": false,
+     "error": "ECONNRESET",
+     "tries": 3
+    },
+    {
+     "url": "https://ade.sfda.gov.sa/Home/Report",
+     "ok": false,
+     "error": "ECONNRESET",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 231,
+   "agency_id": "SA_SFDA",
+   "field": "pvPortal",
+   "claim": "https://ade.sfda.gov.sa/",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "Saudi Vigilance",
+    "SFDA"
+   ],
+   "pages": [
+    {
+     "url": "https://ade.sfda.gov.sa/",
+     "ok": false,
+     "error": "ECONNRESET",
+     "tries": 3
+    },
+    {
+     "url": "https://ade.sfda.gov.sa/Home/Report",
+     "ok": false,
+     "error": "ECONNRESET",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 232,
+   "agency_id": "SA_SFDA",
+   "field": "registry",
+   "claim": "https://sdi.sfda.gov.sa/",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "SFDA",
+    "Drug"
+   ],
+   "pages": [
+    {
+     "url": "https://sdi.sfda.gov.sa/",
+     "ok": false,
+     "error": "ECONNRESET",
+     "tries": 3
+    }
+   ]
+  },
+  {
+   "id": 235,
+   "agency_id": "SA_SFDA",
+   "field": "references",
+   "claim": "https://ade.sfda.gov.sa/",
+   "reached": false,
+   "words_found": [],
+   "words_missing": [
+    "Saudi Vigilance",
+    "SFDA"
+   ],
+   "pages": [
+    {
+     "url": "https://ade.sfda.gov.sa/",
+     "ok": false,
+     "error": "ECONNRESET",
+     "tries": 3
+    },
+    {
+     "url": "https://ade.sfda.gov.sa/Home/Report",
+     "ok": false,
+     "error": "ECONNRESET",
+     "tries": 3
+    }
+   ]
+  }
+ ]
+}
