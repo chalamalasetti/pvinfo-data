@@ -13,12 +13,12 @@ on:
 permissions:
   contents: read
   id-token: write
-concurrency:
-  group: pv-browser-fetch
-  cancel-in-progress: false
 jobs:
   fetch:
     if: github.ref == 'refs/heads/main'
+    concurrency:
+      group: pv-browser-fetch
+      cancel-in-progress: false
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
@@ -42,3 +42,30 @@ jobs:
         env:
           DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
         run: node scripts/browser-fetch.mjs $DRY
+  fetch-pc:
+    if: github.ref == 'refs/heads/main' && vars.PVINFO_PC_RUNNER == 'on'
+    runs-on:
+      - self-hosted
+      - pvinfo-pc
+    timeout-minutes: 45
+    concurrency:
+      group: pv-browser-fetch-pc
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: chalamalasetti/PV-Info
+          ref: main
+          token: ${{ secrets.PVINFO_CODE_TOKEN }}
+          persist-credentials: false
+      - name: Use the public data repository as origin
+        run: git remote set-url origin "https://github.com/${{ github.repository }}.git"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+      - run: npx playwright install chromium
+        timeout-minutes: 8
+      - name: Render PC-route targets and report (shadow)
+        run: node scripts/browser-fetch.mjs ${{ inputs.dry_run && '--dry-run' || '' }}
