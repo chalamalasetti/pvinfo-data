@@ -88,6 +88,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.targets != '[]'
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - name: Mark the PV-Info commit as being checked
         uses: actions/github-script@v7
@@ -116,15 +117,19 @@ jobs:
         run: npm run security:audit
       - name: Live feed check
         continue-on-error: true
+        timeout-minutes: 6
         run: npm run aggregate
       - name: Official document reachability (read-only; no ingestion)
         continue-on-error: true
+        timeout-minutes: 6
         run: npm run documents:probe
       - name: FDA warning-letter export check
         continue-on-error: true
+        timeout-minutes: 6
         run: INSPECTIONS_FDA=1 node scripts/inspections/fda-warning-letters.mjs --probe
       - name: Company registry source check
         continue-on-error: true
+        timeout-minutes: 6
         run: npm run registry
       - name: Post the result on the PV-Info commit
         if: always()

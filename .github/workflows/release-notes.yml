@@ -120,3 +120,12 @@ jobs:
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "$msg"
           git -c http.https://github.com/.extraheader= push -q "https://x-access-token:${RELEASE_TOKEN}@github.com/chalamalasetti/PV-Info.git" HEAD:main
           echo "Committed: $msg."
+      - name: Post-release check (read-only)
+        if: steps.when.outputs.skip != 'true' && steps.when.outputs.mode == 'confirm'
+        run: |
+          f="docs/releases/daily/${{ steps.when.outputs.date }}.evidence.json"
+          cand=""; [ -f "$f" ] && cand=$(node -e "try{process.stdout.write(JSON.parse(require('fs').readFileSync('$f','utf8')).to||'')}catch{}")
+          git fetch --quiet origin main || true
+          set +e; node scripts/release/post-release-check.mjs --prod /tmp/prod.json ${cand:+--candidate "$cand"} | tee /tmp/post-release.txt; code=${PIPESTATUS[0]}; set -e
+          { echo "## Post-release check"; echo; echo '```'; cat /tmp/post-release.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit $code
