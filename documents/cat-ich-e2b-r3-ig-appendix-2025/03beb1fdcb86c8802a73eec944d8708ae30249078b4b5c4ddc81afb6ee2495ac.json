@@ -1,0 +1,84 @@
+{
+  "schema_version": "public-document-key-info-v1",
+  "document_id": "cat-ich-e2b-r3-ig-appendix-2025",
+  "metadata": {
+    "title": "ICH E2B(R3) Implementation Guide: Appendix (Q&A integration)",
+    "country": "INT",
+    "agency": "INT_ICH",
+    "edition": "Appendix to IG v5.03 · Step 4 · 18 Jul 2025",
+    "norm": "Technical instruction",
+    "topic": "Guideline · ICSR data elements",
+    "lifecycle": "Both",
+    "legal_basis": "Found in the ICH reconciliation (4 Dec 2026): Database mirror: https://database.ich.org/sites/default/files/ICH_E2B(R3)_EWG_IWG_Appendix_I(G)_Step3_2025_0718_Assembly_Approved_0.pdf . Reached Step 4 together with IG v5.03 (ICH news, 30 Jul 2025). The official text governs.",
+    "applicability": "See the official document for scope and applicability.",
+    "published_on": "2025-07-18",
+    "effective_on": "",
+    "source_status": "current"
+  },
+  "metadata_verification": "Source-register metadata; dates and legal status require human verification.",
+  "source_url": "https://database.ich.org/sites/default/files/ICH_E2B(R3)_EWG_IWG_Appendix_I(G)_Step3_2025_0718_Assembly_Approved_0.pdf",
+  "original_sha256": "e805918fce319763bb4474f6b235445348b862d5fa8b46a720753756020bda28",
+  "content_kind": "pdf",
+  "parser_version": "normative-rules-v4-tables",
+  "extraction_status": "partial",
+  "candidate_count": 6,
+  "excluded_paragraphs": 0,
+  "candidate_limit_reached": true,
+  "review_status": "pending",
+  "limitations": [
+    "English rule-based extraction; no GPT or paid API.",
+    "Candidates are not approved requirements. Read the original, qualifications and exceptions.",
+    "Scans, tables, other languages and implicit obligations may be missed. Zero candidates does not establish zero requirements."
+  ],
+  "candidates": [
+    {
+      "ordinal": 1,
+      "anchor": "page-2-paragraph-4",
+      "statement": "Editorial corrections made– the accompanying history spreadsheet should be consulted for details of changes",
+      "context": "1.00 Step 4 document E2B EWG November 1.01 Step 4 document E2B IWG November",
+      "fingerprint": "25a6f16c8b7deabe0fb98772c83f6405ca8bd3386f8706f0c0377b129c16ba2c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 2,
+      "anchor": "page-5-paragraph-8",
+      "statement": "XPath is also provided in the following table to specify E2B(R3) data elements. It includes necessary schema elements and attributes including codes and OIDs to create ICH ICSR and ACK messages. All messages transmitted between ICH regions should be consistent with the reference instance and the XPath to uniquely specify E2B(R3) data elements. It is noted that the XPath is developed based on the reference instances and thus both documents should have the same elements and attributes. If difference is found in the XPath, it is important to go back to the reference instance and the schemas to confirm original XML. The table below also provides",
+      "context": "The IG relies on HL7 data types, including the coded data types mentioned above. In the composite data types there is an optional displayName component that can be used to carry the human readable text to make the xml message easier to interpret for debugging or technical analysis. However this displayName is not mapped to any E2B(R3) data elements and therefore it is optional. The IG does not require or describe it, but since it is technically supported by the HL7 data type it can be included in the message to aid readability if desired. Please refer to regional guideline for guidance. -4- repeatable section (node) for the E2B(R3) data elements which allow repetition in the E2B(R3) data element structure. There are several possible nodes in XML message structure, but the defined node should be used for ICH ICSR or ACK messages. The ICH data type and its corresponding HL7 data type are l",
+      "fingerprint": "ac1b6cb8c5f4a4c5740e3db90b2547e5828ea6fa9e0d1bb2edd7cc75f1b5051c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 3,
+      "anchor": "page-6-paragraph-1",
+      "statement": "-4- repeatable section (node) for the E2B(R3) data elements which allow repetition in the E2B(R3) data element structure. There are several possible nodes in XML message structure, but the defined node should be used for ICH ICSR or ACK messages. The ICH data type and its corresponding HL7 data type are listed in the table.",
+      "context": "XPath is also provided in the following table to specify E2B(R3) data elements. It includes necessary schema elements and attributes including codes and OIDs to create ICH ICSR and ACK messages. All messages transmitted between ICH regions should be consistent with the reference instance and the XPath to uniquely specify E2B(R3) data elements. It is noted that the XPath is developed based on the reference instances and thus both documents should have the same elements and attributes. If difference is found in the XPath, it is important to go back to the reference instance and the schemas to confirm original XML. The table below also provides -5- h: header e: entity Element number Element name ICH Data Type HL7 Data Type HL7 Data Type （ sub component) Category Xpath h N.1 ICH ICSR Transmission Identification (batch wrapper) e N.1.1 Type of Messages in Batch 11A Character String with Code",
+      "fingerprint": "cbc0ff588d61061ea761e1c0a2a3f0b227f4e6a54a77369f09e1cd3c99096357",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 4,
+      "anchor": "page-179-paragraph-2",
+      "statement": "2. XML snippets for multiple XML expression In ICSR messages, the schema defines a single way of describing XML in most of theE2B(R3) data elements, however, it provides multiple way of description in some data elements. To support the values or combination of E2B(R3) data elements in the ISO/HL7 ICSR model, there are multiple ways of coding the XML to allow this variability. The most appropriate data types and attributes in the schema should be used. For example, time interval unit (G.k.4.r.3) in dosing section has values as UCUM and non-UCUM codes for cyclical, as necessary and total. XML for dose (G.k.4.r.1a) and dose unit (G.k.4.r.1b) varies when the value in G.k.4.r.3 is ‘total’ or another value. Another example about combination of data elements is start date (E.i.4), end date (E.i.5) and duration (E.i.6). The schema defines differentHL7data types and attributes when all three data elements appear or when only start date and duration are used. XML snippets for these cases are provided in this section.",
+      "context": "2.1 Start date, End date, and Duration Two of three elements should be populated as indicated in business rules in section 3.4 in the IG.",
+      "fingerprint": "de572f3751981e8bfe4ec993e40cb32834d5f8ce3a14796f1aa91df81d3a04e0",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 5,
+      "anchor": "page-179-paragraph-3",
+      "statement": "2.1 Start date, End date, and Duration Two of three elements should be populated as indicated in business rules in section 3.4 in the IG.",
+      "context": "2. XML snippets for multiple XML expression In ICSR messages, the schema defines a single way of describing XML in most of theE2B(R3) data elements, however, it provides multiple way of description in some data elements. To support the values or combination of E2B(R3) data elements in the ISO/HL7 ICSR model, there are multiple ways of coding the XML to allow this variability. The most appropriate data types and attributes in the schema should be used. For example, time interval unit (G.k.4.r.3) in dosing section has values as UCUM and non-UCUM codes for cyclical, as necessary and total. XML for dose (G.k.4.r.1a) and dose unit (G.k.4.r.1b) varies when the value in G.k.4.r.3 is ‘total’ or another value. Another example about combination of data elements is start date (E.i.4), end date (E.i.5) and duration (E.i.6). The schema defines differentHL7data types and attributes when all three data",
+      "fingerprint": "0ae9f243dbd870c3e21d8784716cbbb2a0a77efb60e7992103c3f7b71f73e99e",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 6,
+      "anchor": "page-182-paragraph-2",
+      "statement": "2.1.6. G.k.4.r.2 and G.k.4.r.3 are NOT populated, but one of the element from G.k.4.r.5, G.k.4.7, or G.k.4.r.6 is populated In this case, data type should be IVL_TS or PIVL_TS to avoid schema error. SXPR_TS is not permitted.",
+      "context": "An example with IVL_TS: <substanceAdministration classCode=\"SBADM\" moodCode=\"EVN\"> <text>G.k.4.r.8</text> <!-- G.k.4.r.8: Dosage Text --> <effectiveTime xsi:type=“IVL_TS\"> <low value=\"20090101\"/> <!-- G.k.4.r.4: Date and Time of Start of Drug --> <width value =\"4\" unit =\"G.k.4.6b“/> <!-- G.k.4.r.6a: Duration of Drug Administration (number) --> <!-- G.k.4.r.6b: Duration of Drug Administration (unit) --> </effectiveTime> Another example with PIVL_TS:",
+      "fingerprint": "faa1976ffecda8091ffb57b07e182fdb275128efbbbeb78cf762e83a44d09aaf",
+      "review_status": "pending"
+    }
+  ],
+  "retrieved_at": "2026-12-18T20:18:25.210Z"
+}
