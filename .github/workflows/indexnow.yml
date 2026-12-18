@@ -3,7 +3,7 @@
 name: IndexNow
 on:
   schedule:
-    - cron: 29 7 * * *
+    - cron: 41 * * * *
   workflow_dispatch:
     inputs:
       all:
@@ -12,6 +12,10 @@ on:
         default: false
 permissions:
   contents: read
+  actions: write
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
 jobs:
   submit:
     runs-on: ubuntu-latest
@@ -28,7 +32,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Restore what was already sent
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow-sent.json
+          key: indexnow-sent-${{ github.run_id }}
+          restore-keys: indexnow-sent-
       - name: Send changed pages to IndexNow
         env:
           INDEXNOW_ALL: ${{ inputs.all }}
+          INDEXNOW_STATE: .indexnow-sent.json
         run: node scripts/indexnow.mjs
+      - name: Remember what was sent
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow-sent.json
+          key: indexnow-sent-${{ github.run_id }}
