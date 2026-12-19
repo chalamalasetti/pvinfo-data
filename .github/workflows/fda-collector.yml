@@ -14,13 +14,14 @@ permissions:
   contents: write
   actions: read
   id-token: write
+  issues: write
 concurrency:
   group: fda-feed-collector
   cancel-in-progress: false
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -90,6 +91,7 @@ jobs:
         env:
           RUN_LEASE: ${{ steps.managed.outputs.lease }}
           REFRESH_MINUTES: ${{ steps.managed.outputs.frequency }}
+        timeout-minutes: 32
         run: node scripts/runtime-collect.mjs
       - name: Record managed collection outcome
         if: always() && steps.managed.outputs.run == 'true'
@@ -98,3 +100,31 @@ jobs:
           RUN_RESULT: ${{ steps.collect.outcome }}
           PUBLICATION: ${{ steps.publish.outcome }}
         run: node scripts/refresh-control.mjs finish updates
+      - name: Alert when collected feeds were not published
+        if: always() && steps.managed.outputs.run == 'true'
+        uses: actions/github-script@v7
+        env:
+          PUBLICATION: ${{ steps.publish.outcome }}
+          COLLECTION: ${{ steps.collect.outcome }}
+        with:
+          script: |
+            const label = 'collector-alert', { owner, repo } = context.repo;
+            const ok = process.env.PUBLICATION === 'success';
+            const run = `${context.serverUrl}/${owner}/${repo}/actions/runs/${context.runId}`;
+            const open = await github.paginate(github.rest.issues.listForRepo, { owner, repo, labels: label, state: 'open' });
+            const issue = open[0], at = new Date().toISOString().slice(0, 16).replace('T', ' ');
+            if (ok) {
+              if (issue) await github.rest.issues.update({ owner, repo, issue_number: issue.number, state: 'closed', state_reason: 'completed',
+                body: `${issue.body}\n\nRecovered ${at} UTC: feeds published again ([run](${run})).` });
+              return;
+            }
+            const line = `- ${at} UTC: collection ${process.env.COLLECTION || 'skipped'}, publication ${process.env.PUBLICATION || 'skipped'} ([run](${run}))`;
+            if (issue) {
+              const lines = issue.body.split('\n'), head = lines.filter(l => !l.startsWith('- ')), runs = lines.filter(l => l.startsWith('- ')).slice(-23);
+              await github.rest.issues.update({ owner, repo, issue_number: issue.number, body: [...head, ...runs, line].join('\n') });
+              return;
+            }
+            try { await github.rest.issues.createLabel({ owner, repo, name: label, color: 'b60205', description: 'Opened automatically when the hourly collector fails to publish' }); } catch {}
+            await github.rest.issues.create({ owner, repo, labels: [label], assignees: [owner],
+              title: 'PV Info collector: feeds collected but not published',
+              body: `The hourly collector ran but did not publish, so every agency's feed results from that run were lost. This issue closes itself on the next published run.\n\nFailed runs:\n${line}` });
