@@ -26,6 +26,10 @@ All times UTC. GitHub may delay scheduled runs; the published data and the site'
 | Sync jobs from PV-Info (`sync-jobs.yml`) | Every 2 hours | Rebuilds the generated workflows |
 | Vercel refresh (`vercel-refresh.yml`) | Manual | Shortcut that starts Refresh public PV data with Force |
 
+## Starts by the PV harness
+
+Every workflow that can be run by hand also takes a `harness_run` input. The PV harness sets it when it starts a run, and the run then shows as "Workflow name (harness <id>)" in Actions, which is how the harness finds the run it started. Runs started any other way keep the plain workflow name. A scheduled workflow with no concurrency group gets `pv-<file name>`, so a harness start and a GitHub schedule of the same job queue one after the other.
+
 ## Running a job by hand
 
 Maintainers: open **Actions**, pick the workflow, **Run workflow** on `main`. Inputs:

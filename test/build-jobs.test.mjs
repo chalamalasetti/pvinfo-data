@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {parse} from 'yaml';
-import {buildWorkflow, render, MARKER} from '../scripts/build-jobs.mjs';
+import {buildWorkflow, render, MARKER, RUN_NAME} from '../scripts/build-jobs.mjs';
 
 const job = `name: Demo
 on:
@@ -76,4 +76,42 @@ test('rendered files carry the generated marker and parse', () => {
   const text = render('demo.yml', buildWorkflow('demo.yml', job));
   assert.ok(text.startsWith(MARKER));
   assert.equal(parse(text).name, 'Demo');
+});
+
+test('manual starts take a harness_run input that shows in the run name', () => {
+  const w = buildWorkflow('demo.yml', job);
+  assert.deepEqual(w.on.workflow_dispatch.inputs.harness_run, {description: 'Set by the PV harness when it starts this run', type: 'string', required: false, default: ''});
+  assert.equal(w['run-name'], RUN_NAME);
+  assert.match(RUN_NAME, /format\('\{0\} \(harness \{1\}\)', github\.workflow, inputs\.harness_run\) \|\| github\.workflow/);
+  assert.deepEqual(Object.keys(w).slice(0, 2), ['name', 'run-name']);
+});
+
+test('existing inputs are kept beside harness_run', () => {
+  const w = buildWorkflow('x.yml', "name: X\non:\n  schedule: [{cron: '1 2 * * *'}]\n  workflow_dispatch:\n    inputs:\n      force: {type: boolean, default: false}\nconcurrency: {group: x, cancel-in-progress: false}\njobs: {a: {runs-on: ubuntu-latest, steps: [{run: 'true'}]}}\n");
+  assert.deepEqual(Object.keys(w.on.workflow_dispatch.inputs), ['force', 'harness_run']);
+  assert.deepEqual(w.concurrency, {group: 'x', 'cancel-in-progress': false}, 'an existing group is not changed');
+});
+
+test('a scheduled workflow with no concurrency group gets one; a job-level group counts', () => {
+  assert.deepEqual(buildWorkflow('feed-health.yml', job).concurrency, {group: 'pv-feed-health', 'cancel-in-progress': false});
+  assert.equal(Object.keys(buildWorkflow('feed-health.yml', job)).at(-1), 'jobs');
+  const jobLevel = buildWorkflow('b.yml', "on: {schedule: [{cron: '1 2 * * *'}], workflow_dispatch: {}}\njobs: {a: {concurrency: {group: b}, runs-on: ubuntu-latest, steps: [{run: 'true'}]}}\n");
+  assert.equal(jobLevel.concurrency, undefined);
+  const manual = buildWorkflow('m.yml', "on: {workflow_dispatch: {}}\njobs: {a: {runs-on: ubuntu-latest, steps: [{run: 'true'}]}}\n");
+  assert.equal(manual.concurrency, undefined, 'manual-only workflows are left alone');
+  assert.ok(manual.on.workflow_dispatch.inputs.harness_run);
+});
+
+test('schedule-only workflows get no input or run name', () => {
+  const w = buildWorkflow('s.yml', "on: {schedule: [{cron: '1 2 * * *'}]}\nconcurrency: {group: s}\njobs: {a: {runs-on: ubuntu-latest, steps: [{run: 'true'}]}}\n");
+  assert.equal(w['run-name'], undefined);
+  assert.equal(w.on.workflow_dispatch, undefined);
+});
+
+test('PV-Info checks and curated requirements can be started by the harness too', () => {
+  const ci = buildWorkflow('ci.yml', 'on: {pull_request: {}}\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - run: npm test\n');
+  assert.deepEqual(Object.keys(ci.on.workflow_dispatch.inputs), ['sha', 'recheck', 'harness_run']);
+  const cur = buildWorkflow('curated-requirements.yml', 'name: C\non: {push: {}}\njobs:\n  publish:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n');
+  assert.deepEqual(Object.keys(cur.on.workflow_dispatch.inputs), ['ref', 'harness_run']);
+  assert.equal(cur['run-name'], RUN_NAME);
 });
