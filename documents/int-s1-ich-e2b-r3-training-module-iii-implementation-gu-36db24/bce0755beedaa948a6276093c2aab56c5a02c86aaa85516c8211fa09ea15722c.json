@@ -1,0 +1,436 @@
+{
+  "schema_version": "public-document-key-info-v1",
+  "document_id": "int-s1-ich-e2b-r3-training-module-iii-implementation-gu-36db24",
+  "metadata": {
+    "title": "ICH E2B(R3) Training Module III: Implementation Guide for Electronic Transmission of Individual Case Safety Reports",
+    "country": "INT",
+    "agency": "INT_ICH",
+    "edition": "Module III, 2026-02-05 (filename); news 23 Feb 2026",
+    "norm": "Guidance",
+    "topic": "Guidance · PV / medicines safety",
+    "lifecycle": "Both",
+    "legal_basis": "Found in source-gap sprint S1 (11 Dec 2026), gap 14; link check: search-only. Listed on ich.org E2B(R3) training page.",
+    "applicability": "See the official document for scope and applicability.",
+    "published_on": "2026-02-23",
+    "effective_on": "",
+    "source_status": "current"
+  },
+  "metadata_verification": "Source-register metadata; dates and legal status require human verification.",
+  "source_url": "https://ich.org/wp-content/uploads/2026/10/ICH_E2BR3_TrainingModule3_2026_0205_1.pdf",
+  "original_sha256": "fec2aa2340c0e5b9320700dafbfa3ef1931ad69091e3762bfafcb0e0dcec2194",
+  "content_kind": "pdf",
+  "parser_version": "normative-rules-v4-tables",
+  "extraction_status": "partial",
+  "candidate_count": 50,
+  "excluded_paragraphs": 0,
+  "candidate_limit_reached": true,
+  "review_status": "pending",
+  "limitations": [
+    "English rule-based extraction; no GPT or paid API.",
+    "Candidates are not approved requirements. Read the original, qualifications and exceptions.",
+    "Scans, tables, other languages and implicit obligations may be missed. Zero candidates does not establish zero requirements."
+  ],
+  "candidates": [
+    {
+      "ordinal": 1,
+      "anchor": "page-2-paragraph-1",
+      "statement": "Legal Notice • This presentation is protected by copyright and may, with the exception of the ICH logo, be used, reproduced, incorporated into other works, adapted, modified, translated or distributed under a public license provided that ICH's copyright in the presentation is acknowledged at all times. In case of any adaption, modification or translation of the presentation, reasonable steps must be taken to clearly label, demarcate or otherwise identify that changes were made to or based on the original presentation. Any impression that the adaption, modification or translation of the original presentation is endorsed or sponsored by the ICH must be avoided.",
+      "context": "ICH E2B(R3) Clinical Safety Data Management: Data Elements for Transmission of Individual Case Safety Reports Implementation Guide for Electronic Transmission of Individual Case Safety Reports (ICSRs) Module III of III January 2026 International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use • The presentation is provided \"as is\" without warranty of any kind. In no event shall the ICH or the authors of the original presentation be liable for any claim, damages or other liability arising from the use of the presentation.",
+      "fingerprint": "736575200ad243aa86771e2e138b26f1293e3cf9dd8b5f28cceaa75fda149eee",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 2,
+      "anchor": "page-2-paragraph-2",
+      "statement": "• The presentation is provided \"as is\" without warranty of any kind. In no event shall the ICH or the authors of the original presentation be liable for any claim, damages or other liability arising from the use of the presentation.",
+      "context": "Legal Notice • This presentation is protected by copyright and may, with the exception of the ICH logo, be used, reproduced, incorporated into other works, adapted, modified, translated or distributed under a public license provided that ICH's copyright in the presentation is acknowledged at all times. In case of any adaption, modification or translation of the presentation, reasonable steps must be taken to clearly label, demarcate or otherwise identify that changes were made to or based on the original presentation. Any impression that the adaption, modification or translation of the original presentation is endorsed or sponsored by the ICH must be avoided. • The above-mentioned permissions do not apply to content supplied by third parties.",
+      "fingerprint": "006a5024082be3be521e1f00cfd1cd25cdc65d42dc6a990864aa4b3283c77b6a",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 3,
+      "anchor": "page-2-paragraph-4",
+      "statement": "Therefore, for documents where the copyright vests in a third party, permission for reproduction must be obtained from this copyright holder.",
+      "context": "• The above-mentioned permissions do not apply to content supplied by third parties. E2B Training Module III Target audience: Regulatory authorities, pharmaceutical companies, clinical trial sponsors, IT system vendors and other interested parties with a background in IT , regulatory and/or safety reporting Learning outcomes:",
+      "fingerprint": "6e7db191569ccb91e41dbc9a20769eee735ce0401adced2f74f49c9216ad0c22",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 4,
+      "anchor": "page-3-paragraph-2",
+      "statement": "At the end of this Module you should be able to: − Understand the relationship between ISO ICSR, HL7 ICSR message and ICH E2B(R3) message − Understand Regulatory Agency implementation examples and considerations − Understand Industry implementation examples and considerations Further information:",
+      "context": "E2B Training Module III Target audience: Regulatory authorities, pharmaceutical companies, clinical trial sponsors, IT system vendors and other interested parties with a background in IT , regulatory and/or safety reporting Learning outcomes: ICH E2B training modules I and II ICH E2B (R3) Implementation Guide Package HL7 ICH Information Paper for OIDs and UUIDs Note: This set of ICH E2B training modules is progressive, i.e., high- level information is presented in earlier slides and more technical and detailed information is presented in subsequent modules",
+      "fingerprint": "cd5a1a7005eea86c2c84441d726aac7eea60fdcb918b5f9e52927bdb3ab43239",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 5,
+      "anchor": "page-6-paragraph-3",
+      "statement": "• The need to act in a local or global regulatory environment. • Backwards forwards compatibility (BFC) aspects:",
+      "context": "• Required functionalities for creating, editing, sending and receiving electronic ICSR and Acknowledgement (ACK) messages. - Whether transitioning from ICH E2B(R2) to ICH E2B(R3) is necessary. - Whether ICH E2B(R2) and ICH E2B(R3) need to be supported simultaneously.",
+      "fingerprint": "4b86bd85fa33d65a13e26b52779be0830ad7d873a7f980c089ef4fca733f5cb9",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 6,
+      "anchor": "page-6-paragraph-4",
+      "statement": "- Whether transitioning from ICH E2B(R2) to ICH E2B(R3) is necessary. - Whether ICH E2B(R2) and ICH E2B(R3) need to be supported simultaneously.",
+      "context": "• The need to act in a local or global regulatory environment. • Backwards forwards compatibility (BFC) aspects: Whereas needs of implementers can vary, regional Implementation Guides (IGs) and BFC aspects play an important role in implementation strategies.",
+      "fingerprint": "7a8364087602f1210e8e7655d3f7d1465f8a848ce8fd9a28b677dde60dc7adc4",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 7,
+      "anchor": "page-8-paragraph-4",
+      "statement": "Implementers from pharmaceutical companies and clinical trial sponsors need to consider the regional IGs as applicable.",
+      "context": "The ICH E2B(R3) IG makes provisions for this fact, and it is expected that regulators in each ICH region will produce its own regional IG based on the core set of the ICH document. The intention is that each region’s IG will not conflict with each other.",
+      "fingerprint": "e8a4629403c3b534ae7ccb9c68c54cf23536b8f5928b37764b689558de53dfc8",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 8,
+      "anchor": "page-9-paragraph-1",
+      "statement": "Regional IG - Electronic Data Interchange (EDI) Regional IGs should describe the procedures concerning the Electronic Data Interchange (EDI) of ICSRs and ACKs.",
+      "context": "Regional requirements and IGs The procedures should ensure: • Protection of ICSR and ACKs against the risks of unauthorised access, disclosure, alteration, delay, destruction or loss, ensuring the verification of integrity, the nonrepudiation of origin and receipt and ensuring the confidentiality of ICSRs and ACKs.",
+      "fingerprint": "721a872aec87af4e88b0bbc4635d451f92a606e5091b03f6b4f0d8a2f5472cdb",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 9,
+      "anchor": "page-9-paragraph-2",
+      "statement": "The procedures should ensure: • Protection of ICSR and ACKs against the risks of unauthorised access, disclosure, alteration, delay, destruction or loss, ensuring the verification of integrity, the nonrepudiation of origin and receipt and ensuring the confidentiality of ICSRs and ACKs.",
+      "context": "Regional IG - Electronic Data Interchange (EDI) Regional IGs should describe the procedures concerning the Electronic Data Interchange (EDI) of ICSRs and ACKs. • Successful transmission and receipt of encrypted and digitally signed ICSRs and ACKs.",
+      "fingerprint": "65349bcf3e041d105c5898f9f6e18aacff7620ea140efee537ef0eacf1ed1072",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 10,
+      "anchor": "page-11-paragraph-3",
+      "statement": "o Should follow the ICH M2 Recommendation ‘Electronic Standards for the Transfer of Regulatory Information (ESTRI) General Recommendation – ESTRI Gateway’.",
+      "context": "o Acts as a portal between two programs allowing them to share information by communicating using protocols on a computer or between dissimilar computers. * o Uses a combination of public/private key encryption to secure transmission of safety messages. * https://en.wikipedia.org/wiki/Gateway_(computer program) Regional requirements and IGs",
+      "fingerprint": "55897d2c5a08916b04ea5dd12e85f27d2ad8dd6869444213593366529c93d6fe",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 11,
+      "anchor": "page-12-paragraph-1",
+      "statement": "Regional IG - Electronic Gateway (2/2) • The regional IG should: o Specify the process for establishing a trading partner relationship and specify the types of encryption keys required (e.g., self-signed or managed).",
+      "context": "* https://en.wikipedia.org/wiki/Gateway_(computer program) Regional requirements and IGs o Fully describe the testing procedure for establishing a Gateway connection.",
+      "fingerprint": "1bbc8ee435efd5d01990abc4b56dc29797fb48a45c31009401130e0d46c74b25",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 12,
+      "anchor": "page-14-paragraph-4",
+      "statement": "The regional IG should specify the procedures to be followed in each failure scenario.",
+      "context": "• Failure of message receipt. • Processing failure at recipient's database. Source: EU ICSR Implementation Guide, March 2021 Regional requirements and IGs",
+      "fingerprint": "873286c60739b68356d105fb53fdc93572d90a5dfef1db39eb40a6c74ede7d3c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 13,
+      "anchor": "page-15-paragraph-1",
+      "statement": "Regional IG – region specific Business Rules Technical details for composing a valid ICSR should include:",
+      "context": "Source: EU ICSR Implementation Guide, March 2021 Regional requirements and IGs • Information required by the message header such as XML character set information.",
+      "fingerprint": "58c13fedf0bc3012aaba1c497216b510f2d846acb49533d3978c5a5c5d96d5f5",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 14,
+      "anchor": "page-15-paragraph-2",
+      "statement": "• Information required by the message header such as XML character set information.",
+      "context": "List governed by page-15-paragraph-1: Regional IG – region specific Business Rules Technical details for composing a valid ICSR should include: • Location of XML schemas used to validate safety messages. • Information on receiver identifiers used for Gateway routing or internal message routing.",
+      "fingerprint": "26b0c9ec395ab7334625412f9272ce92e0f93f4bed3875be10bf715b06d2e9a9",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 15,
+      "anchor": "page-15-paragraph-3",
+      "statement": "• Location of XML schemas used to validate safety messages. • Information on receiver identifiers used for Gateway routing or internal message routing.",
+      "context": "List governed by page-15-paragraph-1: Regional IG – region specific Business Rules Technical details for composing a valid ICSR should include: • Information on how to submit attachments and the allowable file formats, media types, representation, or compression.",
+      "fingerprint": "3050524f86cc2a7780573db87d9e8d19e5a477d8052f891429be7979775acc88",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 16,
+      "anchor": "page-15-paragraph-4",
+      "statement": "• Information on how to submit attachments and the allowable file formats, media types, representation, or compression.",
+      "context": "List governed by page-15-paragraph-1: Regional IG – region specific Business Rules Technical details for composing a valid ICSR should include: • Information on the use of local language in safety messages. • Specific guidance on regional requirements for specific data elements and values – if applicable.",
+      "fingerprint": "0fa02e906c0ad29e3de14c0da47be703a3fca5506184c7513531e9a5fb2e1125",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 17,
+      "anchor": "page-15-paragraph-5",
+      "statement": "• Information on the use of local language in safety messages. • Specific guidance on regional requirements for specific data elements and values – if applicable.",
+      "context": "List governed by page-15-paragraph-1: Regional IG – region specific Business Rules Technical details for composing a valid ICSR should include: • Information on data elements that are mandatory for a particular region.",
+      "fingerprint": "90031322b20b1974629eaf65fb0b33f990b748d73de356de1d43a0f0539dad5f",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 18,
+      "anchor": "page-15-paragraph-6",
+      "statement": "• Information on data elements that are mandatory for a particular region.",
+      "context": "List governed by page-15-paragraph-1: Regional IG – region specific Business Rules Technical details for composing a valid ICSR should include: Regional requirements and IGs",
+      "fingerprint": "22fc759377c48d7db978e15a52ccaf0fdd6a34e1f1c41c224866cb0af4872fcc",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 19,
+      "anchor": "page-19-paragraph-2",
+      "statement": "o Global companies will need to be prepared to exchange messages using both ICH E2B(R2) and ICH E2B(R3).",
+      "context": "Considerations for planning transition from ICH E2B(R2) to ICH E2B(R3) • It is expected that ICH E2B(R2) will be phased out at some point in time, however: o Regulatory authorities need to consider a transitional phase during which both versions are accepted.",
+      "fingerprint": "422c829e80a6de146d3403556dd7ef0ab9c090fc7b2129b68565b374fd0ab03d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 20,
+      "anchor": "page-19-paragraph-3",
+      "statement": "o Regulatory authorities need to consider a transitional phase during which both versions are accepted.",
+      "context": "o Global companies will need to be prepared to exchange messages using both ICH E2B(R2) and ICH E2B(R3). • The backwards/forwards compatibility (BFC) documentation published by ICH in the ICH E2B(R3) IG package provides a starting point for analysing incompatibilities.",
+      "fingerprint": "875048024c9fe7388f1ea2645b5ff93299d169e6518c80459b4d6747eba0d0ca",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 21,
+      "anchor": "page-21-paragraph-4",
+      "statement": "Do you need to add any new fields? Are any conversions required? Have you defined all the necessary business rules? Identify data changes that may impact business processing.",
+      "context": "Decide how to handle ICH E2B(R3) data elements that do not currently exist in your safety dataset. For example, does your database support seriousness at the event level? Transitioning from ICH E2B(R2) to ICH E2B(R3)",
+      "fingerprint": "7fb904131467d15b862fe10cbd9b0513cd34dbb6eef9333ba8c7b0c61831597f",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 22,
+      "anchor": "page-32-paragraph-1",
+      "statement": "Regulatory authorities should consider • Development of Regional Implementation Guideline and other technical materials o Consider existing regional requirements of other ICH regulators.",
+      "context": "2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3) Regulatory authority implementation considerations Industry implementation considerations Focus on ISO/HL7 ICSR for assigning regional data elements Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil) • Methods of submission • Testing with stakeholders o Conduct large-scale pilot testing(s) with stakeholders and IT system vendors to identify issues to be resolved.",
+      "fingerprint": "791e139e911ebd40f09121473cd97bf02263cbf2795cd021c57065231fce5c5c",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 23,
+      "anchor": "page-35-paragraph-2",
+      "statement": "o As many stakeholders as possible should take part in testing, e.g.: - Regulatory authorities.",
+      "context": "Testing • Pre-go-live Testing with stakeholders is recommended. o To support submission and receipt validation. - Pharmaceutical companies (from small to medium to large companies). - System vendors.",
+      "fingerprint": "da04b881afd9c145b3cfb8b1e8bada73dfaf66da745f5d4c7eabc18b06daaa5a",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 24,
+      "anchor": "page-35-paragraph-5",
+      "statement": "o Multiple rounds of testing would be preferred. o Testing exchange of ACK messages should be taken into account.",
+      "context": "• Detailed testing plan based on practical use cases and multiple scenarios and viewpoints is useful to ensure a smooth transition. • Testing environment should permit continuous testing by stakeholders, e.g., for system upgrades.",
+      "fingerprint": "0f34c6040b7ba94c7606923b321fc8b3584adac1752bbbed98c05c68b5877b8a",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 25,
+      "anchor": "page-35-paragraph-6",
+      "statement": "• Testing environment should permit continuous testing by stakeholders, e.g., for system upgrades.",
+      "context": "o Multiple rounds of testing would be preferred. o Testing exchange of ACK messages should be taken into account. Regulatory authority implementation considerations",
+      "fingerprint": "44dbeca3325a45f2ee3e5e561d4d159ed3dcaf4f588c58e222ca325b87c7dda0",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 26,
+      "anchor": "page-36-paragraph-4",
+      "statement": "- Allow enough time for stakeholders to plan their transition. - Feasible plan should be prepared with stakeholders' input.",
+      "context": "o Implementing ICH E2B(R3) will likely require upgrades or enhancements to existing systems and processes. o Regulators should consider the impact of receiving data simultaneously in ICH E2B(R2) and ICH E2B(R3) on any downstream systems, e.g., analytics tools.",
+      "fingerprint": "5aa6f6bb7f493787706f8b238a01f7363ffa573d153d6659efd43560397a6ce2",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 27,
+      "anchor": "page-36-paragraph-5",
+      "statement": "o Regulators should consider the impact of receiving data simultaneously in ICH E2B(R2) and ICH E2B(R3) on any downstream systems, e.g., analytics tools.",
+      "context": "- Allow enough time for stakeholders to plan their transition. - Feasible plan should be prepared with stakeholders' input. Regulatory authority implementation considerations",
+      "fingerprint": "8ee2b8cce2a0091e10523b27d2aaa04aeafa7e92ef4578682617177f06780a94",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 28,
+      "anchor": "page-39-paragraph-2",
+      "statement": "• Are these regulators still accepting ICH E2B(R2)? ICH E2B(R3) only? Or both ICH E2B(R2) and ICH E2B(R3)? Is there a deadline for accepting only ICH E2B(R3)? • Which methods of submission are accepted by these regulators? • Which regulators need to receive ICSRs: only 1 region? or multiple regions? • Are submission tools provided by regulators (if any) suitable for your needs? There are several options to adapt ICH E2B reporting as follows:",
+      "context": "Pharmaceutical companies' considerations (1/2) A pharmaceutical company implementation strategy largely depends on their geographic coverage: • Direct data entry to regulator's web site. • Stand-alone tool to generate XML files.",
+      "fingerprint": "02050ec2aa5557d2357b54bd7c17cbbc977ea96bbc2257648ef2ea7a7a860089",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 29,
+      "anchor": "page-40-paragraph-1",
+      "statement": "If the company has implemented a single, global system, the company will have to understand not only the differences between ICH E2B(R2) and ICH E2B(R3), but must also understand each regional requirement.",
+      "context": "• Regional specific safety database. • Global single safety database. Industry implementation considerations • Data entry guidelines should consider regional requirements. • Business rules should take into consideration regional data logic checks and any limitations on file size/file formats in each region.",
+      "fingerprint": "3fccb7edc32e8e4a45f5b5d9ab3847aa1305f69b7629c5f4f7a1e565d2a7d402",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 30,
+      "anchor": "page-40-paragraph-2",
+      "statement": "• Data entry guidelines should consider regional requirements. • Business rules should take into consideration regional data logic checks and any limitations on file size/file formats in each region.",
+      "context": "If the company has implemented a single, global system, the company will have to understand not only the differences between ICH E2B(R2) and ICH E2B(R3), but must also understand each regional requirement. Pharmaceutical companies' considerations (2/2) Industry implementation considerations",
+      "fingerprint": "33f9f623e4cd34d702e2df2b72d913757d1e55319dbf61e2c9bf3b06a36a5e57",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 31,
+      "anchor": "page-41-paragraph-1",
+      "statement": "Consideration points from company point of view • There are differences in file size and file formats between ICH E2B(R2) and ICH E2B(R3). These differences must be considered for submissions to different agencies or partners.",
+      "context": "Pharmaceutical companies' considerations (2/2) Industry implementation considerations • The company needs to ensure field-level mapping for ICH E2B(R2) and ICH E2B(R3) are correct based on the ICH IG and that the mappings also conform with regional requirements.",
+      "fingerprint": "9a7a444c7b7415e379d6e1b279e2047a3ea41247e0985a5dd42dfd88d19732f1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 32,
+      "anchor": "page-41-paragraph-2",
+      "statement": "• The company needs to ensure field-level mapping for ICH E2B(R2) and ICH E2B(R3) are correct based on the ICH IG and that the mappings also conform with regional requirements.",
+      "context": "Consideration points from company point of view • There are differences in file size and file formats between ICH E2B(R2) and ICH E2B(R3). These differences must be considered for submissions to different agencies or partners. • The company may decide to create custom business rules and specific logic for populating some fields (e.g., Null Flavor, patient information, etc.).",
+      "fingerprint": "f2d2c7c62416640a2eded002bf8761f46e9e92d4c7c226fc443775fb7d938bd8",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 33,
+      "anchor": "page-43-paragraph-4",
+      "statement": "• If needed, the company would need to export AN values for F.r.3.4. The changed field from ICH E2B(R2) and ICH E2B(R3) (2/3) Industry implementation considerations",
+      "context": "• ICH E2B(R3) accept only numeric value for test result field (F.r.3.2). Example2 : Data length change of Narrative field ICH E2B(R2): B.5.1 20,000 AN ICH E2B(R3): H.1 100,000 AN The company may want to set the business rule to limit the narrative to the length for ICH E2B(R2) (20,000AN) to avoid truncating the narrative when exporting ICH E2B(R2) messages.",
+      "fingerprint": "f32757aab140875171a57cbf092a5b1bf322c87190b15f5815aae96e14fe2d01",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 34,
+      "anchor": "page-45-paragraph-1",
+      "statement": "Pharmaceutical companies' considerations (1/2) • Testing with regulatory authorities o The system vendor should test their software with the regulator to ensure compatibility with the regulator's requirements.",
+      "context": "The changed field from ICH E2B(R2) and ICH E2B(R3) (3/3) Industry implementation considerations o The company should conduct testing with each regulator to ensure adherence with regulator requirements.",
+      "fingerprint": "842c65e9f9aac37103e78b21691d4381f3aafe5e67d6d32fc1cacb6dfa051d8d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 35,
+      "anchor": "page-45-paragraph-2",
+      "statement": "o The company should conduct testing with each regulator to ensure adherence with regulator requirements.",
+      "context": "Pharmaceutical companies' considerations (1/2) • Testing with regulatory authorities o The system vendor should test their software with the regulator to ensure compatibility with the regulator's requirements. o The company should also conduct the testing with regulator to ensure the system is accurately implemented.",
+      "fingerprint": "44843e5a507498b679b4b5fe575af86f0e0edcdd16f295424bb2ba1ee3da8f15",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 36,
+      "anchor": "page-45-paragraph-3",
+      "statement": "o The company should also conduct the testing with regulator to ensure the system is accurately implemented.",
+      "context": "o The company should conduct testing with each regulator to ensure adherence with regulator requirements. o The company should use validation tools provided by regulators (if available).",
+      "fingerprint": "79dee3b7d824b25f7e619ed8fd1c3a2b6c37a70ba847592a2b42729955eb16cf",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 37,
+      "anchor": "page-45-paragraph-4",
+      "statement": "o The company should use validation tools provided by regulators (if available).",
+      "context": "o The company should also conduct the testing with regulator to ensure the system is accurately implemented. o After a system upgrade, the company should check if re-testing is required by the regulator(s).",
+      "fingerprint": "418b384a7edde0eece8c028f3d08b0dff35cb6e171a86725ceb599a28a7e5189",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 38,
+      "anchor": "page-45-paragraph-5",
+      "statement": "o After a system upgrade, the company should check if re-testing is required by the regulator(s).",
+      "context": "o The company should use validation tools provided by regulators (if available). o The company should test receipt and processing of ICSRs and ACKs within their Safety database.",
+      "fingerprint": "560987c8c4b96181f5ccab5dd1becbc6200f1472922e1fa22c1747cc2c8d1c14",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 39,
+      "anchor": "page-45-paragraph-6",
+      "statement": "o The company should test receipt and processing of ICSRs and ACKs within their Safety database.",
+      "context": "o After a system upgrade, the company should check if re-testing is required by the regulator(s). Industry implementation considerations",
+      "fingerprint": "3f4abbf5de6e4208c299037d9187ef149e708785f1890d60635d41edc49e6632",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 40,
+      "anchor": "page-46-paragraph-1",
+      "statement": "• Companies should ensure pharmacovigilance staffs are suitable, educated and trained in ICH E2B(R3).",
+      "context": "Industry implementation considerations • The company should consider the impact of ICH E2B(R3) on downstream systems such as analytics tools, process for producing aggregate report summary tables, and other systems and processes.",
+      "fingerprint": "d73f5b7efde82d2032d60cf712893b8144478bce5804eac32c3b6b82fd6ea6eb",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 41,
+      "anchor": "page-46-paragraph-2",
+      "statement": "• The company should consider the impact of ICH E2B(R3) on downstream systems such as analytics tools, process for producing aggregate report summary tables, and other systems and processes.",
+      "context": "• Companies should ensure pharmacovigilance staffs are suitable, educated and trained in ICH E2B(R3). Pharmaceutical companies' considerations (2/2) Industry implementation considerations",
+      "fingerprint": "423f5b0d0be24924f3d733f2b67f5f319a085846af69d4ee2709955602dcdff1",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 42,
+      "anchor": "page-48-paragraph-1",
+      "statement": "Assess the need to support both ICH E2B(R2) and ICH E2B(R3) Capability to support both ICH E2B(R2) and ICH E2B(R3) Any Health Authorities Local company HQ License partner A License Partner B MHLW/PMDA, Japan ICH E2B(R3) ICH E2B(R3) Industry implementation considerations",
+      "context": "• ICSR submission system for ICH E2B(R3) ICSRs A) Set up new ICH E2B(R3) ICSR submission system separately from the existing ICH E2B(R2) ICSR submission system B) Integrate with the existing ICH E2B(R2) ICSR submission system Adapting E2B Submissions in company Industry implementation considerations It is the sender’s responsibility to monitor completeness of messages being successfully acknowledged (reconcile).",
+      "fingerprint": "0b6445b5be485120ad6afaa7c05d7fbcda0b59004159cf3e8f4c920f81b45b3b",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 43,
+      "anchor": "page-83-paragraph-6",
+      "statement": "• It is emphasized that EU Implementers should not read ICH documentation in isolation, but in conjunction with EU technical documents.",
+      "context": "o Business rules (some optional fields in ICH are mandatory in the EU). Relationship ISO ICSR standard, ICH E2B(R3) & the EU ICSR IGs Annex : Case Studies – EC, Europe",
+      "fingerprint": "b5f82da50e767b4733b85c644c9bae965f96f1dd8fe22df9b75c6670fe907ca2",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 44,
+      "anchor": "page-84-paragraph-6",
+      "statement": "o EU Example Instances – Additional example instances that should be used for testing ICH E2B(R3) transmission to the EudraVigilance system.",
+      "context": "o EU Reference Instance – An amended ICH reference instance that includes the EU specific data fields. Annex : Case Studies – EC, Europe",
+      "fingerprint": "156dc503a2092279e921b9a0c4309b247d02b3f48a3cc5237fda81a9c586fb89",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 45,
+      "anchor": "page-87-paragraph-2",
+      "statement": "o Since not all stakeholders have the resources/business need to implement advanced electronic systems for ICSR submissions (e.g., small volumes of ICSR to be submitted) EC, Europe has developed an online reporting tool (EVWEB – EudraVigilance Web application) to support these organisations.",
+      "context": "Implementation considerations • Implementation by stakeholders in EU required a legal basis mandating electronic reporting and format. • Implementing ICH E2B(R3) in ’s Pharmacovigilance systems: s needed to consider implementing a fully ICH E2B(R3) compliant system or to use a backwards/forwards conversion tool in order to support the processing of the ICH E2B(R3) format ICSRs and ACKs from EudraVigilance.",
+      "fingerprint": "ecd34d3c6c6c97a807673549ba61df9e04012252640a81c36d939bfd1c97cc85",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 46,
+      "anchor": "page-87-paragraph-4",
+      "statement": "• Regardless of using EVWEB or their own systems, all stakeholders need to understand and apply ICH E2B(R3) principles (e.g., seriousness at event level, amendment reports, additional drug role characterisation, etc.).",
+      "context": "• Implementing ICH E2B(R3) in ’s Pharmacovigilance systems: s needed to consider implementing a fully ICH E2B(R3) compliant system or to use a backwards/forwards conversion tool in order to support the processing of the ICH E2B(R3) format ICSRs and ACKs from EudraVigilance. Annex : Case Studies – EC, Europe",
+      "fingerprint": "c850570a95b21b3512e87ed45c652b8811146845f64169348b2bc88cc7c16728",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 47,
+      "anchor": "page-92-paragraph-1",
+      "statement": "• Acknowledgements (ACKs) Implementation and testing activities do not only need to take into account ICSRs, but also ACKs • ESTRI Gateway for ICSR transmission:",
+      "context": "91 Examples of built-in help in EV WEB Stakeholder testing with changed EV system (3/4) Annex : Case Studies – EC, Europe o EC, Europe Gateway software solution remained the same, however some stakeholders needed configuration changes to support ICH E2B(R3) messages (ICSRs and ACKs) o As only submissions of ICSRs to EudraVigilance are considered as fulfilling the ’s legal obligations, s should ensure that modifications to their submission systems are configured and tested 92 Stakeholder testing with changed EV system (4/4) Annex : Case Studies – EC, Europe",
+      "fingerprint": "b2a2ffb33cd9667e7d53802f8f64d3dcc3ef91a71388ec90c32e7e2f4f3d6ba2",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 48,
+      "anchor": "page-92-paragraph-2",
+      "statement": "o EC, Europe Gateway software solution remained the same, however some stakeholders needed configuration changes to support ICH E2B(R3) messages (ICSRs and ACKs) o As only submissions of ICSRs to EudraVigilance are considered as fulfilling the ’s legal obligations, s should ensure that modifications to their submission systems are configured and tested 92 Stakeholder testing with changed EV system (4/4) Annex : Case Studies – EC, Europe",
+      "context": "• Acknowledgements (ACKs) Implementation and testing activities do not only need to take into account ICSRs, but also ACKs • ESTRI Gateway for ICSR transmission: Phasing out ICH E2B(R2) • Converting data from ICH E2B(R2) to ICH E2B(R3) format has implications for data quality.",
+      "fingerprint": "5e4dfd3b9491fdc3835e819888e8995faa93cc27ebdf0ca58126979cfd4c1e2a",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 49,
+      "anchor": "page-116-paragraph-1",
+      "statement": "Regional Consideration in ANVISA, Brazil • MAH’s registration by ANVISA, Brazil is required to use VigiMed Empresas.",
+      "context": "Q1 2026 ANVISA, BRAZIL NEW ICH MEMBER & VIGIFLOW ADOPTION Adopting VigiFlow (=VigiMed) for ICSR data management, introducing ICH E2B and M1 Guidelines SYSTEM DEVELOPMENT eReporting Industry developed by UMC with ANVISA, Brazil collaborated at the requirement gathering process PILOT Brazilian’s s (13) enrolled in 3 pilots • ICH E2B XML compliance • Manual entry form • ICH E2B XML upload NATIONAL REGULATIONS UPDATES IN PLACE Implementation of ICH E2B, ICH E2C, ICH E2D, ICH E2E and ICH M1 VIGIMED EMPRESAS (eReporting Industry) LAUNCHED • Public meeting to communicate • Published Regional IG • started report ICSRs using ICH E2B PV RESOLUTION AMENDMENT • Use of PMPID with WHODrug C3, forcing ICH E2B(R3) • Regional IG update • Communications and trainings starts PV RESOLUTION AMENDMENT IMPLEMETATION VigiMed to only accept ICSRs in ICH E2B(R3) format Annex : Case Studies – ANVISA, Brazil • MAH",
+      "fingerprint": "08dfa92ef7e69a58f6c2bce568df9b8196b9a97c131472c78fd6a58e23c1795b",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 50,
+      "anchor": "page-116-paragraph-5",
+      "statement": "o The initial XML needs to be saved to be uploaded when case follow-up is needed, without re-typing.",
+      "context": "o An electronic form is used to submit and save ICRS in ICH E2B XML R3 format. Annex : Case Studies – ANVISA, Brazil",
+      "fingerprint": "c032237fb50b746610ef2058da55c7a59ff344b0ce3841ff596fdb4ad6afe37c",
+      "review_status": "pending"
+    }
+  ],
+  "retrieved_at": "2026-12-19T07:58:47.836Z"
+}
