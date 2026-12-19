@@ -19,6 +19,11 @@
 // - curated-requirements.yml publishes the newest curation commit (any claude/** branch
 //   or main) every 30 minutes instead of on each push.
 // - Files this script wrote earlier whose source is gone are removed.
+// - Every workflow that can be started by hand also takes a `harness_run` input and shows it
+//   in its run name, so the PV harness can find the run it started ("Name (harness <id>)").
+//   A scheduled workflow with no concurrency group anywhere gets one (pv-<file name>), so a
+//   harness start, a GitHub schedule and a cron-job.org start of the same job queue instead
+//   of running side by side.
 import fs from 'node:fs';
 import path from 'node:path';
 import {parse, stringify} from 'yaml';
@@ -39,6 +44,29 @@ const OVERRIDES = {
 const OVERRIDE_ENV = {
   'mirror.yml': env => env && env.SRC_TOKEN ? {...env, SRC_TOKEN: CODE_TOKEN} : env,
 };
+
+export const HARNESS_INPUT = 'harness_run';
+export const RUN_NAME = "${{ inputs.harness_run && format('{0} (harness {1})', github.workflow, inputs.harness_run) || github.workflow }}";
+
+const hasConcurrency = w => Boolean(w.concurrency) || Object.values(w.jobs || {}).some(job => job?.concurrency);
+
+// Lets the harness start a workflow and recognise the run it started. Run names stay the
+// workflow name for every start that does not pass harness_run.
+export function harnessReady(workflow, file) {
+  const on = workflow.on;
+  if (!on || typeof on !== 'object' || !('workflow_dispatch' in on)) return workflow;
+  const dispatch = on.workflow_dispatch && typeof on.workflow_dispatch === 'object' ? on.workflow_dispatch : {};
+  const inputs = {...(dispatch.inputs || {})};
+  if (!inputs[HARNESS_INPUT]) inputs[HARNESS_INPUT] = {description: 'Set by the PV harness when it starts this run', type: 'string', required: false, default: ''};
+  // run-name goes right after name, where GitHub's own files put it; one set in the source wins.
+  const {name, 'run-name': runName, ...rest} = {...workflow, on: {...on, workflow_dispatch: {...dispatch, inputs}}};
+  const out = {...(name === undefined ? {} : {name}), 'run-name': runName || RUN_NAME, ...rest};
+  if (on.schedule && !hasConcurrency(out)) {
+    const {jobs, ...head} = out;
+    return {...head, concurrency: {group: `pv-${path.basename(RENAME[file] || file).replace(/\.ya?ml$/, '')}`, 'cancel-in-progress': false}, jobs};
+  }
+  return out;
+}
 
 const ownCheckout = step => typeof step?.uses === 'string' && step.uses.startsWith('actions/checkout@') && !step.with?.repository && !step.with?.path;
 
@@ -217,14 +245,14 @@ export function buildWorkflow(file, text) {
   if (SKIP.has(file)) return null;
   const doc = parse(text);
   if (!doc || typeof doc !== 'object' || !doc.jobs) return null;
-  if (file === 'ci.yml') return ciWorkflow(doc, file);
-  if (file === 'curated-requirements.yml') return curatedWorkflow(doc, file);
+  if (file === 'ci.yml') return harnessReady(ciWorkflow(doc, file), file);
+  if (file === 'curated-requirements.yml') return harnessReady(curatedWorkflow(doc, file), file);
   const on = keepTriggers(doc.on);
   if (!on) return null;
   const out = {...doc, on};
   out.jobs = Object.fromEntries(Object.entries(doc.jobs).map(([name, job]) => [name, {...job, steps: rewriteSteps(job.steps, {file})}]));
   // Concurrency groups that depended on pull_request no longer need to.
-  return out;
+  return harnessReady(out, file);
 }
 
 export function render(file, workflow) {

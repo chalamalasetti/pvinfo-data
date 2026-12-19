@@ -4,10 +4,17 @@
 # Pushing workflow files needs PVINFO_DATA_TOKEN with "Workflows: read and write" on this
 # repository (the built-in token is not allowed to change workflows).
 name: Sync jobs from PV-Info
+run-name: "${{ inputs.harness_run && format('{0} (harness {1})', github.workflow, inputs.harness_run) || github.workflow }}"
 on:
   schedule:
     - cron: '7 */2 * * *'
   workflow_dispatch:
+    inputs:
+      harness_run:
+        description: Set by the PV harness when it starts this run
+        type: string
+        required: false
+        default: ''
 permissions:
   contents: read
 concurrency:
