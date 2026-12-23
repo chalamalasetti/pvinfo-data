@@ -1,0 +1,164 @@
+{
+  "schema_version": "public-document-key-info-v1",
+  "document_id": "cat-jp-e2b-guideline-pmsb-sd-no-39-and-pmsb-eld-no-334-of-30-march-2001",
+  "metadata": {
+    "title": "個別症例安全性報告を伝送するためのデータ項目及びメッセージ仕様について [Data Elements and Message Specification for Transmission of ICSRs (ICH E2B(M)/M2)] (医薬安発第39号・医薬審発第334号)",
+    "country": "JP",
+    "agency": "JP_PMDA",
+    "edition": "PMSB/SD No. 39 and PMSB/ELD No. 334 of 30 March 2001 · 30 March 2001 · E2B(M) era; replaced by the E2B(R3) implementation guide 2013",
+    "norm": "Technical instruction",
+    "topic": "Guideline · PV / medicines safety",
+    "lifecycle": "Both",
+    "legal_basis": "Listed in the PV Info document catalog (医薬安発第39号・医薬審発第334号); the official text governs.",
+    "applicability": "See the official document for scope and applicability.",
+    "published_on": "",
+    "effective_on": "",
+    "source_status": "superseded"
+  },
+  "metadata_verification": "Source-register metadata; dates and legal status require human verification.",
+  "source_url": "https://www.pmda.go.jp/files/000145474.pdf",
+  "original_sha256": "4a00218f69e8d637aa0d2a30b79d4e9b9341e6f63d02d4345fd32e66c553c42d",
+  "content_kind": "pdf",
+  "parser_version": "normative-rules-v4-tables",
+  "extraction_status": "partial",
+  "candidate_count": 16,
+  "excluded_paragraphs": 0,
+  "candidate_limit_reached": true,
+  "review_status": "pending",
+  "limitations": [
+    "English rule-based extraction; no GPT or paid API.",
+    "Candidates are not approved requirements. Read the original, qualifications and exceptions.",
+    "Scans, tables, other languages and implicit obligations may be missed. Zero candidates does not establish zero requirements."
+  ],
+  "candidates": [
+    {
+      "ordinal": 1,
+      "anchor": "page-86-paragraph-4",
+      "statement": "This version is tentative in nature and changes are expected. This DTD is subject to the ICH M2 change control procedures.",
+      "context": "The ICH is not responsible for any damage or financial loss resulting from use of this DTD. Version 1.0, Release 1.0, October 17, 1997 1998-04-21 Modifications made by JPMA",
+      "fingerprint": "e48175c8bb04161a974c52994be3df8141506107d45a6cb73e3a7881e1634506",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 2,
+      "anchor": "page-87-paragraph-4",
+      "statement": "Version 2.0, Release 1.0, Date to be decided Version 2.1, Release 1.0, agreed November 2000 Documentation of changes made in version 2.0 to version 2.1 should be completed for implementation.",
+      "context": "14. The relationship between \"drug\" and \"activesubstance\" is now one to zero or many. Safety Report Version (ICH ICSR M2 Data Processing element) is not an E2BM data element, but rather should be used for technical transmission purposes.",
+      "fingerprint": "8eca6248e4701af032a1092bdc213dc670a0edb02f37feefcaa69ed5e17c6911",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 3,
+      "anchor": "page-87-paragraph-5",
+      "statement": "Safety Report Version (ICH ICSR M2 Data Processing element) is not an E2BM data element, but rather should be used for technical transmission purposes.",
+      "context": "Version 2.0, Release 1.0, Date to be decided Version 2.1, Release 1.0, agreed November 2000 Documentation of changes made in version 2.0 to version 2.1 should be completed for implementation. Date of final release of Version 2.1 February 1, 2001 After San Diego ICH 5, this DTD was fixed to be final version for Version 2.1.",
+      "fingerprint": "aedc4f1851b49f73fb7ba10368abe6f41f0250cdb40340e9ef82121c07c26a27",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 4,
+      "anchor": "page-88-paragraph-1",
+      "statement": "－ 50 － each of these different character encodings a different SGML declaration needs to be generated and used.",
+      "context": "To cover all of the languages necessary to support the ICH ICSR application,ISO 10646 (UNICODE) would have to be used. If this were the case, then only one SGML declaration would be needed to support all ICH ICSR languages. Because UNICODE support is not available in all popular computer application programs, the ICH M2 EWG has recommended that a variety of character sets be used at this time, instead of a single UNICODE character encoding. For Five SGML declarations are included with the ICH ICSR distribution. They are described briefly below.",
+      "fingerprint": "675b1cad9b3f12991802f9af6da21f7f48310e554aec6a72cf344ddc545eed5e",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 5,
+      "anchor": "page-88-paragraph-9",
+      "statement": "This hack works because the character set documented within an SGML declaration is for the benefit of both the SGML parser and the programmer who implements the SGML application. The programmer needs detailed knowledge of all the characters being used to correctly code an application. The parser only really needs to know about some of the characters. In particular it needs to know which characters signify an SGML event. For instance that the \"<\" character starts an SGML open tag, and the \"</\" character sequence starts an SGML close tag. All told, the parser needs to know very little. Because of the particular combination of character sets being used within the ICH ICSR application, an SGML declaration can be defined that tells the parser just what it needs to know and still work across all of the different character sets. The catch is that this SGML declaration doesn't tell the programmer all that she or he needs to know to correctly code the rest of the application.",
+      "context": "ich-icsr-mult.dcl - This SGML declaration will support all of the currently defined ICHICSR languages, and it doesn't require the use of UNICODE. It is however a \"hack\" that relies on a fortuitous characteristic of the languages currently being used within the ICH ICSR SGML application. If this declaration is used, the programmer will have to get this detailed information from another source.",
+      "fingerprint": "b6fa0932e55e8be36e890aa8d6eb927bee5b9ca9cdbb0830310128eddfb85eeb",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 6,
+      "anchor": "page-89-paragraph-1",
+      "statement": "－ 51 － -- When \"<\", \">\", and \"&\" occur in text, they should be replaced -- -- by \"&lt;\", \"&gt;\", and \"&amp;\" respectively. --> <!-- Less Than \"<\" --> <!ENTITY lt \"&#38;#60;\"> <!-- Greater Than \">\" --> <!ENTITY gt \"&#62;\"> <!-- Ampersand \"&\" --> <!ENTITY amp \"&#38;#38;\"> <!-- ================================================================== --> <!-- Elements and Attributes --> <!-- ================================================================== --> <!ELEMENT ichicsr - - (ichicsrmessageheader, safetyreport+)> <!ATTLIST ichicsr lang CDATA #REQUIRED > <!-- M.1 ICH ICSR Message Header Information --> <!ELEMENT ichicsrmessageheader - - (messagetype , messageformatversion , messageformatrelease , messagenumb , messagesenderidentifier , messagereceiveridentifier , messagedateformat , messagedate)> <!ATTLIST ichicsrmessageheader %lang.att;",
+      "context": "--> <!-- ================================================================== --> <!-- Entities --> <!-- ================================================================== --> <!-- Use the lang attribute to indicate the language of an elements -- -- content via an ISO 639 language Code. --> <!ENTITY % lang.att \"lang CDATA #IMPLIED\"> <!-- Standard Character Entities to escape SGML special characters. -- > <!-- M.1.1 Message Type --> <!ELEMENT messagetype - - (#PCDATA) > <!ATTLIST messagetype %lang.att;",
+      "fingerprint": "4fb7ed60ffd7679fc968ce912a99a759d9836636db2da2f98cafdd08772beabf",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 7,
+      "anchor": "page-100-paragraph-7",
+      "statement": "> <!-- The A.1.10 - The worldwide unique case identification number must be populated as per the following user guidance:",
+      "context": "> <!-- A.1.9 Does this case fulfill the local criteria for an expedited report --> <!ELEMENT fulfillexpeditecriteria - - (#PCDATA)> <!ATTLIST fulfillexpeditecriteria %lang.att; Only A.1.10.1 or A.1.10.2 should be used. No case should ever have more than one of these items completed. The contents of whichever item is used should remain unchanged for any transmissions subsequent to the original transmission. When a regulator is the initial sender A.1.10.1 should be used. When an entity other than a regulator is the initial sender, A.1.10.2 should be used. When a sender has not previously received a valid E2B/M2 report electronically, the identifiers (content and format) in A.1.0.1 and A.1.10.1 or A.1.10.2",
+      "fingerprint": "625fa0d25fff35f11e847fab7a50859959072a69985491bc69b55586d99d2627",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 8,
+      "anchor": "page-100-paragraph-8",
+      "statement": "Only A.1.10.1 or A.1.10.2 should be used. No case should ever have more than one of these items completed. The contents of whichever item is used should remain unchanged for any transmissions subsequent to the original transmission. When a regulator is the initial sender A.1.10.1 should be used. When an entity other than a regulator is the initial sender, A.1.10.2 should be used. When a sender has not previously received a valid E2B/M2 report electronically, the identifiers (content and format) in A.1.0.1 and A.1.10.1 or A.1.10.2",
+      "context": "> <!-- The A.1.10 - The worldwide unique case identification number must be populated as per the following user guidance: － 63 － should be identical. Retransmitters should use their own sender's (case) safety report unique identifier (A.1.0.1), but not change A.1.10.1 or A.1.10.2. Examples are available in attachment 3 of the E2BM document.",
+      "fingerprint": "496c7695d2c8818b687d24d56228a7d1f8903396112cecb374b96f860d15b29f",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 9,
+      "anchor": "page-101-paragraph-1",
+      "statement": "－ 63 － should be identical. Retransmitters should use their own sender's (case) safety report unique identifier (A.1.0.1), but not change A.1.10.1 or A.1.10.2. Examples are available in attachment 3 of the E2BM document.",
+      "context": "Only A.1.10.1 or A.1.10.2 should be used. No case should ever have more than one of these items completed. The contents of whichever item is used should remain unchanged for any transmissions subsequent to the original transmission. When a regulator is the initial sender A.1.10.1 should be used. When an entity other than a regulator is the initial sender, A.1.10.2 should be used. When a sender has not previously received a valid E2B/M2 report electronically, the identifiers (content and format) in A.1.0.1 and A.1.10.1 or A.1.10.2 The contents of the fields A.1.10.1 and/or A.1.10.2 should first list A.1.1 - Identification of the country of primary source and secondly list A.3.1.2 - Sender Identifier, Sender Organization, and lastly, the company international case report number, delimited by hyphens.",
+      "fingerprint": "e60731648d943164528b9054cd19d105aed321a72e46801e7ed80a61d12cfab0",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 10,
+      "anchor": "page-101-paragraph-2",
+      "statement": "The contents of the fields A.1.10.1 and/or A.1.10.2 should first list A.1.1 - Identification of the country of primary source and secondly list A.3.1.2 - Sender Identifier, Sender Organization, and lastly, the company international case report number, delimited by hyphens.",
+      "context": "－ 63 － should be identical. Retransmitters should use their own sender's (case) safety report unique identifier (A.1.0.1), but not change A.1.10.1 or A.1.10.2. Examples are available in attachment 3 of the E2BM document. For example, a report transmitted by a US company to a regulatory authority would populate A.1.10.2 with \"US-Company Name-12345\", where \"12345\" is the company's unique case report number. In the event that the regulatory authority transmitted this ICSR to another regulatory authority, A.1.10.2 would remain the same. The regulatory authority would not populate A.1.10.1.",
+      "fingerprint": "6661f1eac2f046e44c7ab1e5f0c1f26dd1a5ff059d8e1f3a83e6e3dff114f718",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 11,
+      "anchor": "page-147-paragraph-4",
+      "statement": "This DTD is subject to the ICH M2 change control procedures. Version 1.0, Release 1.0 Version 1.1, Release 1.0, Date to be decided --> <!-- TECHNICAL NOTE ICH ICSR SGML Declaration To correctly parse an ICH ICSR SGML message requires the selection of the correct SGML declaration, along with this DTD, and the ICH ICSR SGML instance.",
+      "context": "The ICH is not responsible for any damage or financial loss resulting from use of this DTD. This version is tentative in nature and changes are expected. This technical note provides guidance on which of several SGML declarations included with the ICH ICSR application to select based on the language and character set used within the ICH ICSR SGML instance. The method by which an SGML parser is told to use a specific declaration is parser specific.",
+      "fingerprint": "829548a7997fca5c29e428601991b01c2d66e31704e6977a4db293421f6b3b99",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 12,
+      "anchor": "page-147-paragraph-11",
+      "statement": "Because UNICODE support is not available in all popular computer application programs, the ICH M2 EWG has recommended that a variety of character sets be used at this time, instead of a single UNICODE character encoding. For each of these different character encodings a different SGML declaration needs to be generated and used.",
+      "context": "To cover all of the languages necessary to support the ICH ICSR application, ISO 10646 (UNICODE) would have to be used. If this were the case, then only one SGML declaration would be needed to support all ICH ICSR languages. － 110 － Five SGML declarations are included with the ICH ICSR distribution. They are described briefly below.",
+      "fingerprint": "177272fd7bbe2cc1c5d22311c8ad11f8ae11f78b1f8eca7cffa43623b8045916",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 13,
+      "anchor": "page-148-paragraph-7",
+      "statement": "This hack works because the character set documented within an SGML declaration is for the benefit of both the SGML parser, and the programmer who implements the SGML application. The programmer needs detailed knowledge of all the characters being used to correctly code an application. The parser only really needs to about some of the characters. In particular it needs to know which characters signify an SGML event. For instance that the \"<\" character starts an SGML open tag, and the \"</\" character sequence starts an SGML close tag. All told, the parser needs to know very little. Because of the particular combination of character sets being used within the ICH ICSR application, an SGML declaration can be defined that tells the parser just what it needs to know and still work across all of the different character sets.",
+      "context": "ich-icsr-mult.dcl - This SGML declaration will support all of the currently defined ICHICSR languages, and it doesn't require the use of UNICODE. It is however a \"hack\" that relies on a fortuitous characteristic of the languages currently being used within the ICH ICSR SGML application. The catch is that this SGML declaration doesn't tell the programmer all that she or he needs to know to correctly code the rest of the application. If this declaration is used, the programmer will have to get this detailed information from another source.",
+      "fingerprint": "2b56f66e089e936cee47c0936d37d210f467b5c5608851f950992414bfd9d7f0",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 14,
+      "anchor": "page-148-paragraph-8",
+      "statement": "The catch is that this SGML declaration doesn't tell the programmer all that she or he needs to know to correctly code the rest of the application. If this declaration is used, the programmer will have to get this detailed information from another source.",
+      "context": "This hack works because the character set documented within an SGML declaration is for the benefit of both the SGML parser, and the programmer who implements the SGML application. The programmer needs detailed knowledge of all the characters being used to correctly code an application. The parser only really needs to about some of the characters. In particular it needs to know which characters signify an SGML event. For instance that the \"<\" character starts an SGML open tag, and the \"</\" character sequence starts an SGML close tag. All told, the parser needs to know very little. Because of the particular combination of character sets being used within the ICH ICSR application, an SGML declaration can be defined that tells the parser just what it needs to know and still work across all of the different character sets. --> <!-- =============================================================",
+      "fingerprint": "521c3c9741fce4b7120cf18902e4d067f5615d4a20a2640942686f086db5c9dd",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 15,
+      "anchor": "page-148-paragraph-9",
+      "statement": "--> <!-- ================================================================== --> <!-- Entities --> <!-- ================================================================== --> <!-- Use the lang attribute to indicate the language of an -- -- elements content via an ISO 639 language Code. --> <!ENTITY % lang.att \"lang CDATA #IMPLIED\"> <!-- Standard Character Entities to escape SGML special characters. -- -- When \"<\", \">\", and \"&\" occur in text, they should be replaced -- -- by \"&lt;\", \"&gt;\", and \"&amp;\" respectfully. -->",
+      "context": "The catch is that this SGML declaration doesn't tell the programmer all that she or he needs to know to correctly code the rest of the application. If this declaration is used, the programmer will have to get this detailed information from another source. － 111 － <!-- Less Than \"<\" --> <!ENTITY lt \"&#38;#60;\"> <!-- Greater Than \">\" --> <!ENTITY gt \"&#62;\"> <!-- Ampersand \"&\" --> <!ENTITY amp \"&#38;#38;\"> <!-- ================================================================== --> <!-- Elements and Attributes --> <!-- ================================================================== --> <!ELEMENT ichicsrack - - (ichicsrmessageheader , acknowledgment)> <!ATTLIST ichicsrack lang CDATA #REQUIRED > <!-- M.1 ICH ICSR Message Header Information --> <!ELEMENT ichicsrmessageheader - - (messagetype , messageformatversion , messageformatrelease , messagenumb , messagesenderidentifier , messagerecei",
+      "fingerprint": "48db1237419d0ff4a979ceb605a3429b00e386db8ffc98979fea4df20711b8ce",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 16,
+      "anchor": "page-154-paragraph-1",
+      "statement": "－ 116 － A.8 ICH ICSR 確認応答 確認応答 確認応答 確認応答 DTD の の の の SGML データファイルの例 データファイルの例 データファイルの例 データファイルの例 <ichicsrack lang=\"en\"> <ichicsrmessageheader> <messagetype>ichicsrack</messagetype> <messageformatversion>1.0</messageformatversion> <messageformatrelease>1.0</messageformatrelease> <messagenumb>00000010016328</messagenumb> <messagesenderidentifier>FDA</messagesenderidentifier> <messagereceiveridentifier>pharmaceutical company</messagereceiveridentifier> <messagedateformat>204</messagedateformat> <messagedate>19980716</messagedate> </ichicsrmessageheader> <acknowledgment> <messageacknowledgment> <icsrmessagenumb>100052365478900</icsrmessagenumb> <localmessagenumb></localmessagenumb> <icsrmessagesenderidentifier>pharmaceutical company</icsrmessagesenderidentifier> <icsrmessagereceiveridentifier>FDA</icsrmessagereceiveridentifier> <icsrmessagedateformat>102</icsrmessagedateformat> <icsrmessagedate>19980715</icsrmessagedate> <transmissionacknowledgmentcode>02</transmissionacknowledgmentcode> <parsingerrormessage></parsingerrormessage> </messageacknowledgment> <reportacknowledgment> <safetyreportid></safetyreportid> <safetyreportversion></safetyreportversion> <localreportnumb>US-FDA-authority report number 10052410</localreportnumb> <authoritynumb></authoritynumb> <companynumb>US-pharmaceutical company-Report1</companynumb> <receiptdateformat>102</receiptdateformat> <receiptdate>19980701</receiptdate> <reportacknowledgmentcode>02</reportacknowledgmentcode> <errormessagecomment>there are several errors that must be corrected before re-submitting: check field lengths and ISO codes for REACTION section of report.</errormessagecomment> </reportacknowledgment> </acknowledgment>",
+      "context": "",
+      "fingerprint": "37c39aeaad572c8647314e9690214c1ed420346436425b3c06c1b0fb883659d5",
+      "review_status": "pending"
+    }
+  ],
+  "retrieved_at": "2026-12-23T01:19:29.682Z"
+}
