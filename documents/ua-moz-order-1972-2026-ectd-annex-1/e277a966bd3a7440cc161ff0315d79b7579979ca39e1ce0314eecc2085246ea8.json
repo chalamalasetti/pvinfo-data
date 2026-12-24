@@ -1,0 +1,124 @@
+{
+  "schema_version": "public-document-key-info-v1",
+  "document_id": "ua-moz-order-1972-2026-ectd-annex-1",
+  "metadata": {
+    "title": "Наказ МОЗ України від 07.12.2026 № 1972 «Про затвердження Вимог та Валідаційних критеріїв електронного формату загального технічного документа (eCTD)» (MoH Order No. 1972: eCTD requirements incl. PSUR submissions) – Annex (file dn_1972_07122026_dod)",
+    "country": "UA",
+    "agency": "UA_NRA",
+    "edition": "MoH Order No. 1972 of 7 Dec 2026 · UA M1 v1.3 · in force 1 Jul 2027 (point 3 with Law 2469-IX, 1 Jan 2027) · until then Order No. 691 of 23 Apr 2024 applies · Annex (file dn_1972_07122026_dod)",
+    "norm": "Technical instruction",
+    "topic": "Order · eCTD / PSUR submission format",
+    "lifecycle": "Post-marketing",
+    "legal_basis": "MoH Order No. 1972; the official text governs.",
+    "applicability": "Marketing authorisation holders submitting to the Ukrainian authority (incl. PSURs)",
+    "published_on": "2026-12-07",
+    "effective_on": "2027-07-01",
+    "source_status": "current"
+  },
+  "metadata_verification": "Source-register metadata; dates and legal status require human verification.",
+  "source_url": "https://moz.gov.ua/storage/uploads/97578971-1964-4e66-803a-059ef06c0d72/dn_1972_07122026_dod.pdf",
+  "original_sha256": "03501fb70390ae8feac6c8a9a140389fabd762e78041305451d1eb2be541f6aa",
+  "content_kind": "pdf",
+  "parser_version": "normative-rules-v4-tables",
+  "extraction_status": "partial",
+  "candidate_count": 11,
+  "excluded_paragraphs": 0,
+  "candidate_limit_reached": true,
+  "review_status": "pending",
+  "limitations": [
+    "English rule-based extraction; no GPT or paid API.",
+    "Candidates are not approved requirements. Read the original, qualifications and exceptions.",
+    "Scans, tables, other languages and implicit obligations may be missed. Zero candidates does not establish zero requirements."
+  ],
+  "candidates": [
+    {
+      "ordinal": 1,
+      "anchor": "page-39-paragraph-2",
+      "statement": "UMA Meaning or value of the suffixes: ? : element must appear 0 or 1 time * : element must appear 0 or more time + : element must appear 1 or more times <none>: element must appear once and only once --> <!-- General declarations, external modules references................... --> <!ENTITY % leaf-node \"(( leaf | node-extension )*)\"> <!ENTITY % envelope-module SYSTEM \"ua-envelope.mod\" > %envelope-module;",
+      "context": "Додаток 3 до Вимог до специфікації електронного формату загального технічного документа (eCTD) до Модуля 1 з рекомендаціями щодо подачі матеріалів реєстраційного досьє, періодично оновлюваних звітів з безпеки лікарських засобів (ПОЗБ), матеріалів досьє мастер - файлу на плазму (ПМФ) в електронному форматі загального технічного документа (eCTD) (пункт 2 розділу IV) Модульне визначення типу документа (DTD) для UA Модуль 1, m1-ua, ua- regional.dtd <!-- PUBLIC \"-//UA//DTD eCTD UA Backbone 1.3//EN\" In the eCTD File Organisation: \"util/dtd/ua-regional.dtd\" October 2026 Contributors: <!ENTITY % leaf-module SYSTEM \"ua-leaf.mod\" > %leaf-module; <!-- Product-information document attributes ........................ - -> <!ELEMENT pi-doc ((leaf | node-extension)+)> <!ATTLIST pi-doc xml:lang (uk | en) #REQUIRED",
+      "fingerprint": "bbe6369819435a8179bffbbe6d2cfdb52457a3c39bd20bf7be7e19b8ec5226e7",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 2,
+      "anchor": "page-43-paragraph-2",
+      "statement": "UMA Meaning or value of the suffixes: ? : element must appear 0 or 1 time * : element must appear 0 or more time + : element must appear 1 or more times <none>: element must appear once and only once --> <!-- ................................................................... --> <!ELEMENT ua-envelope ( envelope )> <!ELEMENT envelope ( identifier, submission, submission-unit, applicant, agency, procedure, invented-name+, inn*, sequence, related-sequence+, submission-description )>",
+      "context": "Додаток 4 до Вимог до специфікації електронного формату загального технічного документа (eCTD) до Модуля 1 з рекомендаціями щодо подачі матеріалів реєстраційного досьє, періодично оновлюваних звітів з безпеки лікарських засобів (ПОЗБ), матеріалів досьє мастер - файлу на плазму (ПМФ) в електронному форматі загального технічного документа (eCTD) (пункт 3 розділу IV) Модуль DTD для конверта UA Модуля 1 (ua -envelope.mod) <!-- In the eCTD File Organisation: \"util/dtd/ua-envelope.mod\" Version 1.3 October 2026 Contributors: 2 Продовження додатку 4 <!-- ................................................................... --> <!ELEMENT identifier ( #PCDATA )> <!ELEMENT submission ( number )> <!ELEMENT number ( #PCDATA )> <!ELEMENT submission-unit EMPTY> <!ELEMENT applicant ( #PCDATA )> <!ELEMENT agency EMPTY> <!ELEMENT procedure EMPTY> <!ELEMENT invented-name ( #PCDATA )> <!ELEMENT inn ( #PCDATA",
+      "fingerprint": "bab381c4f3a8db72ad7d400a6db4f56ae5d995c507ce8376288838ad9886c744",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 3,
+      "anchor": "page-47-paragraph-3",
+      "statement": "2 Номер Назва UA Module 1 – DTD version 1.3 UA Модуль 1 – DTD версія 1.3 Елемент Файл m1/ua/ua-regional.xml Коментар The UA Regional XML instance including the envelope information. Note that the operation attribute for the ua-regional.xml should always be set to «new».",
+      "context": "1 Номер Назва UA Module 1 UA Модуль 1 Елемент m1-ua Директорія m1/ua Коментар Top level directory for the UA Module 1 as per ICH eCTD Specification Директорія верхнього рівня для UA Модуля 1 відповідно до специфікації ICH eCTD Приклад UA Регіональний XML, включаючи інформацію про конверт. Зауважте, що атрибут операції для ua - regional.xml завжди має бути встановлений на «new».",
+      "fingerprint": "4c6369f9d9051007f8d9be3667fbde3113cf76a103877925aaa98a232c19dbd3",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 4,
+      "anchor": "page-48-paragraph-1",
+      "statement": "3 Продовження додатку 5 Назва Cover letter Супровідний лист Елемент m1-0-cover Директорія m1/ua/10-cover Файл cover-VAR.EXT letter-VAR.EXT Коментар Filename for the Cover Letter composed of a fixed component «cover» and an optional variable component if required (e.g. cover- variationrationale.pdf). When only the cover letter is submitted in this directory the file name should be «cover.pdf».",
+      "context": "Single document correspondences e.g. Letter of Undertakings should be placed here with a fixed component «letter».",
+      "fingerprint": "8ca649e96f7a7999308f2833f8cf07d03c3514436623c1a53be06009cbc8d273",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 5,
+      "anchor": "page-48-paragraph-2",
+      "statement": "Single document correspondences e.g. Letter of Undertakings should be placed here with a fixed component «letter».",
+      "context": "3 Продовження додатку 5 Назва Cover letter Супровідний лист Елемент m1-0-cover Директорія m1/ua/10-cover Файл cover-VAR.EXT letter-VAR.EXT Коментар Filename for the Cover Letter composed of a fixed component «cover» and an optional variable component if required (e.g. cover- variationrationale.pdf). When only the cover letter is submitted in this directory the file name should be «cover.pdf». Назва файлу «Супровідний лист» складається з фіксованого компонента «cover» і необов’язкового змінного компонента, якщо потрібно (наприклад, cover - variationrationale.pdf). Якщо подано один супровідний лист в цій директорії, ім’я файлу має бути «cover.pdf».",
+      "fingerprint": "33b3b73ff2bedbc0856bdeeceaf8625b5314800c6470d83bb0466b51cd15fa3d",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 6,
+      "anchor": "page-48-paragraph-6",
+      "statement": "Filename for the Tracking table composed of a fixed component «tracking» and an optional variable component if required (e.g. tracking- general.pdf). When only the tracking document is submitted in this directory the file name should be tracking.pdf.",
+      "context": "5 Номер Назва Tracking table Таблиця відстеження Елемент m1-0-cover Директорія m1/ua/10-cover Файл tracking - VAR.EXT Коментар Tracking table for initial submission and for all further submissions. Таблиця відстеження для початкового подання та для всіх наступних подань. Ім’я файлу для таблиці відстеження складається з фіксованого компонента «tracking» та необов’язкового змінного",
+      "fingerprint": "94667d52032dd193213298b6eea332a2e23433c9d30e8771fc0404c07cc0821a",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 7,
+      "anchor": "page-49-paragraph-4",
+      "statement": "form-tablet.pdf). When only the Application Form is submitted in this directory the file name should be form.pdf.",
+      "context": "Filename for the Application Form composed of a fixed component «form» and an optional variable component to be used if required (e.g. Filenames for the Annexes to the Application Form composed of a fixed component “form - annex” and an optional variable component to be used if required (e.g. form-annex-01.pdf, form-annex-proofpayment.pdf).",
+      "fingerprint": "145091f1950a9daf68ff0fdf43fe76b51c9ec7c92a447cbf9c11edbb2f8825b4",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 8,
+      "anchor": "page-49-paragraph-6",
+      "statement": "The variable component, if used, should be a logical name and should be added without spaces Supportive documents, which are not part of any M2-5 section or Response to Questions, should be placed here.",
+      "context": "Filenames for the Annexes to the Application Form composed of a fixed component “form - annex” and an optional variable component to be used if required (e.g. form-annex-01.pdf, form-annex-proofpayment.pdf). Any updates to documents originating from M2-5 should replace the outdated version in its original location in M2-5. Supportive documents submitted as answers to questions should be placed in Module 1 Responses to Questions.",
+      "fingerprint": "56a38b6bd2e2a9943a7b848ab4ed8455a39cb6e87f9dd67cfea265ca3dc7342a",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 9,
+      "anchor": "page-49-paragraph-7",
+      "statement": "Any updates to documents originating from M2-5 should replace the outdated version in its original location in M2-5. Supportive documents submitted as answers to questions should be placed in Module 1 Responses to Questions.",
+      "context": "The variable component, if used, should be a logical name and should be added without spaces Supportive documents, which are not part of any M2-5 section or Response to Questions, should be placed here. Application Form only in Ukrainian language, annexes to forms can be in English.",
+      "fingerprint": "c2185ee7b7c220c95bf5a9f718db06615e1b6121260bc429b0d35fb61a2403b7",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 10,
+      "anchor": "page-61-paragraph-4",
+      "statement": "Each answer should be positioned in its separate document, numbered according to initial questions from regulator authority.",
+      "context": "35 Номер Найменування Responses to Questions Відповіді на зауваження Елемент m1-responses Директорія m1/ua/responses Файл responses-VAR.EXT Коментар Filename for responses to questions composed by a fixed component \"responses\" and an optional variable component to be used if needed (e.g. responses.pdf). Ім'я файлу для відповідей на запитання складається з фіксованого компоненту \"responses\" та необов'язкового змінного компоненту, який можна використовувати за потреби (наприклад, responses.pdf).",
+      "fingerprint": "dfbb3f68855510aaee54e80c66f3f19459dced656179b8b2a47b34f80519750f",
+      "review_status": "pending"
+    },
+    {
+      "ordinal": 11,
+      "anchor": "page-62-paragraph-5",
+      "statement": "38 Номер Найменування Елемент Директорія util/style Файл Коментар ICH specified location for eCTD style-sheet files. The stylesheet used shall be the version published in the applicable ICH/UA specification package.",
+      "context": "Розташування для файлів eCTD DTD, що визначене ICH. Note that the XML instance can only point to one style-sheet and that referencing a customised style-sheet will effectively prevent the agency using the official one. It is therefore recommended not to submit customised stylesheets.",
+      "fingerprint": "2d524d3f04ce45b3a03a23d974075652e74ce0f84b8ac2de5742f73326faec59",
+      "review_status": "pending"
+    }
+  ],
+  "retrieved_at": "2026-12-24T21:12:39.340Z"
+}
