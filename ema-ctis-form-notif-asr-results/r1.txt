@@ -1,0 +1,311 @@
+[Overview / row-6] 45847
+[Overview / row-7] EMA/297654/2021
+[Overview / row-8] Clinical Trials Information System (CTIS) programme
+[Overview / row-10] CTIS Structured data form - Notifications and Results
+[Overview / row-11] Sponsor support material
+[Overview / row-12] Last updated: 30 November 2026
+[Overview / row-15] This document provides guidance on the data fields Sponsors will fill in the 'Notifications', 'Results' and 'Clinical Study Report' sections in CTIS. This document contains screenshots of the system (CTIS software version 0.18.35.3).
+[Overview / row-17] Document layout overview
+[Overview / row-18] A. Each excel sheet is composed of the different notification forms available in the section 'Notifications', please see highlighted below:
+[Overview / row-23] B. In each excel sheets, 'fields' are distinguished from 'documents' through color coding
+[Overview / row-24] Colour code:
+[Overview / row-25] Documents to be uploaded
+[Overview / row-26] Data fields to be completed
+[Overview / row-42] Documents to be uploaded
+[Overview / row-50] Fields to be filled in
+[Overview / row-60] C. Each excel sheet will be composed by the following columns
+[Overview / row-62] ID | Reference of the data field
+[Overview / row-63] Field Type | Type of field (Header, Lookup list, Radio button, Text, Numeric, Document upload)
+[Overview / row-64] Field Name | Field name in CTIS
+[Overview / row-65] Field Description | Brief description of the field
+[Overview / row-66] Cardinality | Information on whether the data input in the field is 0, 1, or many
+[Overview / row-67] Conformance | Information on whether the field/document is Conditionally required, Optional, Mandatory, Read Only
+[Overview / row-68] Document format | Specific format (.PDF, .Doc, etc) in which the document may be uploaded, when applicable.
+[Overview / row-69] Publication | Information on whether the field/document will made public (yes/no)
+[Overview / row-72] D. Data fields and documents specifications
+[Overview / row-74] When populating clinical trial information in CTIS, the following points should be considered:
+[Overview / row-76] 1) As a general rule, there is a limitation of 4000 characters for manual data free-text fields. Nevertheless, there are certain fields following masked values, i.e. PIP number (EMEA-111111-PIP11-11)
+[Overview / row-77] or fields with smaller sizes. These are further detailed in the column " field description" of each text field.
+[Overview / row-79] 2) The lookup lists present in the different sections contain the CTIS list values number in the column "field description". Sponsors should refer to the "CTIS list values" document to see the elements
+[Overview / row-80] of each lookup list.
+[Overview / row-82] 3) According to the current functional specifications, the system will allow for a maximum attachment size of 50 MB per each clinical trial file (kindly note that the current software version allows a
+[Overview / row-83] maximum size of documents of 10 MB), 10 MB for Annual Safety Reports (ASR) documents and a maximum size of 220 GB for storage of a clinical trial.
+[Overview / row-85] 4) Documents submitted together with notifications are never subject to publication. Publication of results documents is specified in the relevant sheet
+[Overview / row-90] Notification submission confirmation
+[Overview / row-91] For each notification, the system will ask for submission confirmation. The process is shown below as an example:
+[Overview / row-109] Notifications related to trial and recruitment periods
+[Overview / row-110] In order to see the notifications related to trial and recruitment periods, the user will need to select it in the below dashboard in CTIS:
+[Overview / row-119] 1. Start of trial notification
+[Overview / row-141] 2. End of trial notification
+[Overview / row-217] 3. Restart of trial notification
+[Overview / row-240] 4. Temporary halt notification
+[Overview / row-297] 5. Start of recruitment notification
+[Overview / row-320] 6. End of recruitment notification
+[Overview / row-342] 7. Restart of recruitment notification
+[Overview / row-363] Information related to the End of trial in EEA, Anticipated date of summary results and Global End of trial
+[Overview / row-365] The availability to submit the anticipated date of summary results information and the Global End of Trial notification is conditional.
+[Overview / row-366] i.e: the Update results date form will be activated as soon as the sponsor submits the first End of Trial MSC.
+[Overview / row-381] Submit ASR | 6. Screenshot of Clinical trial Search in ASR Submisstion (step 2), last sheet of the present document
+[Overview / row-382] 1. Screenshot of the 'ASR Submission' section | 2. Screenshot of the step 1 - 'ASR Submission' section | 3. Screenshot of the step 2 - 'ASR Submission' section | 4. Screenshot of the step 3 - 'ASR Submission' section | 5. Screenshot of the step 4 - 'ASR Submission' section
+[Overview / row-417] Unexpected event notification
+[Overview / row-469] Serious breach notification
+[Overview / row-516] Urgent safety measure notification
+[Overview / row-559] 3rd Country Inspectorate Inspection notification
+[Overview / row-594] Clinical Study Report
+[Start trial / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Start trial / row-3] Start of trial notification
+[Start trial / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[Start trial / row-5] N01 | Form: Start of trial notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Start trial / row-6] N01.01 | Field: Country | Confirmation box | The MSC(s) involved in the notification must be selected. | 1 or many | Mandatory | _ | Yes | Data fields to be completed
+[Start trial / row-7] N01.02 | Field: Start of trial date | Date | Include the start of trial date. | 1 | Mandatory | _ | Yes
+[Start trial / row-8] N01.03 | Document: Start of trial - Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[End trial / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[End trial / row-3] End of trial notification
+[End trial / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[End trial / row-5] N02 | Form: End of start of trial notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[End trial / row-6] N02.01 | Field: Country | Confirmation box | The MSC(s) involved in the notification must be selected. | 1 or many | Mandatory | _ | Yes | Data fields to be completed
+[End trial / row-7] N02.02 | Field: End of the clinical trial date | Date | Include the end of trial date. | 1 | Mandatory | _ | Yes
+[End trial / row-8] N02.03 | Field: The clinical trial has been early terminated | Confirmation box | Confirm if the trial has been early terminated | 1 | Mandatory | _ | Yes
+[End trial / row-9] N02.04 | Section: Early termination | Header | 1 | Read-only | _ | _
+[End trial / row-10] N02.04.01 | Field: Has the clinical trial been early terminated for reasons of change of subjects safety and/or benefit-risk balance? | Radio button (yes/no) | Indicate if the trial has been early terminated for reasons of change of subjects safety and/or benefit-risk balance | 1 | Conditionally required | _ | No
+[End trial / row-11] N02.04.02 | Field: Reasons of change of subjects safety and/or benefit-risk balance | Text | Limitation of 4000 characters. | 1 | Conditionally required | _ | No
+[End trial / row-12] N02.04.03 | Field: Reason for the early termination | Lookup list: Early Termination Reason | If in the previous question your answer is yes, select among the lookup list the reason for the eardly termination. CTIS list values number 18. | 1 | Conditionally required | _ | Yes
+[End trial / row-13] N02.04.04 | Field: Explanations for the early termination | Text | Limitation of 4000 characters. | 1 | Optional | _ | No
+[End trial / row-14] N02.04.05 | Field: Follow-up measure for subjects | Text | Indicate the follow-up measures for subjects. Limitation of 4000 characters. | 1 | Optional | _ | No
+[End trial / row-15] N2.05 | Section: Anticipated date of summary of results. The submission of this form will end the clinical trial in all EEA countries for which the clinical trial was authorised. It is therefore required to also submit the anticipated date of summary of results as part of this form. | Header | 1 | Read-only | _ | _
+[End trial / row-16] N2.05.01 | Field: Anticipated date of summary of results | Date | Mandatory | _ | No
+[End trial / row-17] N2.05.02 | Field: All, partial or no results submitted | Lookup list: all results / partial results / no results | Results submission. CTIS list values number 120. | 1 | Mandatory | _ | No
+[End trial / row-18] N2.05.03 | Field: Justification that the results are to be later than the specific timeframe | Lookup list: late results justification | Indicate justification for late results. CTIS list values number 45. | 1 | Optional | _ | No
+[End trial / row-19] N2.05.04 | Field: Justification that the results are to be later than the specific timeframe | Text | Limitation of 4000 characters. | 1 | Optional | _ | No
+[End trial / row-20] N2.06 | Document: End of trial - Related documents | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[Restart trial / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Restart trial / row-3] Restart of trial notification
+[Restart trial / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[Restart trial / row-5] N03 | Form: Restart of trial notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Restart trial / row-6] N03.01 | Field: Countries | Confirmation box | The MSC(s) involved in the notification must be selected. | 1 or many | Mandatory | _ | Yes | Data fields to be completed
+[Restart trial / row-7] N03.02 | Field: Restart of trial date | Date | Include the restart of trial date. | 1 | Mandatory | _ | Yes
+[Restart trial / row-8] N03.03 | Document: Restart of trial - Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[Temporary halt / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Temporary halt / row-3] Temporary halt notification
+[Temporary halt / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[Temporary halt / row-5] N04 | Form: Temporary halt notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Temporary halt / row-6] N04.01 | Field: Countries | Confirmation box | The MSC(s) involved in the notification must be selected. | 1 or many | Mandatory | _ | Yes | Data fields to be completed
+[Temporary halt / row-7] N04.02 | Field: Temporary halt date | Date | Include the date of temporary halt. | 1 | Mandatory | _ | Yes
+[Temporary halt / row-8] N04.03 | Field: Planned restart of trial date | Date | Planned restart of trial date | 1 | Optional | _ | Yes
+[Temporary halt / row-9] N04.04 | Field: Has the trial been halted for reasons of change of subjects safety and/or change of the benefit-risk balance? | Radio button (yes/no) | 1 | Mandatory | _ | Yes
+[Temporary halt / row-10] N04.05 | Field: Reasons of change of subjects safety and/or benefit-risk balance | Text | Limitation of 4000 characters. | 1 | Conditionally required | _ | Yes
+[Temporary halt / row-11] N04.06 | Field: Reason for the temporary halt | Lookup list: Temporary Halt Reason | Reason for the temporary halt. CTIS list values number 51. | 1 or many | Mandatory | _ | Yes
+[Temporary halt / row-12] N04.07 | Field: Explanation for the temporary halt | Text | Explanation for the temporary halt. Limitation of 4000 characters. | 1+G12:G14 | Optional | Yes
+[Temporary halt / row-13] N04.08 | Field: Follow-up measures (including for subjects) | Text | Follow-up measures (including for subjects). Limitation of 4000 characters. | 1 | Optional | _ | Yes
+[Temporary halt / row-14] N04.09 | Field: Treatment has been stopped | Confirmation box | 1 | Mandatory | _ | Yes
+[Temporary halt / row-15] N04.10 | Field: Number of subjects still receiving treatment | Numeric | Number of subjects still receiving treatment | 1 | Conditionally required | _ | Yes
+[Temporary halt / row-16] N04.11 | Document: Temporary halt- Related documents | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[Start recruitment / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Start recruitment / row-3] Start of recruitment notification
+[Start recruitment / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[Start recruitment / row-5] N05 | Form: Start of recruitment notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Start recruitment / row-6] N05.01 | Field: Country | Confirmation box | The MSC(s) involved in the notification must be selected. | 1 or many | Mandatory | _ | Yes | Data fields to be completed
+[Start recruitment / row-7] N05.02 | Field: Start of recruitment date | Date | Include the start of recruitment date. | 1 | Mandatory | _ | Yes
+[Start recruitment / row-8] N05.03 | Document: Start of recruitment - Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[End recruitment / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[End recruitment / row-3] End of recruitment notification
+[End recruitment / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[End recruitment / row-5] N06 | Form: End of recruitment notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[End recruitment / row-6] N06.01 | Field: Country | Confirmation box | The MSC(s) involved in the notification must be selected. | 1 or many | Mandatory | _ | Yes | Data fields to be completed
+[End recruitment / row-7] N06.02 | Field: End of recruitment date | Date | Include the end of recruitment date. | 1 | Mandatory | _ | Yes
+[End recruitment / row-8] N06.03 | Document: End of recruitment - Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[Restart recruitment / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Restart recruitment / row-3] Restart of recruitment notification
+[Restart recruitment / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[Restart recruitment / row-5] N07 | Form: Restart of recruitment notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Restart recruitment / row-6] N07.01 | Field: Countries | Confirmation box | The MSC(s) involved in the notification must be selected. | 1 or many | Mandatory | _ | Yes | Data fields to be completed
+[Restart recruitment / row-7] N07.02 | Field: Restart of recruitment date | Date | Include the restart of recruitment date. | 1 | Mandatory | _ | Yes
+[Restart recruitment / row-8] N07.03 | Document: Restart of recruitment - Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[Global EoT / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Global EoT / row-3] Global end of trial notification
+[Global EoT / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[Global EoT / row-5] N12 | Form: Global End of Trial notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Global EoT / row-6] N12.01 | Field: Global End of Trial date | Date | Include the global end of trial date. | 1 | Mandatory | _ | Yes | Data fields to be completed
+[Global EoT / row-7] N12.02 | Document: Related documents | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[ASR Submission / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[ASR Submission / row-3] Annual Safety Report (ASR)
+[ASR Submission / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[ASR Submission / row-5] Submit ASR | Header | _ | 1 | Read only | _ | _ | Documents to be uploaded
+[ASR Submission / row-6] ASR00 | Section: Step 0 - ASR Type | Header | _ | 1 | Read only | _ | Data fields to be completed
+[ASR Submission / row-7] ASR00.01 | Field: Select the type of ASR you are submitting | Boolean: - Substance Group - centric - Clinical Trial - centric | Indicates whether the ASR is SG-centric or CT-centric; determines the content of Section 2 | 1 | Mandatory | _
+[ASR Submission / row-8] ASR01.01 | Section: Step 1 - Substance Group Detail | Header | _ | 1 | Read only
+[ASR Submission / row-9] ASR01.01.01 | Dialogue Box: Select the CT(s) of your substance group selection | Text | _ | 1 | Read only
+[ASR Submission / row-10] ASR01.01.02 | Field: SG Name | Text | _ | 1 | Read only
+[ASR Submission / row-11] ASR01.02 | Section: Step 1 - Clinical Trial detail | Header | _ | 1 | Read only
+[ASR Submission / row-12] ASR01.02.01 | Field: EU CT number | Text | _ | 1 | Read only
+[ASR Submission / row-13] ASR02 | Section: Step 2 - Sponsor information | Header | _ | 1 | Read only
+[ASR Submission / row-14] ASR02.01 | Subsection: Organisation details of the selected sponsor(s) | Header | _ | 1 | Read only
+[ASR Submission / row-15] ASR02.01.01 | Field: This ASR is a consolidated report following a co-development agreement | Boolean - Yes/No | 1 | Mandatory
+[ASR Submission / row-16] ASR02.01.02 | Field: Are any of the sponsors or co-sponsors commercial | Boolean - Yes/No | Indicates whether the sponsors or co-sponsors are commercial or non-commercial | 1 | Mandatory
+[ASR Submission / row-17] ASR02.01.03 | Field: Other organisation responsible for ASR submission ”Select Applicant” | Lookup list | Search functionality to query OMS | 1 | Mandatory
+[ASR Submission / row-18] ASR02.01.04 | Field: Organisation Name | Text | Sponsor organisational name coming from OMS Repeated for each sponsor | 1 | Read Only
+[ASR Submission / row-19] ASR02.01.05 | Field: Address | Text | Address of the sponsor's organisation coming from OMS. Limitation of 100 characters. Repeated for each sponsor | 1 | Read only
+[ASR Submission / row-20] ASR02.01.06 | Field: Org ID | Text | Org ID of Sponsor coming from OMS Repeated for each sponsor | 1 | Read Only
+[ASR Submission / row-21] ASR02.01.07 | Field: Loc ID | Text | Loc ID of Sponsor coming from OMS Repeated for each sponsor | 1 | Read Only
+[ASR Submission / row-22] ASR02.01.08 | Field: Post Code | Text | Post code of the sponsor's organisation coming from OMS Repeated for each sponsor | 1 | Read only
+[ASR Submission / row-23] ASR02.01.09 | Field: City | Text | Town/City of the sponsor's organisation coming from OMS Repeated for each sponsor | 1 | Read only
+[ASR Submission / row-24] ASR02.01.10 | Field: Country | Text | Country of the sponsor's organisation coming from OMS Repeated for each sponsor | 1 | Read only
+[ASR Submission / row-25] ASR02.02 | Field: Contact details for ASR submission | Header | _ | 1 | Read only
+[ASR Submission / row-26] ASR02.02.01 | Field: Full name | Text | Shown for Applicant (selected among Sponsors or via search pop-up). Limitation of 100 characters. | 1 | Mandatory
+[ASR Submission / row-27] ASR02.02.02 | Field: Email address | Text | Shown for Applicant (selected among Sponsors or via search pop-up). Limitation of 100 characters. | 1 | Mandatory
+[ASR Submission / row-28] ASR02.02.03 | Field: Secondary Email address | Text | Shown for Applicant (selected among Sponsors or via search pop-up). Limitation of 100 characters. | 0 or 1 | Optional
+[ASR Submission / row-29] ASR02.02.04 | Field: Phone Number | Numeric | Shown for Applicant (selected among Sponsors or via search pop-up). Limitation of 15 characters, only numbers and the '+' symbol are allowed. | 1 | Mandatory
+[ASR Submission / row-30] ASR02.03.01 | Field: Use invoice address different from the correspondence address? | Confirmation box | 1 | Optional
+[ASR Submission / row-31] ASR02.03.02 | Field: If the invoice address is Member State specific, please enter the information in the Cover Letter | Text | Read-only | 0 or 1
+[ASR Submission / row-32] ASR02.03.03 | Field: Invoice information added to Cover Letter? | Radio button | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-33] ASR02.03.04 | Field: Address | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No Limitation of 100 characters. | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-34] ASR02.03.05 | Field: Post Code | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-35] ASR02.03.06 | Field: City | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-36] ASR02.03.07 | Field: Country | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-37] ASR02.03.08 | Field: Email | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-38] ASR02.03.09 | Field: Phone Number | Numeric | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No Limitation of 15 characters, only numbers and the '+' symbol are allowed.
+[ASR Submission / row-39] ASR02.02.03 | Field: Secondary Email address | Text | Shown for Applicant (selected among Sponsors or via search pop-up). Limitation of 100 characters. | 0 or 1 | Optional
+[ASR Submission / row-40] ASR02.02.04 | Field: Phone Number | Numeric | Shown for Applicant (selected among Sponsors or via search pop-up). Limitation of 15 characters, only numbers and the '+' symbol are allowed. | 1 | Mandatory
+[ASR Submission / row-41] ASR02.03.01 | Field: Use invoice address different from the correspondence address? | Confirmation box | 1 | Optional
+[ASR Submission / row-42] ASR02.03.02 | Field: If the invoice address is Member State specific, please enter the information in the Cover Letter | Text | Read-only | 0 or 1
+[ASR Submission / row-43] ASR02.03.03 | Field: Invoice information added to Cover Letter? | Radio button | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-44] ASR02.03.04 | Field: Address | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No Limitation of 100 characters. | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-45] ASR02.03.05 | Field: Post Code | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-46] ASR02.03.06 | Field: City | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-47] ASR02.03.07 | Field: Country | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-48] ASR02.03.08 | Field: Email | Text | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No | 0 or 1 | Conditionally mandatory
+[ASR Submission / row-49] ASR02.03.09 | Field: Phone Number | Numeric | Displayed if “Field: Use invoice address different from the correspondence address?” is ticked AND “Field: Invoice information added to Cover Letter?” = No Limitation of 15 characters, only numbers and the '+' symbol are allowed.
+[ASR Submission / row-50] ASR03 | Section: Step 3 - ASR Reporting Period details | Header | _ | 1 | Read only
+[ASR Submission / row-51] ASR03.01 | Field: Please populate one of the below two fields (i.e. Development International Birth Date or International Birth Date) | Text | 1 | Read only
+[ASR Submission / row-52] ASR03.02 | Field: Development International Birth Date | Date | Either Development International Birth Date or International Birth Date is filled; also both are allowed | 0 or 1 | Conditionally required
+[ASR Submission / row-53] ASR03.03 | Field: International Birth Date | Date | Either Development International Birth Date or International Birth Date is filled: also both are allowed | 0 or 1 | Conditionally required
+[ASR Submission / row-54] ASR03.04 | Field: ASR reporting period | Date | From & To | 1 | Mandatory
+[ASR Submission / row-55] ASR03.05 | Field: Substantial Modification on RSI has been submitted during the reporting period? | Boolean | Yes/No | 1 | Mandatory
+[ASR Submission / row-56] ASR03.06 | Field: Provide EU CT Number of first SM with new RSI version | Text | To be displayed in case “Field: Substantial Modification on RSI has been submitted during the reporting period?” equals “Yes”. | 0 or 1 | Conditionally required
+[ASR Submission / row-57] ASR03.07 | Field: Provide version number of latest approved RSI | Text | To be displayed in case “Field: Substantial Modification on RSI has been submitted during the reporting period?” equals “Yes”. | 0 or 1 | Conditionally required
+[ASR Submission / row-58] ASR03.08 | Field: During the reporting period ASR includes | Lookup list: ASR reporting period | Dropdown with possible values: - Treatment not started yet - No SAE - No SAR - New signals or concerns or risks for the product - Actions taken for safety reasons in the reporting period - Vulnerable population (like pediatrics, pregnant, breastfeeding, incapacitated participants) - First in class - None of the other options above - Other | 1 or many | Mandatory
+[ASR Submission / row-59] ASR03.09 | Field: If 'Other', provide other item description | Text | Only show field in case ‘Other’ was selected in previous field. Limitation of 500 characters. | 0 or 1 | Conditionally required
+[ASR Submission / row-60] ASR04 | Section: Step 4 - Supporting Documents and Submit | Header | _ | 1 | Read only
+[ASR Submission / row-61] ASR04.01 | Document: ASR document | Document upload | 1 or many | Mandatory
+[ASR Submission / row-62] ASR04.02 | Document: SmPC | Document upload | 1 or many | Optional
+[ASR Submission / row-63] ASR04.02.01 | Dialogue box: if the SmPC includes RSI and not submitted as part of the ASR document | Dialogue box | _ | 1 | Read only
+[ASR Submission / row-64] ASR04.03 | Document: Investigator Brochure | Document upload | 1 or many | Optional
+[ASR Submission / row-65] ASR04.03.01 | Dialogue box: if the Investigator Brochure includes RSI and not submitted as part of the ASR document | Dialogue box | _ | 1 | Read only
+[ASR Submission / row-66] ASR04.04 | Document: Other documents (e.g. cover letter) | Document upload | 1 or many | Optional
+[ASR Submission / row-67] ASR04.05 | Subsection: Submit | Header | _ | 1 | Read only
+[ASR Submission / row-68] ASAR04.05.01 | Field: I, on behalf of the sponsor, confirm that the: 1. Information provided is complete 2. Attached documents contain an accurate account of the information available 3. The Sponsor declares that the Annual Safety Report is prepared and hereby submitted to the Agency in accordance with Article 43 of Regulation (EU) No 536/2014 and all other applicable legal provisions. | Text | _ | 1 | Read only
+[ASR Submission / row-69] ASAR04.05.02 | Field: RSI Document(s) have been uploaded (old and new version where applicable) | Boolean | Yes/No | 1 | Mandatory
+[ASR Submission / row-70] ASAR04.05.03 | Field: I agree with the above statements | Boolean | Yes/No | 1 | Mandatory
+[Unexpected event notification / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Unexpected event notification / row-3] Unexpected event notification
+[Unexpected event notification / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication | Cat 1 Adults (no PIP) | Cat 1 Paediatrics and/or PiP | Cat 2 Integrated Phase 1&2 | Cat 2 and Cat 3
+[Unexpected event notification / row-5] N08 | Form: Unexpeted event notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Unexpected event notification / row-6] N08.01 | Field: Sponsor internal identifier | Text | Sponsor internal identifier. Limitation of 20 characters. | 1 | Optional | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment | Data fields to be completed
+[Unexpected event notification / row-7] N08.02 | Field: Date of becoming aware of unexpected event | Date | Date of becoming aware of the unexpected event. | 1 | Optional | _ | Yes | Y - At 30 months after end in EU/EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-8] N08.03 | Field: Was the date of becoming aware of the unexpected event the same as the date of the unexpected event? | Confirmation box | 1 | Mandatory | _ | No | N/A | N/A | N/A | N/A
+[Unexpected event notification / row-9] N08.04 | Field: Date of unexpected event | Date | Date of the unexpected event. | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-10] N08.05 | Field: Country(ies) where the unexpected event occurred | Lookup list | Country(ies) where the unexpected event occurred. | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-11] N08.06 | Field: Medical product(s) associated | Lookup list | The list will show the medical products involved in the clinical trial. | 1 or many | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-12] N08.07 | Field: Active substance(s) associated | Lookup list | The list will show the active substance(s) involved in the clinical trial. | 1 or many | Optional | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-13] N08.08 | Field: Device(s) associated | Lookup list | The list will show the device(s) involved in the clinical trial. | 1 or many | Optional | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-14] N08.09 | Field: Clinical procedure(s) associated | Text | Limitation of 4000 characters. | 1 | Optional | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-15] N08.10 | Field: Other | Text | Limitation of 4000 characters. | 1 | Optional | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-16] N08.11 | Field: Description of the event | Text | Limitation of 4000 characters. | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-17] N08.12 | Field: Description of the measures taken | Text | Limitation of 4000 characters. | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Unexpected event notification / row-18] N08.13 | Document: Notification supporting documentation | Document upload | 1 or many | Optional | .PDF/A | No
+[Unexpected event notification / row-19] N08.14 | Document: Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[Serious Breach / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Serious Breach / row-3] Serious breach notification
+[Serious Breach / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication | Cat 1 Adults (no PIP) | Cat 1 Paediatrics and/or PiP | Cat 2 Integrated Phase 1&2 | Cat 2 and Cat 3
+[Serious Breach / row-5] N09 | Form: Serious breach notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Serious Breach / row-6] N09.01 | Field: Sponsor internal identifier | Text | Sponsor internal identifier. Limitation of 20 characters. | 1 | Optional | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment | Data fields to be completed
+[Serious Breach / row-7] N09.02 | Field: Date of becoming aware of the serious breach | Date | Date of becoming aware of the serious breach | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-8] N09.03 | Field: Was the date of becoming aware of the serious breach the same as the date of the serious breach? | Confirmation box | 1 | Optional | _ | No | N/A | N/A | N/A | N/A
+[Serious Breach / row-9] N09.04 | Field: Date of serious breach | Date | Date of serious breach | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-10] N09.05 | Field: Select affected countries | Lookup list | Indicate the affected countries. CTIS list values numbers 2 and 99. | 1 or many | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-11] N09.06 | Field: Details of the site where the serious breach occurred | Lookup list | Indicate the site where the serious breach occurred. The list will show the sites involved in the clinical trial. | 1 or many | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-12] N09.06.01 | Field: Type of organisation | Lookup list | CTIS list values number 119. | 1 or many | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-13] N09.07 | Field: Breach category | Lookup list | CTIS list values number 9. | 1 or many | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-14] N09.08 | Field: Area(s) impacted by the serious breach | Lookup list | CTIS list values number 8. | 1 or many | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-15] N09.08.01 | Field: Other | Text | Provide description of the other area impacted by the serious breach. Limitation of 4000 characters. | 1 | Optional | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-16] N09.09 | Field: Description of serious breach and impacts on trial | Text | Limitation of 4000 characters. | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-17] N09.10 | Field: Actions taken and planned (including timelines) to investigate and correct the breach and to prevent the reoccurrence of that or a similar breach | Text | Limitation of 4000 characters. | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-18] N09.11 | Field: Has the occurrence of the serious breach impacted subjects safety and/or benefit-risk balance? | Radio button (yes/no) | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-19] N09.11.01 | Field: Reasons of change of subjects safety and/or benefit-risk balance | Text | Limitation of 4000 characters. | 1 | Conditionally required | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Serious Breach / row-20] N09.12 | Document: Notification supporting documentation | Document upload | 1 or many | Optional | .PDF/A | No | N/A | N/A | N/A | N/A
+[Serious Breach / row-21] N09.13 | Document: Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No | N/A | N/A | N/A | N/A
+[Urgent safety measure / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Urgent safety measure / row-3] Urgent safety measure notification
+[Urgent safety measure / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication | Cat 1 Adults (no PIP) | Cat 1 Paediatrics and/or PiP | Cat 2 Integrated Phase 1&2 | Cat 2 and Cat 3
+[Urgent safety measure / row-5] N10 | Form: Urgent safety measure notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Urgent safety measure / row-6] N10.01 | Field: Sponsor internal identifier | Text | Sponsor internal identifier. Limitation of 20 characters. | 1 | Optional | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment | Data fields to be completed
+[Urgent safety measure / row-7] N10.02 | Field: Date of implementation of the urgent safety measure | Date | Date of implementation of the urgent safety measure | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Urgent safety measure / row-8] N10.03 | Field: Is the urgent safety measure in response to a reported unexpected event, SUSAR or Other? | Radio button | Select among options (Unexpected event, SUSAR or Other) | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Urgent safety measure / row-9] N10.03.01 | Field: Unexpected event unique identifier | Confirmation box | Unexpected event unique identifier | 1 | Conditionally required | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Urgent safety measure / row-10] N10.03.02 | Field: World wide unique identifier of SUSAR | Text | World wide unique identifier of SUSAR. | 1 | Conditionally required | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Urgent safety measure / row-11] N10.04 | Field: Description of the event that triggered the urgent safety measure | Text | Description of the event that triggered the urgent safety measure. Limitation of 4000 characters. | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Urgent safety measure / row-12] N10.05 | Field: Description of the measures taken | Text | Description of the measures taken. Limitation of 4000 characters. | 1 | Mandatory | _ | Yes | Y - At 30 months after end EEA & assessment complete | Y - at MSC Assessment | Y - at MSC Assessment | Y - at MSC Assessment
+[Urgent safety measure / row-13] N10.06 | Document: Notification supporting documentation | Document upload | 1 or many | Optional | .PDF/A | No | N/A | N/A | N/A | N/A
+[Urgent safety measure / row-14] N10.07 | Document: Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No | N/A | N/A | N/A | N/A
+[3rd Country Inspectorate Inspec / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[3rd Country Inspectorate Inspec / row-3] 3rd country inspectorate inspection notification
+[3rd Country Inspectorate Inspec / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[3rd Country Inspectorate Inspec / row-5] N11 | Form: 3rd country inspectorate inspection notification | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[3rd Country Inspectorate Inspec / row-6] N11.01 | Field: Sponsor internal identifier | Text | Sponsor internal identifier. Limitation of 20 characters. | 1 | Optional | _ | No | Data fields to be completed
+[3rd Country Inspectorate Inspec / row-7] N11.02 | Field: Date of inspection | Date | 1 | Mandatory | _ | No
+[3rd Country Inspectorate Inspec / row-8] N11.03 | Field: Regulatory authority country conducting the inspection | Lookup list | List that contains all counties in the world. CTIS list values number 99. | 1 | Mandatory | _ | No
+[3rd Country Inspectorate Inspec / row-9] N11.04 | Field: Details of the site where the serious breach occurred | Lookup list | The list will show the sites involved in the clinical trial. | 1 | Mandatory | _ | No
+[3rd Country Inspectorate Inspec / row-10] N11.04.01 | Field: Type of organisation | Lookup list: Organisation Type Role | CTIS list values number 94. | 1 | Mandatory | _ | No
+[3rd Country Inspectorate Inspec / row-11] N11.05 | Document: Inspection report | Document upload | 1 | Mandatory | .PDF/A | No
+[3rd Country Inspectorate Inspec / row-12] N11.06 | Document: Supporting information | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[Results & CSR submission / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Results & CSR submission / row-3] Submission of Intermediate summary of results, Final summary of results, lay person summary
+[Results & CSR submission / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication | Cat 1 Adults (no PIP) | Cat 1 Paediatrics and/or PiP, Cat 2 and Cat 3
+[Results & CSR submission / row-5] R01 | Form: Trial results | Header | _ | _ | _ | _ | Documents to be uploaded
+[Results & CSR submission / row-6] R01.01 | Section: Summary of results | Header
+[Results & CSR submission / row-7] R01.01.01 | Field: Title | Text | Title of results document | 1 | Mandatory | _ | Yes, if referred to Final results | Y - At 30 months after end of trial in EU/EEA & submission of final results | Upon submission | Data fields to be completed
+[Results & CSR submission / row-8] R01.01.02 | Field: Version type | Lookup list | Intermediate or Final results | 2 | Mandatory | _ | Yes, if referred to Final results | Y - At 30 months after end of trial in EU/EEA & submission of final results | Upon submission
+[Results & CSR submission / row-9] R01.01.03 | Document: Intermediate Summary of results | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No | N/A | N/A
+[Results & CSR submission / row-10] R01.01.04 | Document: Final Summary of results | Document upload | 1 or many | Mandatory | .PDF/A .Doc /.Docx JPEG PNG | Yes | Y - At 30 months after end of trial in EU/EEA & submission of lay person summary of results | Upon submission
+[Results & CSR submission / row-11] R02.01 | Section: Layperson ummary of results | Header
+[Results & CSR submission / row-12] R02.01.01 | Field: Title | Text | Title of results document | 1 | Mandatory | _ | Yes | Y - At 30 months after end of trial in EU/EEA & submission of lay person summary of results | Upon submission
+[Results & CSR submission / row-13] R02.01.02 | Field: Version type | Prefilled | Final results | 1 | _ | _ | Yes | Y - At 30 months after end of trial in EU/EEA & submission of lay person summary of results | Upon submission
+[Results & CSR submission / row-14] R02.01.03 | Document: Layperson summary of results | Document upload | 1 or many | Mandatory | .PDF/A .Doc /.Docx JPEG PNG | Yes | Y - At 30 months after end of trial in EU/EEA & submission of lay person summary of results | Upon submission
+[Results & CSR submission / row-15] Submission of Clinical Study report
+[Results & CSR submission / row-16] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication | Cat 1 Adults (no PIP) | Cat 1 Paediatrics and/or PiP, Cat 2 and Cat 3
+[Results & CSR submission / row-17] CSR01 | Form: Clinical Study report | Header
+[Results & CSR submission / row-18] CSR01.01 | Field: EU CT Number | Text | EU CT number | 1 | Mandatory | _ | Yes | Upon submission | Upon submission
+[Results & CSR submission / row-19] CSR01.02 | Field: MAA procedure outcome | Text | Marketing Authorisation Application outcome (authorised, withdrawn etc) | 1 or many | Mandatory | _ | Yes | Upon submission | Upon submission
+[Results & CSR submission / row-20] CSR01.03 | Field: Date of procedure outcome | Text | Date of procedure outcome | 1 | Mandatory | _ | Yes | Upon submission | Upon submission
+[Results & CSR submission / row-21] CSR01.04 | Field: Procedure Type | Text | National / Central procedure | 1 or many | Mandatory | _ | Yes | Upon submission | Upon submission
+[Results & CSR submission / row-22] CSR01.05 | Field: Procedure number(MAA reference ID) | Text | Marketing Authorisation Application reference ID | 1 | Mandatory | _ | Yes | Upon submission | Upon submission
+[Results & CSR submission / row-23] CSR01.06 | Document: Clinical Study Report | Document upload | 1 or many | Mandatory | .PDF/A .Doc /.Docx | Yes | Upon submission | Upon submission
+[Update results date / row-1] EU Clinical Trial dossier structure data with reference to document uploads
+[Update results date / row-3] Update results date form
+[Update results date / row-4] ID | Field Name | Field Type | Field Description | Cardinality | Conformance | Document format | Publication
+[Update results date / row-5] N13 | Form: Anticipated date of summary of results | Header | 1 | Read-only | _ | _ | Documents to be uploaded
+[Update results date / row-6] N13.01 | Field: Anticipated date of summary of result | Date | Mandatory | _ | No | Data fields to be completed
+[Update results date / row-7] N13.02 | Field: All, partial or no results submitted | Lookup list: all results / partial results / no results | Results submission. CTIS list values number 120. | 1 | Mandatory | _ | No
+[Update results date / row-8] N13.03 | Field: Justification that the results are to be later than the specific timeframe | Lookup list | CTIS list values number 45. | 1 | Optional | _ | No
+[Update results date / row-9] N13.04 | Field: Justification that the results are to be later than the specific timeframe | Text | Limitation of 4000 characters. | 1 | Optional | _ | No
+[Update results date / row-10] N13.05 | Field: Justification for update | Text | Limitation of 4000 characters. | 1 | Optional | _ | No
+[Update results date / row-11] N13.06 | Document: Related documents | Document upload | 1 or many | Optional | .PDF/A .Doc /.Docx JPEG PNG | No
+[ASR - Clinical trials Search / row-1] Annual Safety Report - Clinical trial Search
+[ASR - Clinical trials Search / row-2] ID | Field Name | Field Type | Field Description | Cardinality | Conformance
+[ASR - Clinical trials Search / row-3] ASRS01 | Section: Clinical trials search | Header | This section represents the search criteria required to search for associated clinical trials | 1 or many | Optional | To complete the Associated clinical trials section:
+[ASR - Clinical trials Search / row-4] ASRS01.01 | Field: Product name | Text | Limitation of 200 characters. | 1 | Optional | 1.The user completes search criteria
+[ASR - Clinical trials Search / row-5] ASRS01.02 | Field: Active substance | Text | Limitation of 200 characters. | 1 | Optional | 2. The user selects the required information according to the search presented
+[ASR - Clinical trials Search / row-6] ASRS01.03 | Field: ATC Code | Format XNNXXNN | ATC | 1 | Optional
+[ASR - Clinical trials Search / row-7] ASRS01.04 | Field: Pharmaceutical form | Lookup list (XEVMPD) | 1 | Optional
+[ASR - Clinical trials Search / row-8] ASRS01.05 | Field: Strenght | Text | Limitation of 20 characters. | 1 | Optional
+[ASR - Clinical trials Search / row-9] ASRS01.06 | Field: EU MP number | Text | Unique identifier assigned to the medicinal product authorised or unauthorised. This number corresponds to the EV code. Limitation of 20 characters. | 1 | Optional
+[ASR - Clinical trials Search / row-10] ASRS01.07 | Field: Marketing Authorisation Number | Text | Limitation of 20 characters. | 1 | Optional
+[ASR - Clinical trials Search / row-11] ASRS01.08 | Field: EU substance number | Text | Limitation of 200 characters. | 1 | Optional
+[ASR - Clinical trials Search / row-12] ASRS01.09 | Field: EU CT number | Numeric | The identification number of the clinical trial. | 1 | Optional
+[ASR - Clinical trials Search / row-13] ASRS01.10 | Field: Medical condition | Text | 1 | Optional
+[ASR - Clinical trials Search / row-14] ASRS01.11 | Field: Member States | Lookup list | CTIS list values number 2. | 1 | Optional
+[ASR - Clinical trials Search / row-15] ASRS01.12 | Field: Status | Lookup list | CTIS list values number 52c. | 1 | Optional
+[ASR - Clinical trials Search / row-16] ASRS01.13 | Field: Sponsor | Text | 1 | Optional
+[ASR - Clinical trials Search / row-17] ASRS02 | Search results | Header | This section represents the results retrieved from the EudraCT or CTIS database | 1 | Read only
+[ASR - Clinical trials Search / row-18] ASRS.02.01 | Field: Title of the clinical trial | Text | _ | 1 | Read only
+[ASR - Clinical trials Search / row-19] ASRS.02.02 | Field: EU CT number | Text | _ | 1 | Read Only
