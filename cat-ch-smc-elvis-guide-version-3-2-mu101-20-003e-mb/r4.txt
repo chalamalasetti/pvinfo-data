@@ -1,0 +1,857 @@
+    Information sheet
+    Guidance for Industry electronic exchange of ICSRs through ElViS
+
+
+    Identification number:                          MU101_20_003
+
+    Version:                                        4.0
+
+    Valid from:                                     21.12.2026
+
+
+
+
+Swissmedic | Hallerstrasse 7 | 3012 Berne | www.swissmedic.ch | Tel. +41 58 414 08 00 | anfragen@swissmedic.ch
+List of contents
+1         Terms, definitions, abbreviations .....................................................................................4
+2            Introduction .......................................................................................................................4
+3            Goal ....................................................................................................................................5
+4            General information...........................................................................................................5
+4.1          Deviations............................................................................................................................5
+5            Electronic exchange / reporting of ICSRs ........................................................................6
+6            What is ElViS? ...................................................................................................................7
+7            Conditions for the use of the Swissmedic Portal and ElViS ...........................................7
+7.1          Terms of Use .......................................................................................................................7
+7.2          Conditions ...........................................................................................................................8
+8            Short description of main ElViS functionalities ............................................................10
+9            Additional documents / Attachments .............................................................................10
+10           Use of nullFlavor flags and GVP Module VI Addendum II.............................................11
+11           Notes on individual sections in ElViS 2.0 ......................................................................11
+11.1         Welcome page / Manage Drafts ........................................................................................12
+11.2         General .............................................................................................................................12
+11.3         Sender ...............................................................................................................................12
+11.4         Reporter ............................................................................................................................13
+11.5         Report Duplicate ................................................................................................................13
+11.6         Linked Report ....................................................................................................................13
+11.7         Literature Reference ..........................................................................................................13
+11.8         Study Identification ............................................................................................................13
+11.9         Patient ...............................................................................................................................14
+11.10        Product ..............................................................................................................................14
+11.11        Event .................................................................................................................................15
+11.12        Assessment .......................................................................................................................15
+11.13        Test ...................................................................................................................................15
+11.14        Summary ...........................................................................................................................15
+11.15        Additional Documents ........................................................................................................15
+12           Screenshots of ElViS 2.0 .................................................................................................16
+12.1         Overview ...........................................................................................................................16
+12.2         Creating and submitting a new report ................................................................................17
+12.3         Validation function .............................................................................................................17
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                                                                   2 /23
+12.4         Downloading documents ...................................................................................................18
+13           Message function ............................................................................................................19
+14           Export ...............................................................................................................................21
+15           Support.............................................................................................................................21
+15.1         General questions .............................................................................................................21
+15.2         Problems during submission ..............................................................................................22
+15.3         System unavailability / Critical deadlines ...........................................................................22
+16           Basic conditions ..............................................................................................................22
+16.1         Time frames ......................................................................................................................22
+16.2         Location .............................................................................................................................22
+17           Relevant documents........................................................................................................22
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                                                                 3 /23
+1            Terms, definitions, abbreviations
+
+1.1          Glossary
+
+ ACK/ACK-Log                  Acknowledgment/Acknowledgment-Log. Receipt automatically generated by
+                              receiver after uploading an E2B into the Drug Safety System
+ ADR                          Adverse Drug Reaction
+ AERS                         Adverse Event Reporting System
+ AxMP                         Authorised Medicinal Product
+ AGOV                         Swiss Digital Identity System
+ CET                          Central European Time
+ E2B                          Electronic to Business – ICH Standard for electronic transmission of adverse
+                              drug reactions in XML format
+ eIAM                         Electronic Identity and Access Management
+ ElViS                        Electronic Vigilance System
+ EMA                          European Medicines Agency
+ FUP                          Follow-Up Report
+ GUI                          Graphical User Interface
+ GVP                          Good Pharmacovigilance Practices
+ ICH                          International Conference on Harmonisation of Technical Requirements for
+                              Registration of Pharmaceuticals for Human Use (ICH)
+ ICSR                         Individual Case Safety Report
+ IMP                          Investigational Medicinal Product
+ KLV                          Clinical Trials Division of Swissmedic (Klinische Versuche)
+ MAH                          Marketing Authorisation Holder
+ MDN                          Message Disposition Notification
+ PASS                         Post-Authorisation Safety Study
+ PV                           Pharmacovigilance
+ SUSAR                        Suspected Unexpected Serious Adverse Reactions
+ TPA                          Therapeutic Products Act
+ TPO                          Therapeutic Products Ordinance
+ WHO-UMC                      World Health Organization — Uppsala Monitoring Centre
+ XML                          Extended mark-up language
+
+2            Introduction
+
+This guidance is intended to assist all MAHs in preparing the electronic exchange of Individual Case
+Safety Reports (ICSRs) with Swissmedic via the Swissmedic Electronic Vigilance System (ElViS). It
+will be regularly updated to reflect development and the experience gained.
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                         4 /23
+3            Goal
+
+This document describes the requirements for MAHs to participate in the E2B (R2.1) and E2B(R3)
+electronic exchange of ICSRs between Swissmedic and MAHs (bidirectional) and provides guidance
+on the technical and procedural standards applied by Swissmedic.
+
+4            General information
+
+The following table summarises relevant deviations from EMA business rules when post-marketing
+ICSRs are submitted to Swissmedic in E2B(R3) format via the B2B gateway and ElViS 2.0,
+respectively.
+
+4.1          Deviations
+
+    EU Individual Case
+   Safety Report (ICSR)                          Europe                             Switzerland
+  Implementation Guide
+ Page 5                             EudraVigilance (EV) Reports can      Swissmedic Drug Safety System
+                                    be submitted only electronically     Reports can be submitted only
+                                                                         electronically
+                                                                         Exception: marketing
+                                                                         authorisation holders (MAHs)
+                                                                         based outside Switzerland (see
+                                                                         Swissmedic website for further
+                                                                         details)
+ Page 7                             EV Post-Authorisation and Clinical   Only Post-Authorisation Module
+                                    Trial Module                         Currently no Clinical Trial Module
+                                                                         (SUSARs from notified studies
+                                                                         are reported to KLV, for
+                                                                         exceptions see Information sheet
+                                                                         Safety Reporting in clinical trials)
+ Page 8                             Notification periods 15 days         Notification periods 15 days
+                                    (serious) or 90 days (non-serious)   (serious) or 60 days (non-serious)
+ Page 9                             Message flow in the EU network       No message flow in the EU
+                                                                         network
+ Page 13                            EVWEB and WEB Trader                 ElViS is an alternative to the B2B
+                                                                         gateway for the exchange of
+                                                                         ISCRs between MAH and
+                                                                         Swissmedic
+ Page 14                            Registration and test process for    Specific registration and test
+                                    gateway users                        process for gateway users
+ Page 24                            Data exchange between EV and         No data exchange with other
+                                    national authorities                 authorities
+ Page 26                            SUSARs from clinical studies are     SUSARs from notified clinical
+                                    documented in the Clinical Trial     studies are reported to KLV
+                                    Module of EV                         (see Information sheet Safety
+                                                                         Reporting in clinical trials)
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                            5 /23
+ Page 29                            Literature monitoring for selected   Literature monitoring is the
+                                    substances                           responsibility of the marketing
+                                                                         authorisation holder
+ Page 29 & 99                       Duplicates: master case procedure    Duplicates: Swissmedic's
+                                                                         procedure for duplicates will be
+                                                                         published at a later date
+ Page 38                            Causality assessment is not          For requirements regarding the
+                                    mandatory for post-authorisation     medical assessment of ICSRs,
+                                    ICSRs                                see FAQ on Swissmedic website
+ General deviation:                 One ICH ICSR batch can contain       One ICH ICSR batch can contain
+ several different pages in         one or more safety reports (ICSRs)   only one safety report (ICSRs)
+ the guide
+
+
+
+5            Electronic exchange / reporting of ICSRs
+
+Electronic transmission of ICSRs is a two-way process which affects only the reporting mechanism.
+The legal reporting requirement does not change (see Art. 58-59 TPA and Art. 61-66 TPO).
+According to the legislation, MAHs are required to submit the following Individual Case Safety
+Reports (ICSRs), also referred to as safety reports, to Swissmedic:
+
+    ▪  All Swiss spontaneous serious ICSRs and non-serious unexpected ICSRs (including ICSRs
+       from observational / non-interventional studies, PASS, registries, compassionate use, etc.)
+    ▪ Abuse
+    ▪ Medication errors and “near misses” on an individual basis, with a focus on possible risk
+       minimisation
+    ▪ Lack of efficacy according to the respective FAQ on the Swissmedic website
+    ▪ For category A clinical trials, i.e. with products marketed in Switzerland used according to the
+       marketing authorisation, notification requirements are specified in the FAQs published by
+       Swissmedic Pharmacovigilance (Art. 59 paragraphs 1, 2 and 3 TPA (SR 812.21))
+    ▪ SUSARs or other reportable reactions occurring with an AxMP, which is authorised in
+       Switzerland, originates from the Swiss market and is used according to the local label.
+This note for guidance does not apply to SUSARs of investigational medicinal products (IMPs) or
+SUSARs/other reportable reactions of AxMPs that do not meet the criteria specified above.
+
+To be valid for reporting to Swissmedic, an ICSR must fulfil four minimum reporting criteria: an
+identifiable reporter, an identifiable patient, a reaction and a suspected medicinal product. Patient
+identifiers according to the EMA: at least one patient identifier is required to indicate that a patient
+exists. This is met through the completion of at least one of the following data elements: ICH E2B
+(R3) D.1, D.1.1.1, D.1.1.2, D.1.1.3, D.1.1.4, D.2.1, D.2.2a, D.2.2.1a, D.2.3 or D.5. At least one of
+these patient identifier data elements should be different from “UNK”, “ASKU” or “NASK”, since these
+nullFlavors in any of the patient identifier data elements do not indicate that a patient exists.
+Similarly, use of a text string “UNK” in the patient initials does not indicate the existence of a patient.
+
+See also: EU Individual Case Safety Report (ICSR)1 Implementation Guide
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                          6 /23
+The complete information for an ICSR that is available to the sender should be reported in the
+structured fields and in the narrative. Any supporting information related to the case must be
+sufficiently described within the ICSR and should be listed in section C.1.6.1.r.1 (document list),
+C.4.r./C.4.r.1 (literature reference) or the narrative (H/H.1).
+
+In addition, whenever more recent important information on an individual case is submitted (e.g.
+follow-up information, ICSR highlighted for nullification, ICSR highlighted as Amendment), the
+complete (entire) information on the case must be provided and not just partial information, e.g.
+changes or updates. For those ICSRs that are highlighted for nullification or amendment (“Report
+Nullification” or “Report Amendment”, C.1.11.1, set to “nullified” or “amended”), the reasons for
+nullification or amendment must also be indicated (C.1.11.2). Information on the amendment should
+be identifiable in the case narrative (data element H.1)
+
+For ICSRs arising from literature, the literature reference must be placed in section C.4.r./C.4.r.1 and
+formatted using the Vancouver citation style, regardless of source type (journal article, book,
+conference proceeding or electronic publication). The article must be uploaded in C.4.r.1. (see
+chapter 10.7).
+
+The maximum total size of an ICSR including attachments is currently 25 MB. For attachments, the
+file size is restricted to 15 MB.
+
+
+6            What is ElViS?
+
+Swissmedic provides an adverse event reporting tool called the Electronic Vigilance System (ElViS),
+which allows the reporting of ICSRs by direct insertion of data or by uploading of XML files in a two-
+way process. There are two different versions of ElViS: one for MAHs and one for HCPs. This
+guidance only applies to MAHs.
+ElViS is an alternative to the Swissmedic PV Gateway to exchange ICSRs. If needed, Swissmedic
+can help you determine which option best meets your requirements.
+Currently, the updated ElViS version (ElViS 2.0) allows the upload of XML files in E2B R2.1 and R3
+format. When uploading R2.1 files, data are displayed in the graphical user interface (GUI) and
+additional data fields must be filled in to comply with the R3 format. The validation process indicates
+the data fields that need to be additionally completed. The report will then be submitted to the
+Swissmedic database in the R3 format.
+Swissmedic sends ICSRs to MAHs via ElViS in the E2B format. ElViS for MAHs is in English.
+
+7            Conditions for the use of the Swissmedic Portal and ElViS
+
+7.1          Terms of Use
+
+The current version of the Terms of Use, which ElViS users are required to read and sign, can be
+found on the Swissmedic website.
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                        7 /23
+7.2          Conditions
+
+The MAH must be registered on the Swissmedic Portal. Access is possible for all companies holding
+an establishment licence for the manufacture and distribution of medicinal products on the Swiss
+market. MAHs interested in using ElViS are requested to fill out the application for a user account
+and sign a user agreement to access the system.
+
+Steps for MAH registration:
+   1. Webform on eGov Portal – access and user administration
+   2. The IT Service Desk creates contract for the Swissmedic Portal
+   3. Company signs the contract and delegates a Partner-Administrator
+   4. The IT Service Desk creates the Partner-Administrator account
+
+
+
+
+To use the ELVIS application, you will need
+   ▪ An AGOV user account to verify your identity/authorisation (see here for more information)
+   ▪ You will receive an e-mail with your onboarding code to associate your AGOV user account
+      with the applications released in the eIAM portal (such as ElViS)
+   ▪ Brief instructions for your onboarding:
+          o You will receive an onboarding e-mail containing a personal registration link. Using this
+              link, you can sign in via AGOV, after which you will be prompted to enter the code
+              provided in the onboarding e-mail.
+          o You are now in the MyAccount self-service area, where you can view and, if
+              necessary, update your personal information.
+          o Log out of MyAccount and open www.gate.swissmedic.ch/elvis. Select AGOV and sign
+              in with your AGOV account. After successful login, you will be able to access ElViS.
+
+How an administrator can set up a new ElViS user in the eIAM Portal
+  1. To create a new user, go to the MyAccount self-service area
+      https://www.portal.eiam.admin.ch, log in with AGOV and select “User Management” and
+      “Delegated Management”.
+  2. First-time users log in and after software updates, they must accept the Terms and Conditions
+      and click continue.
+  3. Select the unit (company) from the “Unit selection” menu and then confirm your selection by
+      clicking “Continue”.
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                   8 /23
+    4. Click the “Add New User” button and enter the user details in the window that appears, and
+       confirm the information.
+    5. User Administrators must assign the following roles/permissions to the users (direct-insert,
+       MAH and private OR file-upload, MAH and private).
+
+Two company administrators have to be appointed by the MAH (administrator and deputy). The
+company administrators are the primary contact persons within the company and are responsible for
+managing all other users in the company (self-administration).
+Please note that an e-mail address must be registered in ElViS for notifications and, consequently,
+for the successful transmission of ISCRs.
+This must be carried out by the company administrator, who must also ensure that the contact
+information is up to date. Swissmedic recommends registering a generic e-mail address to which all
+staff responsible for ElViS have access.
+
+
+
+
+The ElViS user obtains all reports from Swissmedic via ElViS. Two file formats are provided:
+   ▪ XML to upload the information directly into their own AERS
+   ▪ PDF to see all the information directly
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                    9 /23
+8            Short description of main ElViS functionalities
+
+ElViS is a reporting platform to transmit ICSRs to and receive them from Swissmedic. ElViS is not a
+database. However, in ElViS 2.0 up to ten reports can be temporarily saved in the “Manage Drafts”
+section.
+Initial reports can be submitted by uploading E2B files or inserting the data directly via the GUI.
+Follow-up reports can be submitted by uploading the file containing the initial report and making the
+necessary adjustments to the data. Initial reports, including attachments and queries, are stored in
+the system for a limited period of six weeks. It is the responsibility of each MAH to handle and
+administrate the reports (ICSRs, acknowledgements, etc.) by downloading all information locally into
+its own system.
+In addition, an implemented messaging function can be used to ask questions for reports that have
+been sent (see chapter 12). (Please do not use the messaging function for technical enquiries, back-
+reporting or follow-up case information). The user receives automatic confirmation for various actions
+by e-mail.
+
+The Swissmedic pharmacovigilance database is E2B-compatible according to the EMA Business
+rules. Therefore, no major difficulties regarding E2B interpretation are expected. Safety and
+acknowledgement messages have to follow the content and format of the respective ICH guidelines.
+
+MedDRA coding is required for some data fields in ElViS (e.g. diagnoses, reactions or indications).
+Swissmedic will not provide the MAHs with a pull down or a popup displaying the MedDRA terms.
+The user must insert the MedDRA terms copied from its own MedDRA browser. Further information
+is available at http://www.meddra.org/
+
+9            Additional documents / Attachments
+
+The sender of an ICSR can add documents to the ICSR to provide supplementary information.
+These documents are provided as in-line data transmitted using the encapsulated data type.
+
+Please note that for MAHs sending ICSRs, literature articles must be uploaded as encoded
+attachments in the “Literature Reference” section (C.4.r.2) and not in the “Additional Documents”
+section. Please refrain from sending literature articles via e-mail. If translations of original articles into
+English or a Swiss national language are only available later than the initial report, they should be
+sent as an encoded attachment (C.4.r.2) to an amendment or follow-up report.
+
+When the sender has a clinical document other than a literature article provided by a primary source
+(e.g. autopsy reports, ECG strips, chest X-ray, or photographs, etc), then C.1.6.1 should be “true”
+and a description of that document is required in C.1.6.1.r.1. Furthermore, an electronic version of
+that document can be attached to the ICSR in C.1.6.1.r.2
+However, additional documents should not be routinely attached to ICSRs but only at the request of
+the receiver on a case-by-case basis or where the correct medical interpretation of the ICSR can
+only be made with access to the attachment(s).
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                            10 /23
+  Supported         File type              Media type (values)
+  file types
+  PDF              Portable                application/pdf
+                   Document
+                   Format
+  JPEG/JPG         Joint                   image/jpeg
+                   Photographic
+                   Experts Group
+  TXT              Text file               text/plain
+  RTF              Rich text file          text/rtf
+  TIFF/TIF         Tagged Image            image/tiff
+                   File Format
+  Doc              Word document           application/msword
+  Docx             Office Open             application/vnd.openxmlformatsofficedocument.wordprocessing
+                   XML (ISO/IEC            ml.document
+                   29500) word-
+                   processing
+  XLS              Excel document          application/vnd.ms-excel
+  XLSX             Office Open             application/vnd.openxmlformatsofficedocument.spreadsheetml.s
+                   XML (ISO/IEC            heet
+                   29500)
+                   spreadsheet
+  DICOM            Digital Imaging         application/dicom
+                   and
+                   Communications
+                   in Medicine
+
+
+
+10           Use of nullFlavor flags and GVP Module VI Addendum II
+
+Regarding the use of nullFlavor flags, the requirements set out in GVP Module VI Addendum II
+Masking of personal data in individual case safety reports submitted to EudraVigilance have been
+applicable in Switzerland since 1 August 2026. See: Good pharmacovigilance practices (GVP) |
+European Medicines Agency (EMA). This applies both to ICSRs submitted to Swissmedic and to
+ICSRs sent by Swissmedic.
+
+11           Notes on individual sections in ElViS 2.0
+
+Reports submitted to Swissmedic via ElViS must comply with the E2B(R3) standard. For details, see
+the respective ICH and EMA guidance documents. (EMA implementation guide E2B R3; GVP Module
+VI Addendum II – Masking of personal data in ICSRs for EudraVigilance).
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                       11 /23
+The following sub-chapters describe specific data elements which, in Swissmedic’s experience, can
+cause problems when entering data. However, this is not a comprehensive explanation of all data
+elements in E2B R3.
+
+11.1         Welcome page / Manage Drafts
+
+Up to ten draft submissions may be stored in ElViS. For reports submitted to Swissmedic, the
+following files are made available:
+     ▪ ACK PDF
+     ▪ ACK XML E2B(R2.1)
+     ▪ ACK XML E2B(R3)
+     ▪ External printout PDF
+     ▪ MDN PDF
+     ▪ Report XML E2B(R2.1)
+     ▪ Report XML E2B(R3)
+After these files have been downloaded as a ZIP archive, they will be deleted from ElViS overnight.
+Submitted cases will be automatically deleted after 42 days. Responsibility for downloading and
+retaining notifications rests with the MAH.
+ICSRs submitted by Swissmedic to the respective MAH are listed under “Received Reports”.
+
+11.2         General
+
+C.1.4 Date first received and C.1.5 Date receipt most recent info: The fields are automatically
+populated with the current date and, where necessary, may be amended by the MAH to reflect the
+date on which the report was received by the MAH. In the case of a follow-up (FUP), field C.1.4 can
+no longer be modified, and field C.1.5 must be corrected manually.
+C.1.9.1 Other Case Identifiers in Previous Transmissions: This field should contain either a “Yes” or
+“No information” value. It indicates whether other versions of the case already exist under different
+case numbers. If “Yes” is selected, the corresponding case numbers should be entered in field
+C.1.9.1.r.2 under Report Duplicate.
+C.1.11.1 Report Nullification / Amendment: For those ICSRs that are highlighted for nullification
+(C.1.11.1 Report Nullification set to “nullified”), the reasons for nullification must also be indicated
+(C.1.11.2). Please note the difference between an amendment and a follow-up. When a previously
+transmitted ICSR contains information that must be changed, for example to correct erroneous data
+entry or to retransmit attachments, you can amend a submission. An amendment is different from a
+follow-up, which adds new information. The system prevents the submission of a follow-up report
+(FUP) for a nullified case. An appropriate notification is displayed to the user. Should additional
+information subsequently become available, a new case must be created.
+
+11.3         Sender
+
+No further explanations.
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                       12 /23
+11.4         Reporter
+
+C.2.r.2.4 Reporter’s City and C.2.r.2.5 Reporter’s State or Province: According to GVP Module VI
+Addendum II, data related to these data elements should not be masked or be left blank by senders
+when available.
+C.2.r.3 Reporter’s Country: Please select either Switzerland or Liechtenstein.
+
+11.5         Report Duplicate
+
+C.1.9.1.r.2 Report Duplicate: Use the Worldwide Unique Case Identification Number when entering
+data in this field.
+
+11.6         Linked Report
+
+C.1.10.r Identification Number of the Report Which Is Linked to This Report: Reasons for linking
+reports include, but are not limited to, a mother/parent-child pair where both had events/reactions,
+siblings with common exposure, several reports involving the same patient or several similar reports
+from the same reporter (cluster). The reason for the linkage between ICSRs should be provided in
+H.4.
+
+11.7         Literature Reference
+
+For ICSRs arising from literature, the adequate/correct reference must be placed in the section
+C.4.r/C.4.r.1/C.4.r.2 (Literature Reference and Encoded Attachment). For all submitted literature
+articles, the literature reference (data element C.4.r.1) must be formatted using the Vancouver citation
+style. This requirement applies without exception and must be adhered to across all submissions,
+regardless of source type (journal article, book, conference proceeding or electronic publication). The
+electronic version of the document (e.g. journal article) should be attached to the ICSR in C.4.r.2
+(Encoded Attachment) rather than in C.1.6.1.r.2.
+
+Because documents might not be available at the time of ICSR reporting, encoded attachments can
+be transmitted separately from the ICSR transmission. When the sender transmits an attachment
+later, the original ICSR along with all the same medical information captured in E2B(R3) data
+elements is retransmitted as an “amendment”. If the data elements in E2B(R3) have changed, then
+the ICSR with attachment is transmitted as a follow-up.
+
+11.8         Study Identification
+
+Please note that only reports originating from Category A studies, as well as SUSARs and other
+reportable adverse reactions associated with specific AxMPs (see chapter 4), are subject to reporting
+to the PV section of Swissmedic via ElViS and B2B gateway.
+C.5.4 Study Type Where Reaction(s) / Event(s) Were Observed: To align with E2D(R1) requirements
+three new values for the code list for the field will be amended in due course. The new values are:
+    ▪ Patient Support Program
+    ▪ Market Research Program
+    ▪ Organised Data Collection System with source data from a digital platform
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                     13 /23
+11.9         Patient
+
+For a report to be considered valid with respect to patient information and eligible for transmission, at
+least one of the following data fields must be completed:
+    ▪ D.1 Patient (name or initials)
+    ▪ D.1.1.1 Patient Medical Record Number(s) and Source(s) of the Record Number (GP Medical
+         Record Number)
+    ▪ D.1.1.2 Patient Medical Record Number(s) and Source(s) of the Record Number (Specialist
+         Record Number)
+    ▪ D.1.1.3 Patient Medical Record Number(s) and Source(s) of the Record Number (Hospital
+         Record Number)
+    ▪ D.1.1.4 Patient Medical Record Number(s) and Source(s) of the Record Number (Investigation
+         Number)
+    ▪ D.2.1 Date of Birth
+    ▪ D.2.2a Age at Time of Onset of Reaction / Event (number)
+    ▪ D.2.2.1a Gestation Period When Reaction / Event Was Observed in the Foetus (number)
+    ▪ D.2.3 Patient Age Group (as per reporter)
+    ▪ D.5 Sex
+In this context, the requirements set out in the GVP Module VI Addendum II – Masking of personal
+data in individual case safety reports submitted to EudraVigilance must also be taken into account.
+Furthermore, in Swissmedic’s view, a valid assessment of a case is only possible if information
+regarding the patient’s gender and age is available.
+
+11.10        Product
+
+G.k.1 Characterisation of Drug Role: In E2B(R3) a medicinal product can also be classified as “not
+administered”. This may be relevant, for example, in connection with medication errors, where a
+medicinal product other than the prescribed product was administered.
+G.k.4.r.7 Batch Number: This is a compulsory field that must be filled in with at least a nullFlavor.
+G.k.9.i.4 Did reaction recur on re-administration?: This data element indicates both if the patient was
+rechallenged with the drug and the known outcome. It should not be coded if it was not reported
+whether or not a rechallenge was done.
+G.k.10.r Additional Information on Drug: This data element captures additional information pertinent to
+the case that is not covered by other sections above. The following selection of terms is available:
+1=Counterfeit
+2=Overdose
+3=Drug taken by the father
+4=Drug taken beyond expiry date
+5=Batch and lot tested and found within specifications
+6=Batch and lot tested and found not within specifications
+7=Medication error
+8=Misuse
+9=Abuse
+10=Occupational exposure
+11=Off-label use
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                      14 /23
+11.11        Event
+
+In E2B(R3), seriousness is assessed at the level of each individual reaction. By default, all
+seriousness criteria are set to “No Information”. For reactions classified as serious, the applicable
+seriousness criterion or criteria must be updated to “Yes”.
+
+11.12        Assessment
+
+With regard to the medical assessment of ICSRs, the relevant FAQ available on the Swissmedic
+website should be consulted. For the classification of causality, Swissmedic recommends the use of
+the WHO-UMC causality assessment algorithm. However, the free-text field also permits the entry of
+alternative causality assessments.
+
+11.13        Test
+
+Relevant tests and investigation results must be entered in the designated structured fields using the
+appropriate coded values. Free-text entry should only be used where no suitable structured field is
+available.
+
+11.14        Summary
+
+For the free-text fields within the “Summary” section, E2B(R3) permits a greater maximum number of
+characters than previous E2B message specifications. For details regarding “Narrative Case
+Summary and Further Information” see GVP Module VI (VI.C.6.2.2.4.).
+
+11.15        Additional Documents
+
+Documents made available by a primary source (e.g. autopsy reports, ECG strips, chest X-rays or
+photographs, etc.) can be attached using additional documents. However, additional documents
+should not be routinely attached to ICSRs but only at the request of the receiver on a case-by-case
+basis or where the correct medical interpretation of the ICSR can only be made with access to the
+attachment(s).
+
+ Supported file types           File type                          Media type (values)
+ PDF                            Portable Document Format           application/pdf
+ JPEG/JPG                       Joint Photographic Experts Group   image/jpeg
+ TXT                            Text file                          text/plain
+ RTF                            Rich text file                     text/rtf
+ TIFF/TIF                       Tagged Image File Format           image/tiff
+ Doc                            Word document                      application/msword
+ Docx                           Office Open XML (ISO/IEC 29500)    application/vnd.openxmlformats-
+                                word-processing                    officedocument.wordprocessing
+                                                                   ml.document
+ XLS                            Excel document                     application/vnd.ms-excel
+ XLSX                           Office Open XML (ISO/IEC 29500)    application/vnd.openxmlformats-
+                                spreadsheet                        officedocument.spreadsheetml.s
+                                                                   heet
+ DICOM                          Digital Imaging and                application/dicom
+                                Communications in Medicine
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                          15 /23
+12           Screenshots of ElViS 2.0
+
+12.1         Overview
+
+
+
+
+Figure 1: Using grid actions, you can add or remove columns, adjust the width and height of the rows, and export the list to
+Excel. These can be selected individually in each section and the settings adjusted accordingly. Using the buttons next to
+each report, you can edit, download or delete them.
+
+
+
+
+Figure 2: In the “Received Reports” section, you can use the buttons next to each report to download them as a ZIP file or
+delete them. Alternatively, you can click on the report number (magnifying glass), which will open the “Report data” view
+(see below for details).
+
+
+
+
+Figure 3: The buttons in “Sent Reports” allow you to view the submission status of the ICSR. It is also possible to create a
+FUP directly or to download the report and save it locally. You can also delete the report or download it as a ZIP file.
+Alternatively, you can click on the report number (magnifying glass), which will open the “Report data” view (see below for
+details).
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                                           16 /23
+12.2         Creating and submitting a new report
+
+
+
+
+Figure 4: These functions allow initial reports to be created with the ”Direct insert” function or to be uploaded (“File Upload”),
+and a follow-up report to be generated based on a file from an initial report.
+
+
+
+
+Figure 5: Here you can see the various tabs described in earlier chapters (chapter 10 and its sub-chapters).
+
+12.3         Validation function
+
+The validation function immediately highlights any entries that still need to be made or have been
+entered incorrectly. Clicking on the validation error will take you directly to the relevant field or section
+where an entry is still required or has been entered incorrectly.
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                                               17 /23
+                                                 Figure 6: Validation function
+
+12.4         Downloading documents
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                   18 /23
+Figure 7: The documents can either be downloaded directly as a ZIP file from the overview or individually by clicking on the
+report number, which opens “Report data”, where the individual files are listed. Note: A follow-up report can be created
+directly by clicking “Create follow-up report”.
+
+Once the case has been sent, the status is displayed accordingly. There are four possible statuses: “Sent”, “Submitted”,
+“Acknowledged” and “Failed”. If the status is “Failed”, the case is not considered to have been submitted. The error must be
+identified and corrected by the MAH, and the case must be resubmitted. The error is displayed in the “Acknowledgement”
+section.
+
+The “Acknowledgement” section displays the acknowledgement code and any error messages relating to the ICSR. CA –
+Commit Accept (the ICSR message has been successfully loaded) or CR – Commit Reject (the ICSR message contains a
+fatal error that prevents the ICSR from being loaded).
+
+
+13           Message function
+
+The Message function in ElViS 2.0 enables the sender and the recipient to submit a query regarding
+a specific ICSR that has been transmitted. This functionality is intended exclusively for case-related
+enquiries. Technical issues should continue to be reported to it@swissmedic.ch, while general
+pharmacovigilance questions should, after consultation of the Swissmedic website, be directed to
+vigilance@swissmedic.ch. The Message function is also not intended for the submission of follow-up
+information.
+Requests submitted by Swissmedic to the MAH should be reviewed and answered as promptly as
+possible. Likewise, Swissmedic endeavours to process and respond to all queries without undue
+delay.
+Messages submitted in error or used for purposes outside the intended scope of this functionality
+may be closed by Swissmedic without being processed or answered.
+
+There are various statuses that a message can have within the messaging function. They are briefly
+explained below:
+
+Action required: The enquiry was initiated or responded to by Swissmedic. In this context, the MAH
+is expected to take the appropriate measures (e.g. responding to the enquiry or archiving the
+documents, as the message thread has been closed).
+
+Waiting for reply: The query was initiated by the MAH, or the MAH responded to such from
+Swissmedic. The MAH is awaiting a response from Swissmedic.
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                                          19 /23
+Closed: The message thread or query has been closed by Swissmedic. Please note that once a
+thread or query has been closed, it cannot be reopened by the MAH. If further communication is
+required, another message should be used by the MAH.
+
+All: All messages are listed here, regardless of their current status.
+
+
+
+
+                                                 Figure 8: Message function
+
+
+
+
+ Figure 9: Please note that once the message has been closed and the associated ZIP folder downloaded, the message is
+                                                   deleted overnight.
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                                   20 /23
+14           Export
+
+  The Swissmedic drug safety system uses MedDRA terminology (e.g. for indications, reactions, etc).
+
+  In order to be able to comply with the revised EMA business rules for preparing and processing
+  ICSRs, a validation tool based on the EMA business rules is implemented in the Swissmedic system
+  (see chapter 11.3).
+  The exported files are checked against the EMA business rules (see chapter 16). Some fields,
+  however, cannot be validated or are not relevant.
+
+
+  The table below outlines these exceptions:
+
+
+   E2B(R3) - Field               Name                                 Comments
+   N.1.1                         Type of Message in batch
+   N.1.1.CSV                     Type of Message in batch code
+                                 system version
+                                                                      Only one message header (N.2.r.) inside
+   N.1.2                         Batch Number                         a batch wrapper accepted
+   N.1.3                         Batch Sender Identifier
+   N.1.4                         Batch Receiver Identifier
+   N.1.5                         Date of Batch Transmission
+   C.5.1.r.1                     Study Registration Number            Not relevant
+   C.5.1.r.2                     Study Registration Country           Not relevant
+   G.k.9.i.2.r.2.E U.1           EU Method of Assessment
+
+   G.k.9.i.2.r.1.E U.1           EU Source of Assessment
+                                                                      See FAQ on Swissmedic requirements
+                                                                      for medical assessments of ICSRs
+   G.k.9.i.2.r.2.E U.1           EU Method of Assessment
+   G.k.9.i.2.r.3.E U.1           EU Result of Assessment
+
+   N.2.r.3                       Message Receiver Identifier          The Swissmedic identifier is “SM” for
+   N.2.r.2                       Message Sender Identifier            production
+   C.2.r.2.5                     reporterstate reporterpostcode       Not relevant
+   C.2.r.2.6
+
+With regard to the masking and omission of data fields, see chapter 9 and GVP Module VI Addendum II (GVP Module VI
+Addendum II – Masking of personal data in ICSRs for EudraVigilance)
+
+15           Support
+
+15.1         General questions
+
+For general questions regarding system usage, processes or data requirements, please contact
+it@swissmedic.ch. To ensure a timely response, include sufficient details about your request and,
+where applicable, reference the relevant submission or process.
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                               21 /23
+15.2         Problems during submission
+
+If you encounter technical issues during the submission process, please verify that all required
+information has been entered correctly and that the submitted files meet the applicable format
+requirements. If the issue persists, please contact it@swissmedic.ch and provide a description of the
+problem, including any error messages or screenshots where possible.
+
+15.3         System unavailability / Critical deadlines
+
+If the system is unavailable, please first review all applicable deadlines. If any deadlines are at
+immediate risk and the system remains unavailable for more than five days, please contact
+vigilance@swissmedic.ch.
+
+16           Basic conditions
+
+16.1         Time frames
+
+Times are in accordance with the standards used within Switzerland (CET).
+
+16.2         Location
+
+The services will be provided within the premises of the respective participant:
+
+▪    PharmApp Solutions GmbH, Erkrath, Germany
+▪    Swissmedic, Bern, Switzerland
+▪    MAH, MAH city, MAH country
+
+
+17           Relevant documents
+
+▪    E2B(R3) ICSR Specification and Related Files: ICH Official web site : ICH
+▪    E2B (R3) Step 5 Electronic transmission of individual case safety reports (ICSRs) - data elements
+     and message specification - implementation guide (europa.eu)
+▪    EU Individual Case Safety Report (ICSR)1 Implementation Guide (europa.eu)
+▪    The XSD schema location for ICSRs:
+     http://eudravigilance.ema.europa.eu/XSD/multicacheschemas/MCCI_IN200100UV01.xsd
+▪    GVP Module VI Addendum II – Masking of personal data in ICSRs for EudraVigilance
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                        22 /23
+Change history
+  Version    Valid and      Description, comments (by author)                               Authors’
+             binding as                                                                     initials
+             of:
+                                                                                            ahv, irs,
+  4.0        21.12.2026     Major update in relation to the launch of ElViS 2.0             stt, zed,
+                                                                                            zma
+
+  3.2        07.07.2021     No ElViS training (chapter 9)                                   bes
+
+                            New minor version created and revision interval renewed by 24
+  3.1        30.04.2021                                                                     dei
+                            months. No changes to the content of the document.
+
+  3.0        16.10.2019     Document updated                                                bop
+
+  2.0        04.09.2018     Document adapted formally, new address in footer                lc
+
+                            New QM ident: MU101_20_003e_MB
+  1.0        27.02.2018                                                                     feh
+                            Old QM ident: MU101_21_003e_MB
+
+  2.0        02.07.2015     Modification in chapter 9 (Training)                            lc
+
+                                                                                            lc, kch,
+  1.0        29.09.2014     New document                                                    sgu
+
+
+
+
+MU101_20_003_MB - Merkblatt | 4.0 | 21.12.2026                                                          23 /23
+
