@@ -1,0 +1,986 @@
+ 1        Informative Bayesian
+ 2        Methods in Pediatric
+ 3            Clinical Trials
+ 4                 Guidance for Industry
+ 5
+ 6
+ 7
+ 8                                 DRAFT GUIDANCE
+ 9
+10          This guidance document is being distributed for comment purposes only.
+11
+12   Comments and suggestions regarding this draft document should be submitted within 60 days of
+13   publication in the Federal Register of the notice announcing the availability of the draft
+14   guidance. Submit electronic comments to https://www.regulations.gov. Submit written
+15   comments to the Dockets Management Staff (HFA-305), Food and Drug Administration, 5630
+16   Fishers Lane, Rm. 1061, Rockville, MD 20852. All comments should be identified with the
+17   docket number listed in the notice of availability that publishes in the Federal Register.
+18
+19   For questions regarding this draft document, contact (CDER) Center for Drug Evaluation and
+20   Research, Shahnawaz Baig at 301-796-1217, or email druginfo@fda.hhs.gov; or (CBER) Center
+21   for Biologics Evaluation and Research, 800-835-4709 or 240-402-8010 or email
+22   industry.biologics@fda.hhs.gov.
+23
+24
+25
+26
+27                       U.S. Department of Health and Human Services
+28                                Food and Drug Administration
+29                      Center for Drug Evaluation and Research (CDER)
+30                     Center for Biologics Evaluation and Research (CBER)
+31
+32                                          December 2026
+33                                   Biostatistics/Clinical/Medical
+34
+   Informative Bayesian
+   Methods in Pediatric
+       Clinical Trials
+                Guidance for Industry
+                                      Additional copies are available from:
+
+                                           Office of Drug Information
+                                    Center for Drug Evaluation and Research
+                                         Food and Drug Administration
+                                     Phone: 855-543-3784 or 301-796-3400
+                                         Email: druginfo@fda.hhs.gov
+               https://www.fda.gov/drugs/guidance-compliance-regulatory-information/guidances-drugs
+
+                                                      and/or
+
+                               Center for Biologics Evaluation and Research
+                                      Food and Drug Administration
+                Phone: 800-835-4709 or 240-402-8010; Email: industry.biologics@fda.hhs.gov
+https://www.fda.gov/vaccines-blood-biologics/guidance-compliance-regulatory-information-biologics/biologics-guidances
+
+
+
+
+                       U.S. Department of Health and Human Services
+                                Food and Drug Administration
+                      Center for Drug Evaluation and Research (CDER)
+                     Center for Biologics Evaluation and Research (CBER)
+
+                                             December 2026
+                                      Biostatistics/Clinical/Medical
+                                              Contains Nonbinding Recommendations
+                                                          Draft — Not for Implementation
+
+                                                          TABLE OF CONTENTS
+
+I.            INTRODUCTION............................................................................................................. 1
+II.           BACKGROUND ............................................................................................................... 2
+III.          ASSESSING RELEVANCE OF REFERENCE POPULATION DATA .................... 3
+     A.       Degree of Disease, Drug Pharmacology, and Response Similarity ............................................ 3
+     B.       Similarities and Differences Between Trials in Adult and Pediatric Settings .......................... 4
+     C.       Information from Trials of Other Products or in Other Diseases ............................................. 4
+     D.       Expert Elicitation ........................................................................................................................... 5
+     E.       Addressing Uncertainties in the Relevance of Reference Population Data .............................. 6
+IV.           METHODOLOGY FOR CONSTRUCTING THE PRIOR DISTRIBUTION .......... 7
+     A.       Relationship between the Reference and the Target Populations ............................................. 7
+     B.       Modeling to Reflect Possible Differences between Reference and Target Participants .......... 8
+     C.       Implementing Discounting ............................................................................................................ 9
+          1. Types of Priors and Models ............................................................................................................. 9
+             a. Mixture priors ........................................................................................................................... 9
+             b. Power priors ............................................................................................................................ 10
+             c. Bayesian hierarchical models .................................................................................................. 10
+          2. Measuring the Influence and Contribution of the Prior Distribution ............................................ 11
+V.            TRIAL DESIGN AND SAMPLE SIZE ........................................................................ 12
+VI.           EFFICACY ANALYSIS................................................................................................. 13
+     A.       Success Criteria ............................................................................................................................ 13
+     B.       Sensitivity Analysis ...................................................................................................................... 13
+VII.          CASE EXAMPLE ........................................................................................................... 14
+VIII. SAFETY EVALUATION............................................................................................... 14
+IX.           GENERAL REFERENCES ........................................................................................... 16
+                                      Contains Nonbinding Recommendations
+                                               Draft — Not for Implementation
+
+ 1           Informative Bayesian Methods in Pediatric Clinical Trials
+ 2                           Guidance for Industry1
+ 3
+ 4
+ 5   This draft guidance, when finalized, will represent the current thinking of the Food and Drug
+ 6   Administration (FDA or Agency) on this topic. It does not establish any rights for any person and is not
+ 7   binding on FDA or the public. You can use an alternative approach if it satisfies the requirements of the
+ 8   applicable statutes and regulations. To discuss an alternative approach, contact the FDA staff responsible
+ 9   for this guidance as listed on the title page.
+10
+11
+12
+13
+14   I.      INTRODUCTION
+15
+16   This document provides the Agency's recommendations for using informative Bayesian
+17   statistical methods in pediatric drug 2 development programs. The guidance specifically focuses
+18   on how to appropriately leverage existing information from reference populations (typically
+19   adults) through Bayesian approaches to support pediatric extrapolation. Informative Bayesian
+20   methods for statistical inference incorporate existing information related to a parameter of
+21   interest (e.g., the treatment effect) 3 and many pediatric programs can have opportunities to
+22   leverage existing information through pediatric extrapolation (see Section II, Background). In
+23   these settings, leveraging existing information can help optimize the number of pediatric patients
+24   enrolled in a trial, facilitating more timely access to pediatric medicines. Furthermore, Bayesian
+25   methods can address unique challenges in pediatric drug development (e.g., small patient
+26   populations and use of related but different endpoints between the pediatric and reference
+27   populations) by providing frameworks for constructing prior distributions (also referred to as
+28   “priors”), designing trials with appropriate sample sizes, and setting efficacy success criteria
+29   when incorporating external data sources into pediatric clinical trial analyses. For further
+30   information on operating characteristics, prior-data conflict, success criteria, the use of
+31   simulations, and estimand alignment between reference and target populations see the Use of
+32   Bayesian Methodology in Clinical Trials of Drug and Biological Products draft FDA guidance.3
+33
+34   This guidance does not contain a discussion of general requirements for development of medical
+35   products for pediatric use under the Pediatric Research Equity Act (PREA) or the Best
+36   Pharmaceuticals for Children Act (BPCA). These requirements are discussed in other FDA draft
+
+
+
+     1
+       This guidance has been developed by the Center for Biologics Evaluation and Research (CBER) and the Center for
+     Drug Evaluation and Research (CDER) at the Food and Drug Administration (FDA).
+     2
+       In this guidance, the term drug or drugs refers to human drugs and biological products unless otherwise specified.
+     3
+       See the draft guidance for industry Use of Bayesian Methodology in Clinical Trials of Drug and Biological
+     Products (January 2026). When final, this guidance will represent the FDA’s current thinking on this topic. For the
+     most recent version of a guidance, check the FDA guidance web page at https://www.fda.gov/regulatory-
+     information/search-fda-guidance-documents.
+
+
+
+                                                              1
+                                      Contains Nonbinding Recommendations
+                                               Draft — Not for Implementation
+
+37   guidances. 4,5 Ethical considerations related to the design and conduct of pediatric clinical trials
+38   are discussed in the FDA draft guidance Ethical Considerations for Clinical Investigations of
+39   Medical Products Involving Children (September 2022). 6
+40
+41   In general, FDA’s guidance documents do not establish legally enforceable responsibilities.
+42   Instead, guidances describe the Agency’s current thinking on a topic and should be viewed only
+43   as recommendations, unless specific regulatory or statutory requirements are cited. The use of
+44   the word should in Agency guidances means that something is suggested or recommended, but
+45   not required.
+46
+47
+48   II.     BACKGROUND
+49
+50   The approval of a drug requires the demonstration of substantial evidence of effectiveness, that
+51   the drug is safe for its intended use, and that the benefits outweigh the risks. 7 One approach to
+52   obtaining this evidence in a pediatric population is through the use of pediatric extrapolation,
+53   which is discussed in International Council for Harmonisation of Technical Requirements for
+54   Pharmaceuticals for Human Use (ICH) guidance for industry E11A Pediatric Extrapolation
+55   (December 2024) as “an approach to providing evidence in support of effective and safe use of
+56   drugs in the pediatric population when it can be assumed that the course of the disease and the
+57   expected response to a medicinal product would be sufficiently similar in the pediatric and
+58   reference (adult or other pediatric) population.” 8
+59
+60   ICH E11A provides recommendations and a comprehensive framework on the use of pediatric
+61   extrapolation. The framework includes development of an extrapolation concept and plan, which
+62   are discussed in detail in the guidance and briefly reviewed here. The extrapolation concept is
+63   developed based on a review of all relevant data (e.g., clinical, nonclinical) about the disease,
+64   drug pharmacology, and response to treatment in both the reference and target populations. The
+65   reference population is often an adult population, although in some cases it can consist of older
+66   children, and the target population will be a pediatric population. Once disease, drug
+67   pharmacology, and response data have been collected, the information should be synthesized and
+68   integrated to establish the pediatric extrapolation concept. The pediatric extrapolation concept
+69   should include what is known and unknown about the disease and response to treatment in both
+70   the reference and target populations, the methodologies used to integrate and evaluate the
+
+     4
+       See the draft guidance for industry Pediatric Drug Development: Regulatory Considerations — Complying with
+     the Pediatric Research Equity Act and Qualifying for Pediatric Exclusivity Under the Best Pharmaceuticals for
+     Children Act (May 2023). When final, this guidance will represent the FDA’s current thinking on this topic.
+     5
+       See the draft guidance for industry Pediatric Drug Development Under the Pediatric Research Equity Act and the
+     Best Pharmaceuticals for Children Act: Scientific Considerations (May 2023). When final, this guidance will
+     represent the FDA’s current thinking on this topic.
+     6
+       See the draft guidance for industry Ethical Considerations for Clinical Investigations of Medical Products
+     Involving Children (September 2022). When final, this guidance will represent the FDA’s current thinking on this
+     topic.
+     7
+       See section 505 of FD&C Act (21 U.S.C. 355) and section 351 of the PHS Act (42 U.S.C. 262). Licenses for
+     biological products have been issued only upon a showing that the products are “safe, pure, and potent.” Potency has
+     long been interpreted to include effectiveness (21 CFR 600.3(s)). FDA has also generally considered substantial
+     evidence of effectiveness necessary to support licensure of a biological product under section 351 of the PHS Act.
+     8
+       See the ICH guidance for industry E11A Pediatric Extrapolation (December 2024).
+
+
+                                                              2
+                                       Contains Nonbinding Recommendations
+                                             Draft — Not for Implementation
+
+ 71   available data, and an assessment of the similarity of the disease and response to treatment
+ 72   between the reference and target populations. Once the pediatric extrapolation concept has been
+ 73   established, the pediatric extrapolation plan should be developed to identify the nature of the
+ 74   study(ies) that will be used to address the gaps in knowledge between the reference and target
+ 75   populations and support the safety and effectiveness of the product in the target pediatric
+ 76   population.
+ 77
+ 78   Various statistical methods can be considered in developing a pediatric extrapolation approach,
+ 79   including both frequentist and Bayesian methods. 9 This guidance focuses specifically on the use
+ 80   of Bayesian approaches in development of both a pediatric extrapolation concept and plan.
+ 81
+ 82
+ 83   III.       ASSESSING RELEVANCE OF REFERENCE POPULATION DATA
+ 84
+ 85              A.         Degree of Disease, Drug Pharmacology, and Response Similarity
+ 86
+ 87   Understanding the degree to which the disease, the drug pharmacology, and the expected
+ 88   response to a drug are similar between a reference and target population is fundamental to
+ 89   pediatric extrapolation. The similarity evaluation should be conducted across the pediatric ages
+ 90   that will be studied. Thus, evaluation of their similarities and differences will guide the type of
+ 91   study(ies) to be conducted in the target population to support product effectiveness and safety. In
+ 92   particular, the assessment of the degree of similarity of disease between a reference and target
+ 93   population includes review of factors such as the pathophysiology of the disease, the disease
+ 94   definition, and the course of the disease. The assessment of the degree of similarity of the
+ 95   response to treatment between a reference and target population should include review of
+ 96   pharmacokinetic (PK) and/or pharmacodynamic (PD) information when applicable, as well as
+ 97   any dose-response and/or exposure-response information. Such cross-population comparisons
+ 98   between adults and pediatric patients will often depend on comparable pharmacokinetic and/or
+ 99   dose/exposure-response data. In addition, the sources and types of data that are reviewed to
+100   evaluate the similarity of disease should be considered, including the strengths and limitations of
+101   data evaluated. The evaluation should also include any uncertainties in the existing data and the
+102   potential impacts of these uncertainties on this evaluation.
+103
+104   As stated above, the use of Bayesian approaches as part of the development of both a pediatric
+105   extrapolation concept and plan can be considered when appropriate. The use of Bayesian
+106   approaches to integrate existing data on disease and response similarity should be justified based
+107   on the data collected and reviewed. In the development of a pediatric extrapolation plan, the gaps
+108   in knowledge identified should be addressed.
+109
+110   Data should be collected and reviewed to evaluate the similarities and differences in disease and
+111   expected response to treatment between a reference and target population and to justify a
+112   Bayesian approach. When a Bayesian approach is justified, these same data should be considered
+113   in the selection of the prior distribution and success criteria. An informative prior distribution
+114   incorporates existing information related to the parameter of interest (e.g., the treatment effect)
+
+
+      9
+          See footnote 8.
+
+
+                                                           3
+                                         Contains Nonbinding Recommendations
+                                                Draft — Not for Implementation
+
+115   and thus, can influence statistical inference. A non-informative prior does not rely on existing
+116   information and has little or no influence on statistical inference.
+117
+118   When the disease and/or response to treatment in the target population is substantially different
+119   from that in the reference population, the reference population data are likely to be irrelevant to
+120   the target population setting. For example, human growth hormone deficiency in children may
+121   lead to short stature and delayed puberty; whereas, in adults, human growth hormone deficiency
+122   may lead to different outcomes such as decreased muscle mass, increased visceral fat, impaired
+123   quality of life, increased cardiovascular risk, decrease in bone mass, and increased mortality.
+124
+125   On the other hand, there might be evidence to support a high degree of similarity in the disease
+126   and the response to treatment between the reference and target populations; therefore the data
+127   from the reference populations might be legitimately relevant to the target population when
+128   making inferences about the treatment in the target population. Sponsors should document the
+129   relationship between the reference and target population in detail, and include this information in
+130   regulatory interactions (e.g., initial pediatric study plans, meetings to discuss pediatric drug
+131   development, etc.).
+132
+133              B.          Similarities and Differences Between Trials in Adult and Pediatric Settings
+134
+135   Even small variations in trial design and conduct between trials in reference and target
+136   populations, including different endpoints, outcome measures, or background therapies, can
+137   preclude meaningful comparative analyses and can influence the likelihood of target population
+138   trial success. For example, it has been observed that pediatric studies that fail after a successful
+139   adult trial at times have both different endpoints and different timing of endpoint assessment
+140   compared with the adult trial (Green et al. 2018). Trial characteristics that might impact the
+141   selected Bayesian approach can include the various estimand attributes, the timing of assessment
+142   of drug effect, how endpoints are measured, medical care, recency of data and any changes over
+143   time, quantity and handling of missing data, major design elements (e.g., randomized controlled
+144   vs. externally controlled or single-arm data), and assumptions underlying statistical analyses.
+145
+146   Differences in such trial characteristics can affect the relevance of the data from a reference
+147   population.
+148
+149              C.          Information from Trials of Other Products or in Other Diseases
+150
+151   Information from trials of other related products or in other related diseases can help to assess
+152   similarities and differences of disease and response to treatment between the reference and target
+153   populations and increase understanding of the relevance of reference population data. A
+154   thorough review of available information for both the reference and target populations should
+155   also include assessment of the response to the drug or drugs in the same class that treat other
+156   related disease(s), as well as the response to a drug or drugs in a different class that treat the
+157   same disease. 10 These sources can provide information on how the response to treatment may
+158   compare between the reference and target populations. Examples of such assessments include the
+159   following:
+
+      10
+           See footnote 8.
+
+
+                                                              4
+                                      Contains Nonbinding Recommendations
+                                               Draft — Not for Implementation
+
+160
+161        •   Bayesian methods can facilitate the evaluation of antiviral activity in pediatric
+162            populations when efficacy can be extrapolated from adults through bridging
+163            pharmacokinetic studies. The treatment of human immunodeficiency virus (HIV)
+164            infection in pediatric patients exemplifies this approach. The FDA considers that the
+165            course of HIV infection and the effect of antiretroviral (ARV) drugs are sufficiently
+166            similar between pediatric and adult patients to allow extrapolation of efficacy from adult
+167            to pediatric HIV trials. This determination draws on comprehensive evidence from trials
+168            of the same drug, different drugs in the same class, and different drugs in other classes.
+169            Despite the similarity in efficacy profiles, adult studies may not fully inform the pediatric
+170            safety profile for ARV drugs (Momper et. al. 2015). Therefore, additional safety data are
+171            recommended beyond what is collected as part of a pediatric PK trial, and a separate,
+172            longer-term safety trial in pediatric patients may be advisable. Moreover, HIV-RNA
+173            should also be collected to assess antiviral activity in the pediatric trials. 11 Bayesian
+174            methodology provides advantages in the assessment of antiviral activity by incorporating
+175            prior distributions informed by existing data from the same drug or different drugs. In
+176            some cases, similar assessments could also be made for other antiviral pediatric drug
+177            development, such as treatments for chronic Hepatitis C virus infection. 12
+178
+179        •   Clinical trials studying rare forms of epilepsy in a pediatric population are often
+180            challenged by small populations available for enrollment. For a proposed study in
+181            epilepsy with myoclonic atonic seizures (EMAS), a rare form of pediatric epilepsy, FDA
+182            reviewed the existing data provided by the sponsor and agreed that treatment effects
+183            across historical studies of the same drug for the treatment of different but closely related
+184            diseases were consistent across those studies. Therefore, the Agency agreed with the
+185            sponsor’s plan that historical data could be formally incorporated into the primary
+186            analysis of children and adolescents in the EMAS study through the application of a
+187            Bayesian hierarchical model (BHM). 13
+188
+189   The evaluations of degree of similarity of response to treatment between the reference and target
+190   populations should include the review of PK/PD relationships and results of efficacy endpoints
+191   from relevant trials. Information from such evaluations can form the basis of Bayesian prior
+192   distributions.
+193
+194            D.      Expert Elicitation
+195
+196   In assessing the relevance of historical data in the reference population to the target population, it
+197   may be beneficial to rely on the judgment of subject matter experts. Where there is an unknown
+198   degree of consensus about the data’s relevance, it can be helpful for sponsors to collect opinions
+199   from a group of experts. The variety of opinions about the data’s relevance can then be
+
+      11
+         See the guidance for industry Human Immunodeficiency Virus-1 Infection: Developing Antiretroviral Drugs for
+      Treatment (November 2015).
+      12
+         See the guidance for industry Chronic Hepatitis C Virus Infection: Developing Direct-Acting Antiviral Drugs for
+      Treatment (November 2017).
+      13
+         See Complex Innovative Trial Design Program Case Study: A Study in Patients with Epilepsy with Myoclonic-
+      Atonic Seizures: https://www.fda.gov/media/172312/download?attachment.
+
+
+                                                               5
+                                  Contains Nonbinding Recommendations
+                                          Draft — Not for Implementation
+
+200   synthesized using a pre-planned formal process to ensure representation of the range of opinions.
+201   This process is called an expert elicitation exercise (O’Hagan 2019). There is extensive literature
+202   documenting possible methods and best practices for expert elicitation (Brownstein, 2018). In
+203   general, sponsors should discuss with the Agency the appropriateness and scope of expert
+204   elicitation in a particular setting before implementing it as part of a Bayesian approach. If
+205   elicitation is appropriate, sponsors should submit a protocol for FDA review and agreement
+206   outlining the process of the expert elicitation before the elicitation is performed. The protocol
+207   should contain the approach to selecting experts, including disclosure of possible conflicts of
+208   interest, the planned questions, and the method for aggregating the individual responses.
+209
+210   Following completion of the elicitation exercise, a detailed elicitation report should be submitted
+211   to support the choice of a prior distribution during discussion of the study design with the
+212   Agency. This report should also be provided with any New Drug Application (NDA) or
+213   Biologics License Application (BLA) that substantially relies on expert elicitation as part of the
+214   benefit-risk assessment. The report should document the process by which the experts were
+215   chosen, the information provided to the experts (such as briefing documents and any training
+216   protocol), and the responses provided by the experts, both individually and aggregated.
+217
+218          E.      Addressing Uncertainties in the Relevance of Reference Population Data
+219
+220   Uncertainties identified in the degree of similarity between the reference and target populations
+221   in terms of the underlying disease, drug pharmacology, and response to treatment will affect the
+222   relevance of the reference population data in a Bayesian approach. Clinical judgment and
+223   multidisciplinary input should be included when deciding on the relevance and appropriate use
+224   of reference population data. Uncertainties in the relevance of the reference population data
+225   should be clearly described as part of the justification for the Bayesian approach.
+226
+227   For example, in drug development, adolescents (i.e., pediatric participants between the ages of
+228   12 and 17 years old) may be included in adult clinical trials when there is believed to be a
+229   sufficient degree of similarity in the disease, drug pharmacology, response to treatment, and
+230   safety between the adolescent and adult participants. Even when adolescents (i.e., the target
+231   population) are included in the same clinical trial as adults (i.e., the reference population), there
+232   may still be differences between adolescents and adults in disease, pharmacology and response
+233   that should be addressed by the design and analysis of the clinical trial. In some cases, a pooled
+234   analysis of both the adult and adolescent populations may be adequate, but in many cases,
+235   another analysis approach should be considered to determine whether there is benefit in
+236   adolescent participants. A traditional subgroup analysis based on data only from adolescents may
+237   not be sufficient, because the low number of adolescent participants may preclude meaningful
+238   inference. A Bayesian analysis approach can help in this situation to address potential differences
+239   between adolescents and adults, because variable amounts of information can be borrowed from
+240   the adult population to evaluate the extent of reliance on the adult results appropriate to conclude
+241   effectiveness in adolescents and whether such an extent of reliance is appropriate.
+242
+243
+
+
+
+
+                                                        6
+                                        Contains Nonbinding Recommendations
+                                               Draft — Not for Implementation
+
+244   IV.        METHODOLOGY FOR CONSTRUCTING THE PRIOR DISTRIBUTION
+245
+246   After the decision to borrow data has been made, a prior distribution that is consistent with the
+247   available information, with appropriate accounting for any uncertainty, can be constructed. How
+248   and to what degree a prior distribution leverages information from a reference population will
+249   affect the posterior distribution and the ultimate inferences. When borrowing information from a
+250   reference population in the analysis of a trial in a pediatric target population, it may be
+251   appropriate to discount the available information to ensure that the borrowed information does
+252   not overwhelm the information in the target population. When using Bayesian methods, this
+253   discounting would be implemented through the prior distribution. There are many methods that
+254   have been proposed in the literature to implement these discounting approaches. The sponsor and
+255   Agency should agree on the specific prior distribution and associated Bayesian model (see
+256   section IV.C.1) before clinical trial initiation. To facilitate this, the sponsor should submit their
+257   proposed Bayesian design, including the rationale for the chosen prior or model, as early as
+258   possible in the development process. The Agency will review the proposal and provide feedback.
+259   Agreements reached through this process should be documented in writing and reflected in the
+260   study protocol or statistical analysis plan prior to the start of the trial. 14 The prior distribution or
+261   model should not be changed based on data from the ongoing pediatric clinical trial.
+262
+263              A.          Relationship Between the Reference and the Target Populations
+264
+265   In designing a Bayesian approach, the first item that should be considered is the relationship
+266   between the reference population for the borrowed data and the target population in terms of the
+267   disease, drug pharmacology, and response to treatment. This relationship will determine the
+268   types of appropriate borrowing methods in any particular situation and will correspond to
+269   modeling choices and approaches (Spiegelhalter, et al. 2004). Sponsors should systematically
+270   identify and transparently justify all data sources considered when characterizing the relationship
+271   between the reference and target populations. Selective use of external data should be avoided, as
+272   it may inappropriately inflate the informativeness of the prior distribution.
+273
+274   When the reference data are highly relevant to the pediatric setting, a prior distribution could be
+275   appropriately constructed with a high degree of borrowed information. This approach is more
+276   common in a target population such as adolescents, who will tend to be more similar to a
+277   reference population of adults than would a population of younger children. When there are no
+278   relevant reference data, then a minimally informative prior distribution based on general
+279   knowledge about the pediatric population and the endpoint, such as the plausible values of the
+280   endpoint, can be reasonable.
+281
+282   In cases that fall between highly relevant and no relevant reference data, there may be evidence
+283   to suggest that the target population responds similarly to the reference population, but there is
+284   some degree of uncertainty about the response in the target population that should be captured by
+285   the prior distribution.
+286
+287   In cases where the reference data are considered relevant, but there are known or expected
+288   systematic differences in the disease or response to treatment between the reference and target
+
+      14
+           See footnote 3.
+
+
+                                                             7
+                                        Contains Nonbinding Recommendations
+                                                 Draft — Not for Implementation
+
+289   populations that are predictable and/or consistent, it may be possible to leverage information
+290   regardless of such differences. In such cases, these expected differences can be incorporated into
+291   a modeling approach to produce a prior distribution. This is discussed more in section IV.B.
+292
+293   In the absence of such known or expected systematic differences, it may be appropriate to use a
+294   modeling approach that considers treatment effects as exchangeable 15 before considering the data
+295   or assumes equal treatment effects but discounts the amount of information in the reference data.
+296   In this situation, appropriate modeling approaches can include BHMs (see metho.C.1) where
+297   treatment effects are exchangeable before considering the data, or an approach relying on prior
+298   information discounting, such as a mixture model approach (Hoeting et. al. 1999).
+299
+300   In some cases, a model should combine both of these approaches when constructing a prior
+301   distribution. For example, when there is relevant information from multiple sources that have
+302   different relationships to the target population, such as when there is information available from
+303   both pediatric and adult sources for products with a similar mechanism of action to the therapy
+304   being developed. Information from the pediatric sources would typically be more relevant to the
+305   pediatric target population than the adult information, hence different approaches to the two
+306   sources may be appropriate.
+307
+308            B.       Modeling to Reflect Possible Differences Between Reference and Target
+309                     Participants
+310
+311   Often there will be differences between the clinical trials conducted in reference populations and
+312   the clinical trials conducted in the target population across pediatric ages, such as in trial design
+313   (see section III.B), disease manifestation and progression, dosing regimen(s), disease severity or
+314   inclusion/exclusion criteria that will have an impact on expectations on the magnitude of the
+315   treatment effect in the target population relative to the reference population. In general, a variety
+316   of statistical and pharmacological modeling approaches can be used to improve the estimates
+317   used in the construction of the prior distribution when there are expected differences between the
+318   reference and target populations.
+319
+320   The simplest statistical approach is to use available covariates in a regression approach to predict
+321   what the expected response will be based on the average of the observed covariates in the target
+322   study. An example of this can be seen in the pediatric multiple sclerosis trial reviewed in the
+323   Complex Innovative Design (CID) program. 16 In this example, a negative binomial regression
+324   model was used to evaluate the dependence of the annualized relapse rate (ARR) on age
+325   (Schmidli et al. 2020). The predicted ARR at an age of 15 years was then used as the basis for
+326   the prior distribution. In cases where there are significant differences in the dosing regimen, a
+327   pharmacological modeling-based approach may be more appropriate as the basis for the prior
+328   (Sebastien et al. 2022).
+329
+
+      15
+         The treatment effects are considered exchangeable when revealing the treatment effect values without their labels
+      is not helpful in predicting their labels. Models based on exchangeability link the estimation of the treatment effects.
+      Treatment effects modeled as independently drawn from the same distribution are exchangeable.
+      16
+         CID Case Study: A Study in Pediatric Patients with Multiple Sclerosis
+      https://www.fda.gov/media/172313/download.
+
+
+                                                                 8
+                                         Contains Nonbinding Recommendations
+                                                Draft — Not for Implementation
+
+330   An alternative statistical approach is propensity score-based borrowing. In this approach, a
+331   metric called the propensity score is defined based on expected important covariates. This score
+332   is used to identify a subgroup of participants from the reference population who are more likely
+333   to be similar to the participants in the target population. This subgroup is then analyzed and used
+334   as the basis of the prior instead of the entire reference population (Majumdar et al. 2023).
+335
+336   When using any modeling approach, it is important for sponsors to provide a discussion of the
+337   evidence in the study protocol to justify and support the use of the specific modeling approach,
+338   including the specific choice of covariates. It is also important to have a pre-specified plan on
+339   how to assess the accuracy of the models in case of conflict between the predicted and observed
+340   responses in the target population.
+341
+342              C.          Implementing Discounting 17
+343
+344   This guidance is not intended to give an exhaustive taxonomy of prior distribution types and
+345   Bayesian models used to implement discounting, especially as new types of priors and Bayesian
+346   models are created. Other methods can be proposed and considered. Prior to the initiation of the
+347   clinical trial, Sponsors should discuss with the Agency the justification of the chosen prior
+348   distribution or Bayesian model.
+349
+350              1.          Types of Priors and Models
+351
+352   When designing priors, one of the first choices that arises is whether to use a static or a dynamic
+353   prior in the analysis. The difference between the two approaches is that a static approach borrows
+354   a fixed amount of information, whereas a dynamic approach adapts the amount of borrowing
+355   based on the degree of similarity between the prior and observed data: if there is a low degree of
+356   similarity between the data from the reference and target populations, then a dynamic approach
+357   will borrow less information from the reference data, and if there is a higher degree of similarity
+358   then the dynamic approach will borrow more information from the reference population.
+359
+360   The flexible borrowing in the dynamic approach will generally improve some characteristics of a
+361   design, most commonly the degree of bias and probability of an erroneous conclusion. The
+362   challenge, however, is that design decisions should be made about aspects of the prior
+363   distribution that influence how responsive the approach will be to differences between data from
+364   the target population and data from the reference population.
+365
+366                          a.     Mixture priors
+367
+368   A simple example of a dynamic prior is a mixture prior distribution, which is a weighted
+369   combination of two or more different prior distributions (Hoeting et.al. 1999). One or more
+370   components in a mixture prior can be considered to represent a believed relationship between the
+371   treatment effects in the reference and target populations. Another component in the mixture prior
+372   can be used to convey skepticism of such a relationship or hedge against such relationship being
+373   true. The weights given to the components can represent the relative confidence that each is true.
+
+
+      17
+           See footnote 3.
+
+
+                                                              9
+                                  Contains Nonbinding Recommendations
+                                          Draft — Not for Implementation
+
+374   Expert opinion may be solicited to help determine these weights. Sensitivity analyses should be
+375   performed varying these weights.
+376
+377                  b.      Power priors
+378
+379   Power prior distributions are static prior distributions that discount the amount of information
+380   borrowed when incorporating reference data in the design and analysis of a clinical trial. Power
+381   priors are constructed by raising a prior distribution based on reference data to a fixed power,
+382   sometimes called a discounting factor. A fixed amount of information from the reference data is
+383   borrowed, which would be chosen based on the known degree of similarity of disease and
+384   treatment response between the reference and target populations. A power prior on the treatment
+385   effect, in essence, reflects the observed treatment effect in the reference population with fewer
+386   reference participants. When the participant-level standard deviation is similar across reference
+387   and target populations, the power prior exponent can be interpreted as the inverse of how many
+388   reference participants' data are equivalent in relevance to one target participant's data. For
+389   example, a power of 1/4 implies that four reference participants' data are needed to match the
+390   relevance of a single target participant's data. When a power prior is appropriate, sensitivity
+391   analyses should be done varying the values of the power parameter.
+392
+393   Alternatively, it may be appropriate to have an approach that considers the observed degree of
+394   similarity in the treatment response between the reference and target populations in determining
+395   the degree of borrowing of the adult results. Such dynamic modifications of the basic power
+396   prior formulation have been proposed such as the commensurate power prior (Hobbs et al. 2011)
+397   and the supervised power prior (Psioda and Ibrahim 2019). Variations of the power prior have
+398   been proposed in the literature considering the power parameter in the model to be random.
+399
+400                  c.      Bayesian hierarchical models
+401
+402   BHMs are the main method used to implement exchangeable models. They induce dynamic
+403   borrowing by assuming that the parameters for various groups are at some level drawn from a
+404   common distribution. The treatment effects are jointly modeled across different groups (e.g.,
+405   reference and target populations). Although the true underlying treatment effects may be
+406   different across groups, the estimation of the treatment effect in a reference group (e.g., adults)
+407   may be relevant to the estimation of the treatment effect in the target group (e.g., adolescents or
+408   all children). A BHM is a statistical procedure that integrates information across multiple levels,
+409   so quantities are estimated simultaneously, and the BHM explicitly separates the observed
+410   variability into parts attributable to random differences and true differences (McGlothlin and
+411   Viele 2018).
+412
+413   By considering more data that may be relevant, BHMs provide estimators of the treatment
+414   effects that have smaller expected mean squared error than estimators relying solely on a group’s
+415   data.
+416
+
+
+
+
+                                                       10
+                                  Contains Nonbinding Recommendations
+                                         Draft — Not for Implementation
+
+417          2.      Measuring the Influence and Contribution of the Prior Distribution
+418
+419   In using a Bayesian method, it is important for the sponsor to quantify and communicate the
+420   influence of the prior distribution on statistical inferences to support their justification for a
+421   particular method in the protocol. It is also important to understand the influence and
+422   contribution of the prior distribution to the posterior distribution when deciding the appropriate
+423   amount of discounting. The influence of the prior distribution is often described by the following
+424   basic measures:
+425
+426      •   How the prior distribution translates into information in the target population; in many
+427          cases, this can be summarized by:
+428
+429           the estimated treatment effect/difference based solely on the prior distribution (e.g.,
+430            the mean of the prior distribution) and
+431           the variability expressed by the prior distribution, which can be conveyed by the
+432            effective sample size (ESS)
+433
+434      •   How much the informative prior influences decisions relative to a non-informative prior;
+435          for example:
+436
+437           how important operating characteristics of the trial are shifted with use of the
+438            informative prior compared to the non-informative prior
+439
+440   The ESS is an important and readily interpretable measurement of a prior’s informativeness. It
+441   approximates the number of target population participants contributed by the prior distribution.
+442   Comparing the ESS to the study sample size will facilitate evaluation of whether the ESS is a
+443   reasonable characterization of prior knowledge of the effect size in a particular situation. For
+444   example, if a weakly informative prior is appropriate, the associated ESS should be relatively
+445   small compared to the study sample size; an ESS several times larger than the planned study size
+446   can indicate an overly informative prior and that the inference will be dominated by the prior
+447   rather than the pediatric data.
+448
+449   Multiple methods have been proposed in the literature to estimate the ESS. The methods for
+450   calculating the ESS of a prior distribution depend on the prior distribution type (e.g., static or
+451   dynamic prior). The appropriate ESS calculation method will also depend on which type of
+452   summary statistic is important in a particular situation as each method targets a different
+453   summary measure. When using dynamic priors, it is important to conduct simulations to
+454   understand the ESS and the maximum degree of borrowing, the mean degree of borrowing, and
+455   how the degree of borrowing responds when varying the degree of conflict between the prior and
+456   observed data (often called prior-data conflict). For example, the method discussed in Morita et
+457   al. (2008) is a pointwise measure, often computed at some peak value, like the mean or median
+458   parameter value, and so it will only measure the ESS at this peak. In contrast, the expected local
+459   information ratio defined by Neuenschwander et al. (2020) aims to summarize the average ESS
+460   so the estimate will often be smaller than the estimate from the Morita method. Sponsors should
+461   discuss with the Agency the appropriate way to determine ESS.
+462
+
+
+                                                      11
+                                    Contains Nonbinding Recommendations
+                                            Draft — Not for Implementation
+
+463
+464   V.       TRIAL DESIGN AND SAMPLE SIZE
+465
+466   Sponsors should design the pediatric study and analysis to minimize, as much as possible, the
+467   chances the study may lead to an inconclusive result. An example of an inconclusive result
+468   would be having a clinically meaningful estimated treatment effect where the 95% credible
+469   interval contains zero treatment effect. Another example of an inconclusive result would be
+470   having an estimated treatment effect that is difficult to interpret due to design or conduct issues
+471   leading to a high risk of bias (e.g., high degree of missing data, concerns involving treatment
+472   blinding or differences between the reference and target populations). Planning the pediatric
+473   study should involve careful selection of key design elements (e.g., with consideration of
+474   randomization, control, blinding, endpoint, duration) to increase the chances of obtaining a
+475   conclusive result. The sample size should provide adequate power under a range of plausible
+476   meaningful effect sizes or relative to a realistic distribution for the effect size in the pediatric
+477   setting. It is also important to have meaningful endpoints where outcomes of different
+478   participants are likely distinguishable. Dichotomizations of continuous outcomes are less
+479   distinguishable than the continuous outcomes themselves and would likely lead to larger sample
+480   sizes to achieve a conclusive result.
+481
+482   The sample size for a pediatric study can depend on the following:
+483
+484        •   The clinical trial design, including:
+485
+486             Trial objectives/estimands
+487
+488   Whether the trial is a standalone pediatric trial or pediatric patients are included in the trial with
+489   adults
+490           Choice of control group
+491
+492             Randomization ratio
+493
+494             Study duration
+495
+496        •   The information borrowed from adult results, including:
+497
+498             Fewer pediatric participants may be sufficient for a product that has a large treatment
+499              effect in adults and there is strong disease similarity between adult and pediatric
+500              patients
+501
+502             If it is not reasonable to borrow information from adults, then the pediatric study
+503              should be sized to have adequate power based on only that study’s results
+504
+505        •   The evaluation of safety, including:
+506
+507             The overall sample size, which can involve multiple clinical trials, should be adequate
+508              to do an appropriate safety evaluation
+
+
+                                                         12
+                                       Contains Nonbinding Recommendations
+                                                Draft — Not for Implementation
+
+509
+510         •   The evaluation of benefit-risk, including:
+511
+512              The sample sizes to evaluate effectiveness and safety should be adequate to conduct a
+513               benefit-risk assessment
+514
+515         •   The uncertainty on underlying parameters involving the primary endpoint, including:
+516
+517              Pre-specified interim analysis can be performed to estimate a parameter's value when
+518               uncertainty exists about the magnitude of a parameter—for example, the true
+519               treatment effect size or the true participant-level standard deviation. The sample size
+520               or timing of the final analysis can be adjusted based on the results of this interim
+521               analysis. Calibration of the final analysis may be recommended to maintain some
+522               desired error rate. 18
+523
+524         •   The sufficiency of the information to evaluate PK parameters, biomarkers, or other
+525             relevant endpoints
+526
+527         •   The rarity of the disease/condition 19
+528
+529
+530   VI.       EFFICACY ANALYSIS
+531
+532             A.     Success Criteria
+533
+534   The trial should include pre-specification of criteria for determining whether the primary
+535   objectives of the trial have been met. When using a non-informative prior, a success criteria
+536   threshold for the posterior probability of any treatment effect of at least 0.975 is analogous to an
+537   often used threshold of 0.025 for a one-sided p-value. For informative priors, a threshold for the
+538   posterior probability of any treatment effect of at least 0.975 may also be an appropriate success
+539   criteria, but should be pre-specified and discussed with the Agency before conducting the
+540   pediatric clinical trial(s). A positive result based solely on the pediatric data represents
+541   independent confirmation. The benefit-risk assessment would be further supported by an
+542   estimate of the treatment effect or treatment response and an appropriate corresponding credible
+543   interval based on the posterior distribution.
+544
+545             B.     Sensitivity Analysis
+546
+547   Inferences should be robust relative to reasonable deviations from the statistical model
+548   assumptions. Sponsors should plan and conduct sensitivity analyses to evaluate the impact of
+549   reasonable deviations from assumptions on the results and conclusions. Sensitivity analyses can
+550   vary the amount or strength of the borrowing in the prior distribution over a reasonable range to
+
+
+      18
+        See the guidance for industry Adaptive Designs for Clinical Trials of Drugs and Biologics (November 2019).
+      19
+        See the draft guidance for industry Demonstrating Substantial Evidence of Effectiveness for Human Drug and
+      Biological Products (June 2026). When final, this guidance will represent the FDA’s current thinking on this topic.
+
+
+                                                               13
+                                       Contains Nonbinding Recommendations
+                                                Draft — Not for Implementation
+
+551   evaluate any changes to the results and conclusions. Additionally, sensitivity analyses should
+552   evaluate the potential impact of assumptions made about any missing data.
+553
+554   Analyses that aim to quantify the degree of consistency and magnitude of any prior-data conflict
+555   between the prior and observed data in the target population are also valuable. For example, in
+556   some settings much larger participant-level pediatric standard deviations have been observed
+557   compared to adults (in some cases as large as 50% greater in pediatrics than in adults 20). In the
+558   case of such a large observed difference, a specific prior distribution on the treatment effect that
+559   has an ESS corresponding to 100 adults when applied in the adult setting would have an ESS
+560   corresponding to at least 225 pediatric participants when applied in the pediatric setting, making
+561   the prior more influential than initially anticipated.
+562
+563
+564   VII.     CASE EXAMPLE
+565
+566   An illustration of the utility of a Bayesian approach in assessing the strength of evidence can be
+567   seen in the Pulmonary-Allergy Drugs Advisory Committee’s discussion of budesonide/albuterol
+568   sulfate on Nov 8, 2022. 21 The primary study to support a marketing application for this product
+569   included both adult and pediatric participants - adolescents (age 12-17) and younger children
+570   (age 4-11). For each pediatric population, a key question asked of the Advisory Committee was
+571   whether the data supported a favorable benefit-risk assessment in the pediatric population. The
+572   study included a low number of adolescent and younger pediatric participants, which along with
+573   a low event rate resulted in considerable uncertainty with regards to the effectiveness of the
+574   product in both groups. The Bayesian analyses used by both the Agency and the sponsor allowed
+575   for quantification of the degree of leveraging of the adult results recommended to provide
+576   convincing evidence of effectiveness in the pediatric setting. These Bayesian analyses then
+577   facilitated a discussion with the Advisory Committee as to whether such a degree of
+578   extrapolation was scientifically justified.
+579
+580
+581   VIII. SAFETY EVALUATION
+582
+583   The evaluation of safety in a pediatric extrapolation approach is discussed in other guidances
+584   (ICH E11A 22 and ICH guidance for industry E11(R1)Addendum: Clinical Investigation of
+585   Medicinal Products in the Pediatric Population (April 2018) 23). It is important to understand
+586   whether there are differences in the safety of a medical product between adults and pediatric
+587   patients and across pediatric ages. In a pediatric extrapolation approach, leveraging safety data
+588   from a reference adult or pediatric population to the target pediatric population can also be
+589   considered, and the statistical principles on extrapolation of effectiveness can also apply for the
+
+      20
+         For example, a large difference in the participant-level standard deviation was observed between the adult and
+      pediatric populations for empagliflozin.
+      https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/204629s063lbl.pdf.
+      21
+         See materials related to this meeting, including a transcript, available at: Updated Information: November 8, 2022:
+      Meeting of the Pulmonary-Allergy Drugs Advisory Committee Meeting Announcement - 11/08/2022 | FDA.
+      22
+         See footnote 8.
+      23
+         See the ICH guidance for industry E11(R1)Addendum: Clinical Investigation of Medicinal Products in the
+      Pediatric Population (April 2018).
+
+
+                                                               14
+                                      Contains Nonbinding Recommendations
+                                               Draft — Not for Implementation
+
+590   extrapolation of safety. Posterior probabilities from Bayesian modeling can be used to provide
+591   additional understanding of the treatment effect on the adverse event rates in the reference and
+592   target populations. There also may be cases where joint modeling of efficacy and safety using a
+593   Bayesian approach is beneficial. The acceptability of any such approach should be discussed
+594   with the Agency during early trial design stages.
+595
+596   Based on the development of the safety plan as part of an overall pediatric extrapolation
+597   approach, collection of additional safety data beyond what is being collected in a pediatric
+598   efficacy trial to fully evaluate safety in the target pediatric population may be recommended. For
+599   example, long-term safety studies can still be advisable when extrapolating efficacy and/or safety
+600   if there is uncertainty about long-term adverse effects. This is especially true when the drug is
+601   intended for long-term (>6 months) therapy in a pediatric patient (see ICH E1A). 24 For example,
+602   it is often critical to collect additional safety information related to growth and development in
+603   pediatric patients. 25 FDA has published guidance that provides a framework for considering
+604   whether and what type of long-term safety studies could be useful, specifically in neonates. 26
+605
+
+
+
+
+      24
+         See the ICH guidance for industry E1A The Extent of Population Exposure to Assess Clinical Safety: For Drugs
+      Intended for Long-term Treatment of Non-Life-Threatening Conditions (March 1995).
+      25
+         See the draft guidance industry Measuring Growth and Evaluating Pubertal Development in Pediatric Clinical
+      Trials (October 2022). When final, this guidance will represent the FDA’s current thinking on this topic.
+      26
+         See the guidance for Industry Considerations for Long-Term Clinical Neurodevelopmental Safety Studies in
+      Neonatal Product Development (October 2024).
+
+
+                                                             15
+                                 Contains Nonbinding Recommendations
+                                         Draft — Not for Implementation
+
+606                                    GENERAL REFERENCES
+607
+608   Brownstein, NC, 2018, Perspective from the Literature on the Role of Expert Judgment in
+609   Scientific and Statistical Research and Practice, arXiv:1809.04721,
+610   https://doi.org/10.48550/arXiv.1809.04721.
+611
+612   Green, DJ, JM Burnham, P Schuette, XI Liu, BM Maas, L Yao, SK McCune, J Chen, JN van den
+613   Anker, and GJ Burckart, 2018, Primary Endpoints in Pediatric Efficacy Trials Submitted to the
+614   US FDA, J Clin Pharmacol, 58(7):885-890. https://doi.org/10.1002/jcph.1109.
+615
+616   Hobbs, BP, BP Carlin, SJ Mandrekar, and DJ. Sargent, 2011, Hierarchical Commensurate and
+617   Power Prior Models for Adaptive Incorporation of Historical Information in Clinical Trials,
+618   Biometrics, 67(3):1047–1056. https://doi.org/10.1111/j.1541-0420.2011.01564.x.
+619
+620   Hoeting, JA, D Madigan, AE Raftery, and CT Volinsky, 1999, Bayesian model averaging: a
+621   tutorial Statistical Science, 14 (4):382-417. https://doi.org/10.1214/ss/1009212814.
+622
+623   Liu XI, P Schuette, GL Burckart, DJ Green, J La , JM Burnham, N Rakhmanina, A Robb, SM
+624   Huang, and JN van den Anker, 2019, A Comparison of Pediatric and Adult Safety Studies for
+625   Antipsychotic and Antidepressant Drugs Submitted to the US FDA, The Journal of Pediatrics,
+626   208: 236-242.e3. https://doi.org/10.1016/j.jpeds.2018.12.033.
+627
+628   McGlothlin, AE and K Viele, 2018, Bayesian Hierarchical Models, JAMA, 11;320(22):2365-
+629   2366. https://doi.org/10.1016/j.jpeds.2018.12.033.
+630
+631   Majumdar, A, R Rothwell, G Reaman, C Ahlberg, and P Roy, 2023, Utility of Propensity Score-
+632   Based Bayesian Borrowing of External Adult Data in Pediatric Trials: A Pragmatic Evaluation
+633   through a Case Study in Acute Lymphoblastic Leukemia (ALL), Journal of Biopharmaceutical
+634   Statistics, 33 (6): 737–51. https://doi.org/10.1080/10543406.2022.2162069.
+635
+636   Momper, JD, Y Chang, M Jackson, P Schuette, S Seo, I Younis, DR Abernethy, L Yao, EV
+637   Capparelli, and GJ Burckart, 2015, Adverse event detection and labeling in pediatric drug
+638   development: Antiretroviral drugs, Therapeutic Innovation and Regulatory Science; 49(2) 302-
+639   309. https://doi.org/10.1177/2168479014565471.
+640
+641   Morita, S, PF Thall, and P Müller, 2008, Determining the effective sample size of a parametric
+642   prior, Biometrics, 64(2):595-602. https://doi.org/10.1111/j.1541-0420.2007.00888.x.
+643
+644   Neuenschwander, B, S Weber, H Schmidli, and A O'Hagan, 2020, Predictively consistent prior
+645   effective sample sizes, Biometrics, 76(2):578-587. https://doi.org/10.1111/biom.13252.
+646
+647   O’Hagan, A, 2019, Expert Knowledge Elicitation: Subjective but Scientific, The American
+648   Statistician, 73 (Suppl 1):S69–81. https://doi.org/10.1080/00031305.2018.1518265.
+649
+650   Psioda, MA and JG Ibrahim, 2019, Bayesian clinical trial design using historical data that inform
+651   the treatment effect, Biostatistics, 20(3):400–415. https://doi.org/10.1093/biostatistics/kxy009.
+
+
+
+                                                      16
+                                 Contains Nonbinding Recommendations
+                                         Draft — Not for Implementation
+
+652
+653   Schmidli, H, DA Häring, M Thomas, A Cassidy, S Weber, and F Bretz, 2020, Beyond
+654   randomized clinical trials: use of external controls, Clinical Pharmacology & Therapeutics
+655   107(4):806-816. https://doi.org/10.1002/cpt.1723
+656
+657   Sebastien, B, SYA Cheung, S Corriol-Rohou, M Gamalo-Siebers, R Jreich, R Krishna, and J Liu,
+658   2023, Use of pharmacodynamic modeling for Bayesian information borrowing in pediatric
+659   clinical trials, Journal of Biopharmaceutical Statistics 33, no. 6: 726-736.
+660   https://doi.org/10.1080/10543406.2022.2149772
+661
+662   Spiegelhalter, DJ, KR Abrams, and JP Myles, 2004, Bayesian approaches to clinical trials and
+663   health-care evaluation, John Wiley & Sons, page 91. https://doi.org/10.1002/0470092602.
+664
+665   Travis, J, M Rothmann, and A Thomson, 2023, Perspectives on informative Bayesian methods in
+666   pediatrics, J of Biopharmaceut Stat, 33(6):830-843.
+667   https://doi.org/10.1080/10543406.2023.2170405.
+668
+
+
+
+
+                                                      17
+                                     Contains Nonbinding Recommendations
+                                              Draft — Not for Implementation
+
+      Guidance History[*]            Date          Description
+      Level 1 Draft Guidance         December 2026 See notice of availability for more information.**
+
+
+669   * This table was implemented beginning August 2026, and previous guidance history may not be captured in
+670   totality.
+671   ** The notice of availability is accessible via the Search for FDA Guidance Documents web page at
+672   https://www.fda.gov/regulatory-information/search-fda-guidance-documents.
+
+
+
+
+                                                            18
+
