@@ -1,0 +1,2509 @@
+ICH E2B(R3) Clinical Safety Data
+Management: Data Elements for
+Transmission of Individual Case Safety
+Reports
+Implementation Guide for Electronic Transmission of
+Individual Case Safety Reports (ICSRs)
+Module III of III
+January 2026
+            International Council for Harmonisation of Technical Requirements
+            for Pharmaceuticals for Human Use
+                                                                                1
+Legal Notice
+• This presentation is protected by copyright and may, with the exception of the ICH
+ logo, be used, reproduced, incorporated into other works, adapted, modified,
+ translated or distributed under a public license provided that ICH's copyright in the
+ presentation is acknowledged at all times. In case of any adaption, modification or
+ translation of the presentation, reasonable steps must be taken to clearly label,
+ demarcate or otherwise identify that changes were made to or based on the original
+ presentation. Any impression that the adaption, modification or translation of the
+ original presentation is endorsed or sponsored by the ICH must be avoided.
+• The presentation is provided "as is" without warranty of any kind. In no event shall
+ the ICH or the authors of the original presentation be liable for any claim, damages
+ or other liability arising from the use of the presentation.
+• The above-mentioned permissions do not apply to content supplied by third parties.
+ Therefore, for documents where the copyright vests in a third party, permission for
+ reproduction must be obtained from this copyright holder.
+
+
+
+                                                                                         2
+E2B Training Module III
+Target audience:   Regulatory authorities, pharmaceutical companies, clinical trial
+                   sponsors, IT system vendors and other interested parties with a
+                   background in IT, regulatory and/or safety reporting
+
+Learning           At the end of this Module you should be able to:
+outcomes:          − Understand the relationship between ISO ICSR, HL7 ICSR
+                      message and ICH E2B(R3) message
+                   − Understand Regulatory Agency implementation examples and
+                      considerations
+                   − Understand Industry implementation examples and
+                      considerations
+Further            ICH E2B training modules I and II
+information:       ICH E2B(R3) Implementation Guide Package
+                   HL7
+                   ICH Information Paper for OIDs and UUIDs
+Note:              This set of ICH E2B training modules is progressive, i.e., high-
+                   level information is presented in earlier slides and more technical
+                   and detailed information is presented in subsequent modules 3
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      4
+                      Introduction
+
+
+Introduction (1/2)
+• ICH E2B(R3) was published in 2013 and supersedes ICH E2B(R2).
+
+• The background of ICH E2B specifications, the main principles
+  and concepts in ICH E2B reporting and high-level differences
+  between the versions ICH E2B(R2) and ICH E2B(R3) are discussed in
+  Training Modules I and II.
+
+• Module III focuses on technical and practical implementation of
+  ICH E2B(R3) specification.
+
+• Industry and regulator perspectives are taken into account, including
+  different levels of experience with ICH E2B implementations.
+
+
+                                                                          5
+                          Introduction
+
+
+Introduction (2/2)
+ICH E2B(R3) implementation is dependent on:
+• Role of the implementer, e.g., regulator or pharmaceutical company.
+• Required functionalities for creating, editing, sending and receiving electronic ICSR and
+   Acknowledgement (ACK) messages.
+• The need to act in a local or global regulatory environment.
+• Backwards forwards compatibility (BFC) aspects:
+   - Whether transitioning from ICH E2B(R2) to ICH E2B(R3) is necessary.
+   - Whether ICH E2B(R2) and ICH E2B(R3) need to be supported simultaneously.
+
+Whereas needs of implementers can vary, regional Implementation Guides
+(IGs) and BFC aspects play an important role in implementation strategies.
+
+
+
+
+                                                                                    6
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      7
+                             Regional requirements and IGs
+
+
+Regional Implementation Guides
+   The ICH E2B(R3) IG was developed through international harmonisation using a consensus
+   approach.
+
+
+        Majority of the requirements of the ICH regions were incorporated into the ICH E2B(R3) IG,
+        however some requirements due to differences in regional legislation could not be covered.
+
+
+          The ICH E2B(R3) IG makes provisions for this fact, and it is expected that regulators in each
+          ICH region will produce its own regional IG based on the core set of the ICH document.
+
+
+        Implementers from pharmaceutical companies and clinical trial sponsors need to consider the
+        regional IGs as applicable.
+
+
+
+   The intention is that each region’s IG will not conflict with each other.
+
+
+
+
+                                                                                                  8
+                                     Regional requirements and IGs
+
+
+Regional IG - Electronic Data Interchange (EDI)
+
+Regional IGs should describe the procedures concerning the Electronic
+Data Interchange (EDI) of ICSRs and ACKs.
+
+The procedures should ensure:
+• Protection of ICSR and ACKs against the risks of unauthorised access, disclosure,
+  alteration, delay, destruction or loss, ensuring the verification of integrity, the
+  nonrepudiation of origin and receipt and ensuring the confidentiality of ICSRs and
+  ACKs.
+• Successful transmission and receipt of encrypted and digitally signed ICSRs and
+  ACKs.
+
+
+
+
+Source: EU ICSR Implementation Guide, March 2021                                    9
+                          Regional requirements and IGs
+
+
+Regional Implementation Guides
+Regional IGs specify regional technical requirements, compatibility between
+versions and the process for transmitting ICSRs and ACK messages and
+describe the obligations of stakeholders in ensuring successful
+electronic communication.
+
+A regional IG typically describes:
+• EDI, electronic gateway and additional methods of submission.
+• Business continuity aspects.
+• Region-specific data elements, value sets and business rules.
+• Forwards compatibility, if transitioning from ICH E2B(R2) to ICH E2B(R3).
+
+
+
+
+                                                                              10
+                                       Regional requirements and IGs
+
+
+ Regional IG - Electronic Gateway (1/2)
+• A Gateway:
+     o   Is a link between two computer programs or systems.
+     o   Acts as a portal between two programs allowing them to share
+         information by communicating using protocols on a computer or
+         between dissimilar computers.*
+     o   Uses a combination of public/private key encryption to secure
+         transmission of safety messages.
+     o   Should follow the ICH M2 Recommendation ‘Electronic Standards for
+         the Transfer of Regulatory Information (ESTRI) General
+         Recommendation – ESTRI Gateway’.
+
+
+
+
+ *https://en.wikipedia.org/wiki/Gateway_(computer program)               11
+                                      Regional requirements and IGs
+
+
+ Regional IG - Electronic Gateway (2/2)
+• The regional IG should:
+    o     Specify the process for establishing a trading partner relationship
+          and specify the types of encryption keys required (e.g., self-signed or
+          managed).
+    o     Fully describe the testing procedure for establishing a Gateway
+          connection.
+    o     Fully describe the testing protocol for verifying submitted messages
+          meet business requirements.
+    o     Specify the hours of support for technology related issues.
+    o     Specify the supported protocols (e.g., web (AS2), email (AS1), etc.).
+
+
+
+ Source: EU ICSR Implementation Guide, March 2021                            12
+                                     Regional requirements and IGs
+
+
+Regional IG - Additional methods of submission
+In addition to an electronic Gateway, some regions provide additional methods
+for submitting ICSRs:
+• Web Trader
+      o    An alternative solution to the use of a local Gateway to support the
+           electronic transmission of ICSRs and ACKs.
+      o    Allows registered EDI Partners to exchange EDI Messages.
+• Web Based Portal
+      o    Allows registered EDI Partners to generate fully ICH E2B(R3)
+           compliant ICSRs and ACKs and to electronically upload these
+           messages securely.
+      o    May allow registered EDI Partners to view the date of the transmission
+           of all EDI Messages that have been sent and received.
+Source: EU ICSR Implementation Guide, March 2021                            13
+                                     Regional requirements and IGs
+
+
+Regional IG - Business Continuity
+System failures may occur at either the sender or receiver location.
+
+Examples include:
+• Failure to generate safety messages.
+• Transmission failure by sender gateway.
+• Failure of message receipt.
+• Processing failure at recipient's database.
+
+The regional IG should specify the procedures to be followed in each
+failure scenario.
+
+
+
+Source: EU ICSR Implementation Guide, March 2021                       14
+                          Regional requirements and IGs
+
+
+Regional IG – region specific Business Rules
+Technical details for composing a valid ICSR should include:
+• Information required by the message header such as XML character set information.
+• Location of XML schemas used to validate safety messages.
+• Information on receiver identifiers used for Gateway routing or internal message routing.
+• Information on how to submit attachments and the allowable file formats, media types,
+  representation, or compression.
+• Information on the use of local language in safety messages.
+• Specific guidance on regional requirements for specific data elements and values – if
+  applicable.
+• Information on data elements that are mandatory for a particular region.
+
+
+
+                                                                                   15
+                      Regional requirements and IGs
+
+
+Regional IG – Business Rule spreadsheet
+• Regulators are advised to present regional data elements, business
+  rules and/or value sets (when applicable) consistently in the ‘ICH
+  E2B(R3) Core Data Elements and Business Rules template‘ available
+  in the ICH E2B(R3) IG package.
+
+
+
+
+                                                                       16
+                                      Regional requirements and IGs
+
+
+ Regional IG – region specific Business Rules
+• To properly assign regional data elements, it is necessary to have a basic
+  understanding of the International Organisation for Standardisation (ISO) /
+  the Health Level Seven (HL7) ICSR as this is the basis for the ICH
+  E2B(R3) ICSR message specification.
+
+• For region specific value sets it may be necessary to specify an OID
+  (Object Identifier Code).
+
+• See section 4 of this Training Module for more information.
+
+
+
+
+ Source: EU ICSR Implementation Guide, March 2021                        17
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      18
+                      Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Considerations for planning transition from ICH
+E2B(R2) to ICH E2B(R3)
+• It is expected that ICH E2B(R2) will be phased out at some point in
+  time, however:
+    o Global companies will need to be prepared to exchange messages
+      using both ICH E2B(R2) and ICH E2B(R3).
+    o Regulatory authorities need to consider a transitional phase during
+      which both versions are accepted.
+• The backwards/forwards compatibility (BFC) documentation published
+  by ICH in the ICH E2B(R3) IG package provides a starting point for
+  analysing incompatibilities.
+• Conversion tools are available for use with major commercial safety
+  database products.
+   o Note that conversions have implications on data quality and
+      impacts data analysis.
+                                                                        19
+             Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+ICH E2B(R2) comparison with ICH E2B(R3)
+                      ICH                                      ICH
+                    E2B(R2)                                  E2B(R3)
+
+
+
+
+                                                             20
+                           Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Transitioning from ICH E2B(R2) to ICH E2B(R3)
+A General Approach for Analysis
+
+Review each ICH E2B(R3) data element section by section.
+
+
+
+
+      Map each ICH E2B(R2) and ICH E2B(R3) Data Element to
+      fields in your safety database. Identify any gaps.
+
+
+            Decide how to handle ICH E2B(R3) data elements that do not
+            currently exist in your safety dataset.
+            Do you need to add any new fields? Are any conversions
+            required? Have you defined all the necessary business rules?
+
+
+                  Identify data changes that may impact business processing.
+                  For example, does your database support seriousness at the
+                  event level?
+
+                                                                               21
+                       Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Forwards Compatibility of Regional Data Element
+Forwards compatibility refers to the mapping between ICH E2B(R2) and
+ICH E2B(R3) data elements and rules for conversion.
+• For the Regulator
+   o If a new regional data element was added for the first time in ICH
+     E2B(R3), then no forward compatibility is required.
+   o If an existing ICH E2B(R2) regional data element was added in
+     ICH E2B(R3), then provide the mapping and the rules for
+     conversion.
+• For the Company
+   o   Follow the forward compatibility rules provided by the regulators.
+
+
+
+                                                                            22
+                      Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Differences between ICH E2B(R2) and ICH E2B(R3)
+The following 7 slides provide a non-exhaustive set of examples of some
+of the most-important changes between the ICH E2B(R2) and ICH
+E2B(R3) structures.
+For a full list of the changes, see the BFC documentation published by
+ICH in the ICH E2B(R3) IG package.
+
+
+
+
+                                                                         23
+                        Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Changes/Differences ICH E2B(R2) and ICH E2B(R3)
+Differences between versions
+
+Concept                  ICH E2B(R2)         ICH E2B(R3)
+Amendment Reports        N/A                 Reports may be nullified or
+                                             amended
+Attachments              Provided separately Embedded in the ICSR
+                         from the message
+Seriousness Criteria     Case Level          Event Level
+Medical Confirmation     Case Level          Event Level
+Country of Occurrence    Case Level          Event Level
+Null Flavors             N/A                 Used to indicate why information
+                                             may be missing
+IDMP – Identification of N/A                 Ability to use controlled
+Medicinal Products                           vocabularies when available
+                                                                           24
+                         Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Additional Key Differences (1/5)
+New, Changed and Expanded Data Elements
+
+ ICH            Description                     Change
+ E2B(R3) ID
+ C.1.6.1.r.1    Documents Held by Sender        Expanded from 100 to 2,000
+                                                characters
+ C.1.9.1.r.1    Source(s) of the Case           Expanded from 50 to 100 characters
+                Identifier
+ C.1.11.2       Reason for Nullification /      Expanded from 200 to 2,000
+                Amendment*                      characters
+*Amendments are new in E2B(R3). E2B(R2) only allowed Nullification
+
+
+
+
+                                                                              25
+                       Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Additional Key Differences (2/5)
+New, Changed and Expanded Data Elements
+Section C.5 – Study Identification
+ICH           Description                           Change
+E2B(R3) ID
+C.5.2         Study Name                            Expanded from 100 to 2,000
+                                                    characters
+C.5.3         Sponsor Study Number                  Expanded from 35 to 50
+                                                    characters
+Section E.i – Reaction(s)/Event(s) (Repeat as necessary)
+ICH           Description                           Change
+E2B(R3) ID
+E.i.1.1a      Reaction / Event as Reported by the   Expanded from 200 to 250
+              Primary Source in Native Language     characters
+E.i.1.2       Reaction / Event as Reported by the   New in ICH E2B(R3)
+              Primary Source for Translation
+                                                                             26
+                     Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Additional Key Differences (3/5)
+New, Changed and Expanded Data Elements
+
+Section H – Narrative Case Summary and Further Information
+ICH          Description             Change
+E2B(R3) ID
+H.2          Reporter’s Comments     Expanded from 500 to 20,000
+                                     characters
+H.4          Sender’s Comments       Expanded from 2,000 to 20,000
+                                     characters
+H.5.r.1a     Case Summary and        New field in ICH E2B(R3) for local
+             Reporter’s Comments     language requirements
+             Text
+
+
+
+
+                                                                          27
+                            Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+Additional Key Differences (4/5)
+New, Changed Expanded and Deleted Data Elements
+ Section G.k Drug(s) Information (Repeat as necessary)
+ICH E2B(R3) ID   Description                          Change
+G.k.2.2          Medicinal Product Name as            Expanded from 70 to 250 characters
+                 Reported by the Primary Source
+G.k.2.3.r.1      Substance / Specified Substance      Expanded from 100 to 250
+                 Name                                 characters
+G.k.7.r          Indication for Use in Case (repeat   More than one indication can be
+                 as necessary)                        provided
+G.k.11           Additional Information on Drug       Expanded from 100 to 2,000
+                 (free text)                          characters
+
+ICH           Description                             Change
+E2B(R2) ID
+B.4.k.5.3     Drug separate dosage number             Deleted
+B.4.k.5.4     Number of units in the interval         Retained, but ICH E2B(R3) use
+                                                      altered
+B.4.k.5.5     Definition of the time interval unit    Retained                          28
+                     Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+Additional Key Differences (5/5)
+New, Changed and Expanded Data Elements
+
+• Acceptable data type, data length and values allowed are also
+   different.
+
+
+Example. G.k.5b (B.4.k.5.7) Cumulative Dose to First Reaction (unit)
+
+Concept              ICH E2B(R2)         ICH E2B(R3)
+Data Type            3N                  50AN
+Value Allowed        32 codes            Constrained UCUM codes and
+                                         {DF}
+
+
+
+
+                                                                      29
+                                              Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+ Mapping Between ICH E2B(R2) and ICH E2B(R3)
+Most of ICH E2B(R2) data elements are mapped to ICH E2B(R3) data elements
+                          ICH E2B(R2)                                                         ICH E2B(R3)
+  Element ID                   Element Name                    Element ID                          Element Name
+  B.1          Patient Characteristics (header / entity)       D            Patient Characteristics
+
+  B.1.1        Patient                                         D.1          Patient (name or initials)
+                                                                            Patient Medical Record Number(s) and Source(s) of the
+                                                               D.1.1
+                                                                            Record Number (if allowable)
+
+               Patient Medical Record Number(s) and
+                                                                            Patient Medical Record Number(s) and Source(s) of the
+  B.1.1.1a     Source(s) of the Record Number (GP Medical      D.1.1.1
+                                                                            Record Number (GP Medical Record Number)
+               Record Number)
+
+               Patient Medical Record Number(s) and
+                                                                            Patient Medical Record Number(s) and Source(s) of the
+  B.1.1.1b     Source(s) of the Record Number (Specialist      D.1.1.2
+                                                                            Record Number (Specialist Record Number)
+               Record Number)
+
+               Patient Medical Record Number(s) and
+                                                                            Patient Medical Record Number(s) and Source(s) of the
+  B.1.1.1c     Source(s) of the Record Number (Hospital        D.1.1.3
+                                                                            Record Number (Hospital Record Number)
+               Record Number)
+
+               Patient Medical Record Number(s) and
+                                                                            Patient Medical Record Number(s) and Source(s) of the
+  B.1.1.1d     Source(s) of the Record Number (Investigation   D.1.1.4
+                                                                            Record Number (Investigation Number)
+               Number)
+
+  B.1.2        Age Information (header)                        D.2          Age Information
+  B.1.2.1a     Date of Birth (date format)
+  B.1.2.1b     Date of Birth                                   D.2.1        Date of Birth
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      31
+                                         Regulatory authority implementation considerations
+
+Regulatory authorities should consider
+• Development of Regional Implementation Guideline and other technical
+    materials
+      o   Consider existing regional requirements of other ICH regulators.
+• Methods of submission
+• Testing with stakeholders
+      o   Conduct large-scale pilot testing(s) with stakeholders and IT system vendors to identify
+          issues to be resolved.
+      o   ICH regulators are recommended to perform cross-regional testing if regional data
+          elements are defined.*
+• Transition timeline
+      o   Consider a feasible timeline by which all stakeholders can begin ICH E2B(R3) reporting.
+      o   Consider a feasible time to phase out ICH E2B(R2) reporting (if applicable).
+• Stakeholder involvement
+      o   Including WHO Programme for International Drug Monitoring.
+• The impact of ICH E2B(R3) on any downstream systems, e.g., analytics tools
+*https://www.ich.org/page/contact-form
+                                                                                         32
+                                            Regulatory authority implementation considerations
+
+
+   Methods of submission
+
+   • Consider the necessity of multiple electronic ICSR
+        submission methods based on the capabilities
+        of stakeholders who will be required to submit ICH
+        E2B(R3) messages.
+           o ESTRI Gateway.
+           o EDI.*
+           o Other (e.g., web based portal).
+
+
+
+
+*Electronic data interchange. Wikipedia. Available from: https://en.wikipedia.org/wiki/Electronic_data_interchange (Page Version: 3 January 2026)
+
+
+
+                                                                                                                                   33
+                        Regulatory authority implementation considerations
+
+
+Provide ICSR submission support resources
+• Consider the necessity of providing ICSR submission
+ support resources for stakeholders that do not have the
+ means.
+   o   Data entry resource.
+        - To support ICSR file creation and validation based on the ICH E2B(R3)
+          guideline and regional guideline.
+   o ICSR submission resource with digital signature for Gateway
+     submission.
+       - To prevent spoofing.
+       - To detect data manipulation.
+       - To encrypt and decrypt ICSR files.
+   o Training resources & environment for sender’s validation.
+       - To simulate ICSR transmission.
+                                                                            34
+                          Regulatory authority implementation considerations
+
+
+
+Testing
+• Pre-go-live Testing with stakeholders is recommended.
+   o To support submission and receipt validation.
+   o As many stakeholders as possible should take part in testing, e.g.:
+       - Regulatory authorities.
+       - Pharmaceutical companies (from small to medium to large companies).
+       - System vendors.
+
+• Detailed testing plan based on practical use cases and multiple
+  scenarios and viewpoints is useful to ensure a smooth transition.
+   o Multiple rounds of testing would be preferred.
+   o Testing exchange of ACK messages should be taken into account.
+
+• Testing environment should permit continuous testing by
+  stakeholders, e.g., for system upgrades.
+
+
+
+                                                                               35
+                      Regulatory authority implementation considerations
+
+
+Transition Period
+• Consider the necessity of a transition period from ICH
+ E2B(R2) to ICH E2B(R3).
+   o Adopting ICH E2B(R3) is challenging not only for regulatory authorities
+     but also pharmaceutical companies.
+   o Implementing ICH E2B(R3) will likely require upgrades or
+     enhancements to existing systems and processes.
+       - Allow enough time for stakeholders to plan their transition.
+       - Feasible plan should be prepared with stakeholders' input.
+   o Regulators should consider the impact of receiving data simultaneously
+     in ICH E2B(R2) and ICH E2B(R3) on any downstream systems, e.g.,
+     analytics tools.
+
+
+
+
+                                                                      36
+                      Regulatory authority implementation considerations
+
+
+Stakeholder involvement
+• Joint planning and collaboration helps ensure successful
+  implementation and transition.
+
+• Provide stakeholders with regular updates on progress.
+
+• Conduct public meetings with stakeholders to:
+    o Enable two-way communication for questions and status.
+    o Collect feedback from implementers.
+    o Resolve challenges and answer questions.
+
+
+
+
+                                                                     37
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC/EMA, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      38
+                          Industry implementation considerations
+
+
+ Pharmaceutical companies' considerations (1/2)
+A pharmaceutical company implementation strategy largely depends on their
+geographic coverage:
+• Are these regulators still accepting ICH E2B(R2)? ICH E2B(R3) only? Or both ICH
+  E2B(R2) and ICH E2B(R3)? Is there a deadline for accepting only ICH E2B(R3)?
+• Which methods of submission are accepted by these regulators?
+• Which regulators need to receive ICSRs: only 1 region? or multiple regions?
+• Are submission tools provided by regulators (if any) suitable for your needs?
+
+
+                                        There are several options to adapt ICH E2B
+                                        reporting as follows:
+                                        •   Direct data entry to regulator's web site.
+                                        •   Stand-alone tool to generate XML files.
+                                        •   Regional specific safety database.
+                                        •   Global single safety database.          39
+                        Industry implementation considerations
+
+
+ Pharmaceutical companies' considerations (2/2)
+If the company has implemented a single, global system, the company will
+have to understand not only the differences between ICH E2B(R2)
+and ICH E2B(R3), but must also understand each regional requirement.
+     • Data entry guidelines should consider regional requirements.
+     • Business rules should take into consideration regional data logic
+        checks and any limitations on file size/file formats in each region.
+
+
+
+
+                                                                          40
+                        Industry implementation considerations
+
+
+Consideration points from company point of view
+• There are differences in file size and file formats between ICH
+   E2B(R2) and ICH E2B(R3). These differences must be considered for
+   submissions to different agencies or partners.
+• The company needs to ensure field-level mapping for ICH E2B(R2)
+   and ICH E2B(R3) are correct based on the ICH IG and that the
+   mappings also conform with regional requirements.
+• The company may decide to create custom business rules and
+   specific logic for populating some fields (e.g., Null Flavor, patient
+   information, etc.).
+
+
+
+
+                                                                           41
+                    Industry implementation considerations
+
+The changed field from ICH E2B(R2) and ICH E2B(R3)
+(1/3)
+  A) New fields
+  B) Deleted fields
+  C) Structure changes
+  D) Data length change
+
+
+
+
+                                                             42
+                     Industry implementation considerations
+
+The changed field from ICH E2B(R2) and ICH E2B(R3)
+(2/3)
+  Example 1 : Structure change of Lab test result
+                                           ICH E2B(R2): B.3.1d Test Result (value/qualifier)
+
+
+                                           ICH E2B(R3): F.r.3.2 Test Result (value)
+
+                                           ICH E2B(R3): F.r.3.1 Test Result (code)
+
+  •b                                       ICH E2B(R3): F.r.3.3 Test Result (unit)
+
+                                           ICH E2B(R3): F.r.3.4 Result Unstructured
+                                           Data (free text)
+
+                                          Different mapping would be required
+                                            from the same filed of database.
+                                            • ICH E2B(R2) accept alphanumeric
+                                                (AN) value for Test result field
+                                                (B.3.1.d).
+                                            • ICH E2B(R3) accept only numeric
+                                                value for test result field (F.r.3.2).
+                                            • If needed, the company would need
+                                                                                43
+                                                to export AN values for F.r.3.4.
+                        Industry implementation considerations
+
+The changed field from ICH E2B(R2) and ICH E2B(R3)
+(3/3)
+  Example2 : Data length change of Narrative field
+
+
+                      ICH E2B(R2): B.5.1 20,000 AN
+                      ICH E2B(R3): H.1 100,000 AN
+
+
+  The company may want to set the business rule to limit the narrative to
+  the length for ICH E2B(R2) (20,000AN) to avoid truncating the narrative
+  when exporting ICH E2B(R2) messages.
+
+
+
+
+                                                                        44
+                          Industry implementation considerations
+
+
+Pharmaceutical companies' considerations (1/2)
+• Testing with regulatory authorities
+    o   The system vendor should test their software with the regulator to ensure
+        compatibility with the regulator's requirements.
+    o   The company should conduct testing with each regulator to ensure
+        adherence with regulator requirements.
+    o   The company should also conduct the testing with regulator to ensure the
+        system is accurately implemented.
+    o   The company should use validation tools provided by regulators (if
+        available).
+    o   After a system upgrade, the company should check if re-testing is required
+        by the regulator(s).
+    o   The company should test receipt and processing of ICSRs and ACKs within
+        their Safety database.
+
+
+
+
+                                                                               45
+                      Industry implementation considerations
+
+
+Pharmaceutical companies' considerations (2/2)
+• Companies should ensure pharmacovigilance staffs are suitable,
+  educated and trained in ICH E2B(R3).
+• The company should consider the impact of ICH E2B(R3) on
+  downstream systems such as analytics tools, process for producing
+  aggregate report summary tables, and other systems and processes.
+
+
+
+
+                                                                      46
+                       Industry implementation considerations
+
+
+Adapting E2B Submissions in company
+Consider which strategies are appropriate in each region:
+• Database for ICH E2B(R3)
+      A) Build a new ICH E2B(R3) database separately from the existing
+          ICH E2B(R2) database.
+      B) Integrate with the existing ICH E2B(R2) database to build single
+          database.
+
+• ICSR reception system for ICH E2B(R3)
+      A) Build a new ICH E2B(R3) ICSR reception system separately from
+          the existing ICH E2B(R2) ICSR reception system.
+      B) Integrate with the existing ICH E2B(R2) ICSR reception system to
+          build single ICSR reception system.
+
+• ICSR submission system for ICH E2B(R3) ICSRs
+      A) Set up new ICH E2B(R3) ICSR submission system separately
+          from the existing ICH E2B(R2) ICSR submission system
+      B) Integrate with the existing ICH E2B(R2) ICSR submission system
+                                                                      47
+                           Industry implementation considerations
+
+
+  Capability to support both ICH E2B(R2) and ICH E2B(R3)
+
+ Assess the need to support both
+  ICH E2B(R2) and ICH E2B(R3)
+
+Local company
+                                                MHLW/PMDA, Japan
+
+                                      ICH E2B(R3)
+
+
+
+
+                                                                    HQ
+
+           ICH E2B(R3)
+
+
+
+
+       License partner A                                            Any Health Authorities
+                                  License Partner B                            48
+                              Industry implementation considerations
+
+Capability to support both ICH E2B(R2) and ICH E2B(R3)
+in case of Global Single Database
+ It is the sender’s responsibility to monitor
+ completeness of messages being
+ successfully acknowledged (reconcile).
+                                                        MHLW/PMDA, Japan;
+                                                        EC, Europe; …
+
+                       Data Entry                         Data Entry
+
+
+
+      Local company                                                            HQ
+
+
+
+                                         ICH E2B(R2)
+
+
+
+
+       License partner A                                               Any Health Authorities
+                                                                                       49
+                                    License Partner B
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      50
+                      Focus on ISO/HL7 ICSR for assigning regional data
+                      elements
+
+ISO/HL7 27953_2 standard (1/4)
+This section explains
+    o how to utilize the ISO package and ICH E2B(R3) Implementation
+      Package to learn and
+    o understand the HL7 ICSR Refined Message Information Models
+      (RMIMs) and ICH E2B(R3) message
+
+•   Basic understanding of HL7 ICSR RMIM is necessary to interpret ICH
+    E2B(R3) message and to assign additional regional data elements
+    properly
+
+
+
+
+                                                                          51
+                                      Focus on ISO/HL7 ICSR for assigning regional data
+                                      elements
+
+ISO/HL7 27953_2 standard (2/4)
+• The ICH E2B(R3) ICSR message standard was developed through a
+  collaborative relationship between the ICH and the Joint Initiative
+  Council (JIC)
+   o The JIC is a partnership of ISO, HL7, the European Committee for
+      Standardisation (CEN), the Clinical Data Interchange Standards
+      Consortium (CDISC), SNOMED International (formerly known as
+      IHTSDO), and GS1.
+• The ICSR standard named ‘ISO / HL7 27953-2: 2011 Health informatics
+  -- Individual case safety reports (ICSRs) in pharmacovigilance -- Part 2:
+  Human pharmaceutical reporting requirements for ICSR’ is available at
+  the ISO website*.
+
+
+
+
+*https://www.iso.org/iso/store.html
+                                                                                          52
+                     Focus on ISO/HL7 ICSR for assigning regional data
+                     elements
+
+ISO/HL7 27953_2 standard (3/4)
+• ISO/HL7 27953_2 was created for
+  regulatory reporting for human
+  pharmaceuticals
+• ISO /HL7 27953-2 message is
+  based on HL7 Version 3 (v3)
+  Standards
+
+
+
+
+                                                                         53
+                           Focus on ISO/HL7 ICSR for assigning regional data
+                           elements
+
+Introduce New Regional Data Elements (1/3)
+• New data elements most likely will be introduced by a regulator.
+• Define the new data element. This includes:
+    o   Name of the data element.
+    o   Description for the data element.
+    o   Are Observation values required?
+    o   Data type and Data length.
+    o   Data Conformance (e.g., required, optional, conditional-required).
+    o   Data Rules.
+    o   Appropriate Null Flavor, if data element required and not available.
+• Identify the class for the new data element in the HL7 model.
+    o HL7 Observation Class and CE Data Type,
+    o HL7 Act Class and Instance Identifier Data Type,
+
+• HL7 model will help to define the xPath.
+                                                                               54
+                          Focus on ISO/HL7 ICSR for assigning regional data
+                          elements
+
+Introduce New Regional Data Elements (2/3)
+• If Observation values are required:
+    o Identify the standards to be used and the appropriate OID.
+    o If standard not available, then request the appropriate SDO for creation of the
+      terminology (including the concept and definition, all its associated term
+      options and term definitions).
+    o If SDO does not recommend but is still needed, then prepare regional OID.
+
+
+        - ICH Arc: 2.16.840.1.113883.3.989.5.1.2
+        {joint-iso-itu-t(2) country(16) us(840) organization(1) hl7(113883)
+        externalUseRoots(3) ich-estri(989) regional-specialised(5) sub-reg(1) fda(2)}
+
+        1 – FAERS 2.16.840.1.113883.3.989.5.1.2.1
+           {joint-iso-itu-t(2) country(16) us(840) organization(1) hl7(113883)
+           externalUseRoots(3) ich-estri(989) regional-specialised(5) sub-reg(1) fda(2)
+           FAERS(1)}
+
+                                                                                    55
+                         Focus on ISO/HL7 ICSR for assigning regional data
+                         elements
+
+Introduce New Regional Data Elements (3/3)
+• Regional OIDs use
+   {joint-iso-itu-t(2) country(16) us(840) organization(1) hl7(113883) externalUseRoots(3)
+   ich-estri(989) regional-specialised(5) sub-reg(1) fda(2) FAERS(1)}
+   o 1 - Code List: 2.16.840.1.113883.3.989.5.1.2.1.1
+   o 2 – namespace: 2.16.840.1.113883.3.989.5.1.2.1.2
+   o 3 – observationCode: 2.16.840.1.113883.3.989.5.1.2.1.3
+
+
+
+
+                                                                                   56
+              Focus on ISO/HL7 ICSR for assigning regional data
+              elements
+
+ISO/HL7 27953_2 standard (4/4)
+            With ISO package unzipped, click on the
+            Index.htm file to open HL7 ICSR Cover page.
+
+
+
+
+               Left panel provides good training/reading
+               material to understand HL7 V3 standard.            57
+                       Focus on ISO/HL7 ICSR for assigning regional data
+                       elements
+
+
+ HL7 ICSR RMIM (1/3)
+• Click on “5 Human Pharmaceuticals Message Specification” and scroll
+  down to section 5.5.1 for the HumanPharmaceuticalsBaseRMIM, click on
+  the diagram to open a large model for study.
+
+
+
+
+                                                                           58
+                  Focus on ISO/HL7 ICSR for assigning regional data
+                  elements
+
+HL7 ICSR RMIM (2/3)
+High-level grouping
+                             Drug and
+                           Medical History
+                              (CMET)
+
+                                                The
+       Reporter                                Report
+                                                           Attachment
+
+
+
+
+       Patient
+                                                     Adverse Drug
+                                                     Reaction (ADR)
+
+                       Clinical
+                       Study
+
+                                                                      59
+                       Focus on ISO/HL7 ICSR for assigning regional data
+                       elements
+
+  HL7 ICSR RMIM (3/3)
+• From the base diagram, click on boxes noted as “CMET” to open linked
+  modules/diagrams.
+
+
+
+
+                                                                           60
+              Focus on ISO/HL7 ICSR for assigning regional data
+              elements
+
+Use ICH E2B(R3) Reference Instance to learn the
+model
+
+                                                             Patient
+
+
+
+
+                                                             Patient
+                                                              ID(s)
+
+
+
+
+                                                              Parent
+
+
+
+
+                                                                  61
+                                                                                        Focus on ISO/HL7 ICSR for assigning regional data
+                                                                                        elements
+
+         Use Reference Instance to traverse the RMIM
+                                                                                                                         Report
+                                                                                                                       Starts Here
+
+
+
+
+                                                                            Parent
+
+
+
+
+  Patient
+    ID
+
+/MCCI_IN200100UV01[@ITSVersion='XML_1.0'][@xsi:schemaLocation='urn:hl7-org:v3
+MCCI_IN200100UV01.xsd']/PORR_IN049016UV[r]/controlActProcess[@classCode='CA
+CT'][@moodCode='EVN']/subject[@typeCode='SUBJ'][1]/investigationEvent[@classCod
+e='INVSTG'][@moodCode='EVN']/component[@typeCode='COMP'][adverseEventAsse                                             /MCCI_IN200100UV01[@ITSVersion='XML_1.0'][@xsi:schemaLocation='urn:hl7-org:v3
+ssment][1]/adverseEventAssessment[@classCode='INVSTG'][@moodCode='EVN']/subj
+ect1[@typeCode='SBJ'][1]/primaryRole[@classCode='INVSBJ']/player1[@classCode='P                             Path to   MCCI_IN200100UV01.xsd']/PORR_IN049016UV[r]/controlActProcess[@classCode='CACT'][@moodCode='EV
+                                                                                                                      N']/subject[@typeCode='SUBJ'][1]/investigationEvent[@classCode='INVSTG'][@moodCode='EVN']/component[
+
+                                                                                                            Patient
+SN'][@determinerCode='INSTANCE']/asIdentifiedEntity[@classCode='IDENT'][code[@c                                       @typeCode='COMP'][adverseEventAssessment][1]/adverseEventAssessment[@classCode='INVSTG'][@mood
+ode='3'][@codeSystem=''2.16.840.1.113883.3.989.2.1.1.4']][1]/id[@root='2.16.840.1.113                                 Code='EVN']/subject1[@typeCode='SBJ'][1]/primaryRole[@classCode='INVSBJ']/player1[@classCode='PSN'][
+883.3.989.2.1.3.9'][1]/@extension                                                                                     @determinerCode='INSTANCE']/name[1]/text()
+
+
+
+
+                                                                                                                                                                                             62
+                         Focus on ISO/HL7 ICSR for assigning regional data
+                         elements
+
+HL7 ICSR V3
+• The ISO/HL7 ICSR is based on HL7 Reference Information Model (RIM)
+  Release 2 and is bound to HL7 Abstract Data Types Release 1.
+• Click on Annex D to learn the HL7 V3 standard.
+   o RIM, D-MIM, and R-MIM.
+   o Classes, Relationships, and Attributes.
+   o Data Types.
+
+
+
+
+                                                                             63
+                       Focus on ISO/HL7 ICSR for assigning regional data
+                       elements
+• RMIM/DMIM is based on a subset of cloned                      HL7 V3 RIM class
+  classes from RIM.
+• The cloned classes contain a subset of
+  attributes from RIM classes.
+• Example – Person2 attributes
+   o Name & telecom attributes inherits form Entity
+     class
+   o AdministrativeGenderCode, birthtime,
+     deceasedInd & deceasedTime attributes
+     inherits from LivingSubject class
+   o addr & raceCode attributes inherits from
+     Person class
+ICSR RMIM class
+
+
+                                         Any Classes or Attributes not in ISO/HL7 ICSR
+                                         RMIM will not be validated against the ICSR
+                                         schema
+                                                                               64
+                             Focus on ISO/HL7 ICSR for assigning regional data
+                             elements
+
+   HL7 V3 Data Type
+Click on Annex F for Hl7
+Data Type
+Specifications
+
+
+
+
+ • Data types
+     o   Are specifications for the value domain of an attribute.
+ • Data types have components, except “Primitive Data Type”
+ • Each component is assigned a data type
+ • Data types have hierarchies
+                                                                                 65
+                          Focus on ISO/HL7 ICSR for assigning regional data
+                          elements
+
+
+HL7 Coded Data Types (such as Concept Descriptor (CD), Coded
+With Equivalents (CE), Concept Role (CR), Coded Simple Value (CS),
+and Coded Value (CV)) utilize “codeSystem” for interpretation /
+validation of the code
+Data Type for the codeSystem is Unique Identifier String (UID).
+UID is a character string that uniquely identify an object globally.
+The form of UID can be an OID, a Universally Unique Identifier (UUID) or
+a Real User Identifier (RUID).
+UID is associated with one vocabulary domain:
+• HL7 defined domain.
+• HL7 recognized external coding scheme : ICD-10, ISO 3166, LOINC,
+  MedDRA, UCUM.
+• Locally-defined codes.
+• Extensibility
+    o   CNE: coded no extensions.
+    o   CWE: coded with extensions.                                           66
+                         Focus on ISO/HL7 ICSR for assigning regional data
+                         elements
+
+Object Identifier (OID)
+• An OID is a sequence of numbers to uniquely identify an object.
+• These numbers are written either as a string of digits separated by dots
+  or as a list of named ‘branches.’
+   o ICH - 2.16.840.1.113883.3.989
+
+   o   {joint-iso-itu-t.country.us.organization.hl7.externalUseRoots.ich-estri}
+
+• An organization with a registered OID can create and assign child OIDs
+  from the registered OID.
+
+• Please refer to ICH M2 Information Paper for detail information on OID -
+  https://admin.ich.org/sites/default/files/inline-files/OID_Information_Paper_1.pdf.
+
+
+
+
+                                                                                67
+                        Focus on ISO/HL7 ICSR for assigning regional data
+                        elements
+
+ ICH OID assignment framework (1/2)
+• ICH is a Registration Authority under the arc of HL7 with responsibility to
+  assign its own OIDs.
+   o 2.16.840.1.113883.3.989 {joint-iso-itu-
+      t.country.us.organization.hl7.externalUseRoots.ich-estri}.
+• ICH M2 EWG acts on behalf of ICH to assign and maintain OID values in
+  partnership with the particular relevant ICH EWG developing a standard
+  that may require code lists or namespaces.
+• Code list versions will be managed and indicated on ESTRI website but
+  OID values will not change as versions change.
+
+
+
+
+                                                                            68
+                      Focus on ISO/HL7 ICSR for assigning regional data
+                      elements
+
+  ICH OID assignment framework (2/2)
+                         • ICH Root OID (assigned to ICH, also
+                            known as a “namespace”)
+
+                         • Usage Category
+                             o (e.g., 2=message standard)
+                             o A “placeholder” allowing ICH to
+                               assign OID “branches” in the future
+                               for uses beyond message standards
+
+                         • Standard
+                             o (e.g., 1=ICSR)
+
+                         • Code Set Identifier
+                                    “namespace sub-tree” which is managed
+<ICHROOTOID>.2.1.XX                  by ICH and used to assign identifiers to
+                                               objects which ICH manages.
+                                                                           69
+                        Focus on ISO/HL7 ICSR for assigning regional data
+                        elements
+
+  ICH OID assignment framework for ICH E2B
+• ich-estri 2.16.840.1.113883.3.989
+   o ich-estri-msg-stds 2.16.840.1.113883.3.989.2
+      - ich-estri-msg-stds-e2b-icsr 2.16.840.1.113883.3.989.2.1
+          • ich-estri-msg-stds-e2b-icsr-code-lists 2.16.840.1.113883.3.989.2.1.1
+          • ich-estri-msg-stds-e2b-icsr-documents
+            2.16.840.1.113883.3.989.2.1.2
+          • ich-estri-msg-stds-e2b-icsr-other-namespaces
+            2.16.840.1.113883.3.989.2.1.3
+   o ich-estri-regional-specialized.sub-reg 2.16.840.1.113883.3.989.5.1
+      - ich-estri-regional-specialized.sub-reg.eu 2.16.840.1.113883.3.989.5.1.1
+      - ich-estri-regional-specialized.sub-reg.fda 2.16.840.1.113883.3.989.5.1.2
+      - ich-estri-regional-specialized.sub-reg.smc 2.16.840.1.113883.3.989.5.1.5
+
+
+                                                                            70
+                                            Focus on ISO/HL7 ICSR for assigning regional data
+                                            elements
+
+
+       Illustrated Node Hierarchy
+                                                          • Versioning
+                                                             o Versions of the code list will be tracked
+                                                               by ICH internally; however, the OID
+                                                               will not change for a new version.
+                          1.   ICSR CL #1 - MessageType      o Decision: no sub-branch or new OID
+                          2.
+                          3.
+                               ICSR CL #2 - UCUMRelated
+                               ICSR CL #3 - ReportType
+                                                               for versions.
+                          ..
+                     1.
+                           .                              • Common Code Lists
+<ICHROOTOID>.   1.        1.   RPS*CL #1 - TBD               o   Over time, some code lists may be
+                          2.
+                          3.
+                               RPS CL #2 - TBD
+                               RPS CL #3 - TBD
+                                                                 applicable to multiple standards. In
+                     2.   ..                                     such cases, subsequent uses would
+                           .                                     reference the originally assigned code
+                     3.   n… (Future use standard CL)            list OID. For example, it is acceptable
+                2.   n.   n… (Future use)                        for RPS to use a code list that has a
+                3.   n.   n… (Future use)
+                                                                 value of “1” at sub-branch level 2.
+                ..
+                 .
+                                                             NOTE: consideration was given to removing
+                                                             sub-branch level 2 in the “code systems”
+                                                             branch, however, this has been retained for the
+       *RPS: Regulated Product Submission                    time being.                              71
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      72
+                                           Annex : Case Studies – FDA, United States
+
+
+E2B(R3) Implementation Milestones in FDA, United States
+in the case of FAERS
+                                                                            PUBLIC MEETING &
+                                                                                TESTING
+                       2020                                 2022                                   2024
+                                                                        • Public meeting to
+  TECHNICAL                             PREPARATION OF                    communicate                        VOLUNTARY PERIOD
+SPECIFICATION                             REGIONAL IG                     Technical Specs                         ENDS
+                                                                        • System testing and
+Define regional                           Regional                        Industry Testing                    FAERS to only accept
+extensions and                      Implementation Guide                • Published                           ICSRs via Gateway in
+ specification                       package developed                    updated regional te                  ICH E2B(R3) format
+                                                                          chnical specification
+
+
+                  IMPLEMENTATION                     SYSTEM DEVELOPMENT                     PRODUCTION READY
+                  WORKING GROUP                          & REGIONAL IG
+                                                          PUBLICATION                       • Public
+                  WG included staff                                                           communication-
+                    from Business,                   • FAERS intake COTS                      FAERS ready to
+                  Vendor, Integrator,                  tool customized                        accept ICSRs in ICH
+                   Communication                       with regional                          E2B(R3) format
+    2019                                     2021      extension and             2023         including              2026
+                                                       Gateway setup.                         regional extensions
+                                                     • Published regional                   • Voluntary period
+                                                       technical                              starts Mar 2024
+Note: FDA, Unites States Vaccine Adverse Event         specification
+Reporting System (VAERS) electronic submission per
+ICH E2B(R3) format has been in operation since
+2015.                                                                                                                   73
+              Annex : Case Studies – FDA, United States
+
+
+Implementation Activities in FDA, United States
+
+
+
+
+                                                          74
+                       Annex : Case Studies – FDA, United States
+
+
+Regional Consideration in FDA, United States
+• Introduce New Regional Data Elements.
+• Publish Regional Technical Specification.
+• Publish Consolidated list of core ICH and Regional data elements with
+  business rules.
+• Publish Forward compatibility rules for the regional elements.
+• Provide ICH E2B(R3) validator tool that accounts for regional data
+  elements and regional rules.
+• Downstream systems impact considerations and reconciliation
+  opportunities.
+
+
+
+
+                                                                       75
+                      Annex : Case Studies – FDA, United States
+
+
+ICH E2B(R3) Validator in FDA, United States
+• FDA, United States ICH E2B(R3) Validator helps to facilitate the
+  validation of the ICH E2B(R3) XML files generated from companies'
+  safety database during the testing phase.
+• Provides a web-based interface that enables submitter to select an ICH
+  E2B(R3) XML file and validate.
+• The validation status and results are displayed to the user
+  immediately.
+
+
+
+
+                                                                      76
+              Annex : Case Studies – FDA, United States
+
+Approach to Triage of ICSRs via ESG in FDA,
+United States
+
+
+
+
+                            Triaging protects nonpublic information
+                                                            77
+                                      Annex : Case Studies – FDA, United States
+
+
+FDA, United States’ Regional IG Package
+Document / Web Page                                      Accessible At
+                                                         https://www.fda.gov/drugs/questions-and-answers-fdas-adverse-event-
+FDA, United States Adverse Event Reporting System
+                                                         reporting-system-faers/fda-adverse-event-reporting-system-faers-
+(FAERS) Electronic Submissions –Web page                 electronic-submissions
+FDA, United States Regional Implementation Guide for
+                                                     https://www.fda.gov/regulatory-information/search-fda-guidance-
+E2B(R3) Electronic Transmission of Individual Case
+                                                     documents/fda-regional-implementation-guide-e2br3-electronic-
+Safety Reports for Drug and Biological Products (Aug transmission-individual-case-safety-reports-drug
+2022)
+FDA, United States ICH E2B(R3) Core and Regional Data
+                                                      https://www.fda.gov/media/157982/download
+Elements and Business Rules v1.5 (Oct 2023)
+FDA, United States ICH E2B(R3) Forward Compatible
+                                                         https://www.fda.gov/media/157993/download
+Rules (Apr 2022)
+FDA, United States ICH ICSR XML Instances (Sep 2023)     https://www.fda.gov/media/157983/download
+                                                         https://www.fda.gov/regulatory-information/search-fda-guidance-
+Electronic Submission of IND Safety Reports - Technical
+                                                        documents/electronic-submission-ind-safety-reports-technical-
+Conformance Guide (Apr 2022)                            conformance-guide
+Electronic Submission of Expedited Safety Reports From https://www.fda.gov/regulatory-information/search-fda-guidance-
+IND-Exempt BA/BE Studies - Draft Guidance for          documents/electronic-submission-expedited-safety-reports-ind-exempt-
+Industry (Aug 2022)                                    babe-studies-guidance-industry
+
+FAERS ICH E2B(R3)Validator                               https://faers2-validator.preprod.fda.gov/LSMV/Validator
+
+                                                                                                                           78
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      79
+                          Annex : Case Studies – EC, Europe
+
+
+Introduction to EudraVigilance
+• EudraVigilance (EV) is the centralised European database of suspected
+  adverse reactions to medicines that are authorised or being studied in
+  clinical trials in the European Economic Area (EEA).
+  o   The database is managed by EMA, on behalf of the European National Competent
+      Authorities (NCAs).
+  o   EEA NCAs, marketing authorisation holders (MAHs) and clinical trial sponsors
+      submit ICSRs to EudraVigilance.
+  o   EudraVigilance was implemented in December 2001 using ICH E2B(R2).
+  o   Electronic reporting (ICH E2B(R2) format) was made legally mandatory in 2005
+  o   A new version of the EudraVigilance system supporting ICH E2B(R3) went live in
+      November 2017.
+      - Initially exchange of both ICH E2B(R2) and ICH E2B(R3) messages was
+      supported.
+      - As from June 2022 onwards only ICH E2B(R3) is supported (as per EU legislation).
+
+
+
+                                                                                 80
+                        Annex : Case Studies – EC, Europe
+
+
+EudraVigilance upgrade to ICH E2B(R3):
+EC, Europe Technical Planning
+• Before development started at EC, Europe the following
+ documents were prepared:
+   o EudraVigilance system business requirements.
+      - Creation of system use cases.
+   o Technical design documentation.
+      - Logical model including mappings to the ISO ICSR messaging model (XSD)
+         and Implementation Guides.
+       - Physical model including mapping to the ICH E2B(R2) logical model.
+           • Development of data migration scripts.
+
+• It took 6 months for this type of work to be completed.
+• Knowledge of HL7 V3 messaging helps with this technical
+ design work.
+                                                                              81
+                                                Annex : Case Studies – EC, Europe
+
+
+      Key milestones ICH E2B(R3) Implementation in EU
+                                                                                    GO-LIVE WITH ICH               MANDATORY USE OF ICH
+                                                                                    E2B(R3) MESSAGE                 E2B(R3) & EDQM FOR
+                                                                                       EXCHANGE          Nov            DOSE & ROA
+                       Q2 2016                                    Q1 2017                                2017
+                                                                               • Initial go-live in                • Date chosen based on
+  TECHNICAL                                 OPEN TESTING                         external testing                    stakeholder readiness
+SPECIFICATION                                                                    system                              survey from 2019
+                                                New test                       • All stakeholders                  • Mandatory use of
+Publication of EU                             environment                        free to use system                  EDQM terminology for
+implementation                            became available to                    to test their                       dose & Routes of
+      Guide                               all stakeholders for                   implementation                      Administration forced
+                                                 testing                                                             mandatory ICH E2B(R3)
+
+
+                        INITIAL                                    TRAINING                        PRODUCTION READY
+                     STAKEHOLDER                                 PROGRAMME
+                     TESTING WITH                                 LAUNCHED                         • 22 Nov 2017
+                    NEW EV SYSTEM                                                                    Production system
+                                                             • Training with                         goes live with ICH
+                    Scope to provide                           new ICH E2B(R3)                       E2B(R3) message
+                      opportunity to                           format EVWEB                          exchange
+      Dec           selected ’s to test         Q4 2016        launched for all        Jul 2017                             Jun
+      2014               the new                               stakeholders                                                2022
+                      functionalities                        • Video Training
+                     implemented in                            published for
+                      the EV system                            existing
+                                                               stakeholders for
+                                                               conversion from
+                                                               ICH E2B(R2) to ICH                                            82
+                                                               E2B(R3)
+                         Annex : Case Studies – EC, Europe
+
+
+ Relationship ISO ICSR standard, ICH E2B(R3) & the
+ EU ICSR IGs
+• The ISO standard provides the schema files (technical structure) to be
+  used to create ICSR messages.
+• The ICH E2B(R3) (IG) provides the core set of requirements for the
+  contents of messages (ICSRs and ACKs).
+• The EU ICSR IG supplements the ICH E2B(R3) IG with additional EU
+  specific requirements:
+    o Additional Data elements to the ICH IG.
+    o Controlled vocabularies specific to the EU.
+    o Business rules (some optional fields in ICH are mandatory in the EU).
+
+• It is emphasized that EU Implementers should not read ICH
+  documentation in isolation, but in conjunction with EU technical
+  documents.
+                                                                              83
+                         Annex : Case Studies – EC, Europe
+
+   Publication of additional EU Technical Documents
+   (1/2)
+• Documents supporting technical implementation of ICH E2B(R3) in EU:
+   o EU ICSR Implementation Guide (1st published in December 2014).
+   o EU ICSR Implementation Guide Business rules spreadsheet.
+   o EU Backwards Forwards Conversion (BFC) Element Mapping spreadsheet.
+   o EU Backwards Forwards Conversion Tool – Based on the ICH BFC tool it
+     includes the addition EU specific data fields.
+   o EU ICH E2B(R3) Code Lists – Provides the list of codes for EU specific data
+     fields.
+   o EU Reference Instance – An amended ICH reference instance that includes
+     the EU specific data fields.
+   o EU Example Instances – Additional example instances that should be used
+     for testing ICH E2B(R3) transmission to the EudraVigilance system.
+                                                                        84
+                          Annex : Case Studies – EC, Europe
+
+
+Publication of additional EU Technical Documents
+(2/2)
+• Dedicated EudraVigilance webpage at the EC, Europe corporate
+  website:
+  https://www.ema.europa.eu/en/human-regulatory/research-
+  development/pharmacovigilance/eudravigilance
+
+
+
+
+                                                                 85
+            Annex : Case Studies – EC, Europe
+
+
+Change management plan
+
+
+                   Q4 2015: publication of a change management
+                   plan as a starting point for stakeholders to develop
+                   their own internal plans up to the go live of ICH
+                   E2B(R3) in EU in November 2017:
+                   EudraVigilance stakeholder change management plan:
+                   https://www.ema.europa.eu/system/files/documents/regulatory-
+                   procedural-guideline/wc500196029_en.pdf
+
+
+
+
+                                                                                  86
+                         Annex : Case Studies – EC, Europe
+
+
+Implementation considerations
+• Implementation by stakeholders in EU required a legal basis mandating
+  electronic reporting and format.
+   o   Since not all stakeholders have the resources/business need to implement
+       advanced electronic systems for ICSR submissions (e.g., small volumes of
+       ICSR to be submitted) EC, Europe has developed an online reporting tool
+       (EVWEB – EudraVigilance Web application) to support these organisations.
+• Implementing ICH E2B(R3) in ’s Pharmacovigilance systems:
+  s needed to consider implementing a fully ICH E2B(R3) compliant system
+  or to use a backwards/forwards conversion tool in order to support the
+  processing of the ICH E2B(R3) format ICSRs and ACKs from
+  EudraVigilance.
+• Regardless of using EVWEB or their own systems, all stakeholders need to
+  understand and apply ICH E2B(R3) principles (e.g., seriousness at event
+  level, amendment reports, additional drug role characterisation, etc.).
+                                                                            87
+                         Annex : Case Studies – EC, Europe
+
+
+Stakeholder training (flexible training paths)
+• s were encouraged to familiarise themselves with the changes in order to be
+  ready for the changed EudraVigilance system.
+• Module based online training approach for all users
+  accessible through the EC, Europe website.
+• The online learning comprises the use of:
+    o   Information videos
+    o   Contextual help in EVWEB.
+    o   User Manuals.
+    o   Demo videos.
+    o   Competency assessments.
+• Limited face to face trainings based on a train the trainer approach.
+
+
+                                                                          88
+                            Annex : Case Studies – EC, Europe
+
+
+ Stakeholder testing with changed EV system
+ (1/4)
+Stakeholders were expected to carry out their own development and
+validation testing activities with EV test system before requesting quality
+assurance testing with EC, Europe. To support this activity a set of test
+files is available on the EC, Europe website (https://www.ema.europa.eu/en/human-
+regulatory/research-development/pharmacovigilance/eudravigilance/eudravigilance-electronic-
+reporting)
+
+
+A. Testing with MAHs
+MAHs were requested to complete any testing of their existing systems 3 to
+6 months prior to the new EV system going live, to give time for any issues
+to be addressed
+
+
+
+                                                                                       89
+                         Annex : Case Studies – EC, Europe
+
+
+Stakeholder testing with changed EV system
+(2/4)
+B. System testing for Pharmacovigilance database vendors &
+ Contract Research Organisations (CRO)
+ Vendors & CROs can perform testing for a specific version & build of their
+ system; EC, Europe will confirm if that precise version of the database
+ has passed testing.
+
+-   Full testing will NOT be required for individual s using that tested version and
+    configuration
+
+-   New/modified versions of the system may require (re-)testing:
+    If changes are made to the tested version and its configuration for a specific
+    and if these changes will affect the generation of the XML and/or its contents,
+    the normal testing process with EC, Europe will be required for that MAH
+
+
+                                                                                 90
+                      Annex : Case Studies – EC, Europe
+
+
+Stakeholder testing with changed EV system
+(3/4)
+C. EVWEB:
+A new version of this application was released to support ICH E2B(R3)
+format ICSRs data entry.
+An EV WEB test/training environment was also made available. For
+organisations using EVWEB no official testing with EC, Europe was required.
+Instead, they were requested to start training their staff 6 months in advance
+of the go-live of the new EV system, followed by regular refresher training at
+least 3 months and 2 weeks before go-live.
+
+
+
+
+                      Examples of built-in help in EV WEB              91
+                       Annex : Case Studies – EC, Europe
+
+
+   Stakeholder testing with changed EV system
+   (4/4)
+• Acknowledgements (ACKs)
+ Implementation and testing activities do not only need to take
+ into account ICSRs, but also ACKs
+
+
+• ESTRI Gateway for ICSR transmission:
+  o EC, Europe Gateway software solution remained the same,
+    however some stakeholders needed configuration changes to
+    support ICH E2B(R3) messages (ICSRs and ACKs)
+  o As only submissions of ICSRs to EudraVigilance are
+    considered as fulfilling the ’s legal obligations, s should ensure
+    that modifications to their submission systems are configured
+    and tested                                                      92
+                       Annex : Case Studies – EC, Europe
+
+
+Phasing out ICH E2B(R2)
+• Converting data from ICH E2B(R2) to ICH E2B(R3) format has implications
+  for data quality.
+• To fully benefit from the improved ICH E2B(R3) format, the EU medicines
+  regulatory network agreed on a date for its mandatory use.
+• Based on a stakeholder readiness survey done in 2018/2019 it was decided
+  in March 2020 to phase out ICH E2B(R2) messages and only accept ICH
+  E2B(R3) as from June 2022.
+
+
+
+
+                                                                     93
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan; ANVISA, Brazil)
+
+
+
+
+                                                                                                                      94
+                                               Annex : Case Studies – MHLW/PMDA, Japan
+
+
+   E2B(R3) Implementation Timeline in MHLW/PMDA, Japan
+
+
+IMPLEMENTATION            2012          PREPARATION OF                            TESTING
+                                                              2014-2015                            2016-2019
+WORKING GROUP                             REGIONAL IG
+                                                                            • System testing and               VOLUNTARY PERIOD
+ WG included staff                            17 Sep                          Industry Testing                      ENDS
+       from                             2013 Publication of                 • Published
+  MHLW/PMDA,                              MHLW/PMDA,                          updated Implemen                 MHLW/PMDA, Japan
+   Japan, Japan                              Japan’s                          tation Guide and                 only accept ICSRs in
+Industry (including                      Implementation                       regional technical               ICH E2B(R3) format
+     Vendor)                                  Guide                           specification
+
+
+                        TECHNICAL                       SYSTEM DEVELOPMENT                    PRODUCTION READY
+                      SPECIFICATION
+                                                         • MHLW/PMDA,                         • 1 Apr 2016
+                      Define regional                      Japan receiving tool                 MHLW/PMDA,
+                      extensions and                       customized with                      Japan started to
+                       specification                       regional extension                   accept ICSRs in ICH
+                                                           and Gateway setup.                   E2B(R3) format
+        2012                                    Sep      • Prepared for testing    2015         including             2019
+                                               2013        and updating                         regional extensions
+                                                           regional technical                 • Voluntary period
+                                                           specification                        ended Mar 2019
+
+
+                                                                                                                         95
+                                     Annex : Case Studies – MHLW/PMDA, Japan
+
+
+ Development of ICH E2B(R3) Guidebook (aka,
+ ICH E2B Green Book)*
+• Why “Green Book”?
+    o   Because its color of the cover is
+        green.
+
+• Developed by JPMA.
+    o Approx. 80 members involved in
+      E2B Green Book development.
+    o Reviewed by the authority
+      members.
+
+• Referred by not only industry,
+  but also system vendors.
+
+ *https://www.jpma.or.jp/information/evaluation/pv_navi/index.html             96
+                    Annex : Case Studies – MHLW/PMDA, Japan
+
+History of ICH E2B Guidebook (aka, ICH E2B Green
+Book)
+• Green Book for ICH E2B(R2)
+  o June 2003 : Preliminary version
+  o October 2003: 1st edition
+  o September 2004: 2nd edition
+  o July 2005: Draft of 3rd edition
+  o November 2006: 3rd edition
+  o April 2012: 4th edition
+
+• Green Book for ICH E2B(R3)
+  o September 2015: 1st edition
+  o June 2018: 2nd edition
+  o September 2022: 3rd edition
+
+
+                                                              97
+                        Annex : Case Studies – MHLW/PMDA, Japan
+
+
+ Main Contents of ICH E2B(R3) Green Book
+• Fundamentals on ICSR
+   o Definition and its grounds of medicinal product, investigational product,
+     ADR, adverse events (AE) and infections
+   o Related laws, ordinaries and notifications
+   o Scope of expedited reports and timeframes
+
+• ICH E2B(R3) elements and Japanese regional elements (J
+ elements)
+• Detailed explanations and related Q&As to each ICH E2B(R3)
+ element
+• Methods and procedure of ICSR reporting
+
+                                                                         98
+                             Annex : Case Studies – MHLW/PMDA, Japan
+
+
+Structure of E2B(R3) Green Book
+                                                  ICH E2B(R3) IG Japanese translation.
+
+
+                                                     Some MHLW/PMDA, Japan’s
+                                                     conformance rules also included
+                                                     additionally to ICH’s.
+
+
+                                                      Mandatory/optional for E2B
+                                                   Submission to MHLW/PMDA, Japan.
+
+
+                                                  Related notifications of MHLW/PMDA,
+                                                                  Japan.
+
+
+                                                    Q&A from MHLW/PMDA, Japan.
+
+
+
+                                                                               99
+                          Annex : Case Studies – MHLW/PMDA, Japan
+
+Collaboration between MHLW/PMDA, Japan and
+Industry
+• Starting the public meetings frequently since the Step 2 of ICH procedure.
+• Information sharing with system vendors.
+• Negotiating duration of transition time from ICH E2B(R2) to ICH E2B(R3).
+• Conducting the large-scale pilot test.
+• Providing the questions on the regional guidance from industry and
+  publishing the Q&A notification by MHLW/PMDA, Japan.
+• Proposal to set up the structural data in ICH E2B(R3) regional elements
+  instead of narrative description.
+    o   These are used to be described in narrative section in ICH E2B(R2).
+• Request to set up the testing environment.
+
+                                                                              100
+                      Annex : Case Studies – MHLW/PMDA, Japan
+
+
+FPMAJ ICH E2B(R3) Implementation Project
+• The Federation of Pharmaceutical Manufacturers’ Associations
+  of JAPAN (FPMAJ, “日薬連(NICHI-YAKU-REN)”)
+   o Japan Pharmaceutical Manufacturers Association, (JPMA, “製薬協（SEI-
+     YAKU-KYO)”, an establish member of ICH)
+   o Japan Generic Medicines Association (JGA)
+   o Japan Self-Medication Industry (JSMI)
+
+• Collaborating with
+   o PhRMA in Japan
+   o EFPIA in Japan
+
+
+
+
+                                                                101
+                        Annex : Case Studies – MHLW/PMDA, Japan
+
+
+Methods and Procedure of ICSR Reporting
+• MHLW/PMDA, Japan provides 2 electronic methods:
+   o EDI tool.
+   o Gateway (ICSR reception web site).
+      - Both systems provide acknowledgement within some seconds after receipt ICSR
+          files.
+
+• Most of pharmaceutical companies who report ICSR files daily/regularly are
+  using EDI tool.
+   o Gateway is usually used by companies for small number of ICSR reports.
+   o Or in emergency situation of EDI tools.
+
+• MHLW/PMDA, Japan also accepts to bring ICSR reports in PMDA window
+  directly.
+   o   MHLW/PMDA, Japan can accept paper form but mandatory simultaneous
+       submission of its ICSR file in general.
+
+
+                                                                               102
+                        Annex : Case Studies – MHLW/PMDA, Japan
+
+
+ Reference: Upgrade In-house Development ICSR
+ Reception System
+While exchanging opinions about ICH E2B(R3) introduction with
+pharmaceutical companies on a regular basis, a regulatory authority
+considered strategies on three major points:
+A. How to build a database for ICH E2B(R3)
+B. How to build a system for receiving ICH E2B(R3) ICSRs
+C. How to build submission methods for ICH E2B(R3)
+
+
+
+
+                                                                      103
+                       Annex : Case Studies – MHLW/PMDA, Japan
+
+
+Reference: A. How to build a database for ICH E2B(R3)
+
+                   ✓                                 ✘
+                                        Build a ICH E2B(R3) database
+       Combine with existing ICH         separately from existing ICH
+     E2B(R2) database to build one            E2B(R2) database.
+              database.
+                                       Reason: Large effort to maintain
+                                       two (2) databases.
+
+
+ • Considering the maintenance burden of the database, this regulatory
+   authority decided to construct single database.
+ • However, there were several issues to be resolved regarding data
+   conversion.
+
+                                                                          104
+                         Annex : Case Studies – MHLW/PMDA, Japan
+
+
+Issue: Data conversion from ICH E2B(R2) to ICH E2B(R3).
+• Align ICH E2B(R2) data type and length with ICH E2B(R3).
+   o   Example:
+    1.   Date data
+        - ICH E2B(R2) defines date format in each data element (e.g.,)
+           B.1.2.1b: CCYYMMDD
+           B.2.i.4b: 102 - Format CCYYMMDD, 203 - Format CCYYMMDDHHMM, 610
+           - Format CCYYMM, 602 - Format CCYY
+         - E2B(R3) defines common date format throughout the guideline,
+           i.e. CCYYMMDDhhmmss.UUUU[+/-ZZzz], and minimum precision of date
+           value in each data element e.g.,
+           D.2.1: minimum precision is the day (i.e., ‘CCYYMMDD’)
+           E.i.4: minimum precision is the year (i.e., ‘CCYY’)
+    2.    Boolean data type
+         - ICH E2B(R2) uses numbers, such as 1 = Yes, 2 = No, 3 = Unknown
+         - ICH E2B(R3) uses words (true, false) and Null Flavor
+
+                                                                            105
+                               Annex : Case Studies – MHLW/PMDA, Japan
+
+
+• Align ICH E2B(R2) data type and length with ICH E2B(R3)
+      o   Example
+  ICH E2B(R2)                                      ICH E2B(R3)
+  Date data type                                   Date data type
+  •   ICH E2B(R2) defines date format in each      •   ICH E2B(R3) defines common date format
+      data element (e.g.,)                             throughout the
+  •   B.1.2.1b: CCYYMMDD         WO22, Room 4493       guideline, i.e. CCYYMMDDhhmmss.UUUU[
+  •   B.2.i.4b:                                        +/-ZZzz], and minimum precision of date
+         102 - Format CCYYMMDD                        value in each data element e.g.,
+         203 - Format CCYYMMDDHHMM                •   D.2.1: minimum precision is the day (i.e.,
+         610 - Format CCYYMM                          ‘CCYYMMDD’)
+         602 - Format CCYY                        •   E.i.4: minimum precision is the year (i.e.,
+                                                       ‘CCYY’)
+
+  Boolean data type                                Boolean data type
+  •   ICH E2B(R2) uses numbers, such as 1 =        •   ICH E2B(R3) uses words (true, false) and
+      Yes, 2 = No, 3 = Unknown                         Null Flavor
+
+
+
+
+                                                                                             106
+                                     Annex : Case Studies – MHLW/PMDA, Japan
+
+      • Example :Drug(s) information (ICH E2B(R2): B.4, ICH E2B(R3): G.k)
+              ICH E2B(R2)                                              ICH E2B(R3)
+B.4                                                    G.k Drug(s) Information
+Proprietary medicinal       Drug A                     Medicinal Product Name or
+                                                                                         Drug A
+product name                                           Identifier
+Date of start of drug       2010/1/1
+Date of last                2010/1/30               G.k.4.r Dosage Information (repeat as necessary)
+Administration
+                                                    Date and Time of Start of Drug   2010/1/1
+Dose                        10 mg
+                                                    Date and Time of Last
+                                                                                     2010/1/30
+Indication for use in the   Hypertension            Administration
+case
+                                                    Dose                             10 mg
+Proprietary medicinal       Drug A
+product name                                        Date and Time of Start of Drug   2010/2/1
+                                                    Date and Time of Last
+Date of start of drug       2010/2/1                                                 2010/2/20
+                                                    Administration
+Date of last                2010/2/20               Dose                             10 mg
+Administration
+Dose                        20 mg                   G.k.7.r Indication for Use in Case (repeat as
+                                                    necessary)
+Indication for use in the   Hypertension                                                     107
+case                                                Indication                       Hypertension
+                              Annex : Case Studies – MHLW/PMDA, Japan
+
+
+Solution: Data conversion from ICH E2B(R2) to ICH E2B(R3)
+In order to minimize the burden of database maintenance while making it
+possible to simultaneously search ICH E2B(R2) and ICH E2B(R3) reports, this
+regulatory authority decided to create another database to store raw data and a
+database to store processed data.
+                          ICH                                        ICH
+                        E2B(R2)                                    E2B(R3)
+                         ICSRs                                      ICSRs
+
+
+
+                       ICH E2B(R2)                               ICH E2B(R3)
+                                        Data validation            reception
+                         reception
+                                      ACK file generation
+                          system                                    system
+
+
+
+                 ICH E2B(R2) DB for                           ICH E2B(R3) DB for
+                      raw data                                     raw data
+
+
+
+  Data conversion to
+                                                            DB for processed data
+ ICH E2B(R3) format                                                                 108
+                   Annex : Case Studies – MHLW/PMDA, Japan
+
+
+Reference: B. How to build an ICSR reception system
+for ICH E2B(R3)
+
+
+              ✓                                ✘
+  Build an ICH E2B(R3) reception    Combine with existing ICH
+  system separately from the ICH   E2B(R2) reception system to
+    E2B(R2) reception system       build single reception system
+
+                                   Reason: It is a lot of load to
+                                         convert data
+
+
+
+
+                                                                    109
+                   Annex : Case Studies – MHLW/PMDA, Japan
+
+
+Reference: C. How to build Submission methods for
+ICH E2B(R3)
+
+
+              ✓                                 ✘
+   Build ICH E2B(R3) submission     Combine with existing ICH
+     methods separately from      E2B(R2) submission methods to
+        existing ICH E2B(R2)       build one submission method
+        submission methods
+                                    Reason: It is a lot of load to
+                                          convert data
+
+
+
+
+                                                                     110
+Table of Contents
+ 1   Introduction
+
+
+
+             Key aspects for implementers
+     2       2.1 Regional requirements and Implementation Guides; 2.2 Transitioning from ICH E2B(R2) to ICH E2B(R3)
+
+
+
+         3     Regulatory authority implementation considerations
+
+
+
+         4     Industry implementation considerations
+
+
+
+     5       Focus on ISO/HL7 ICSR for assigning regional data elements
+
+
+
+ 6   Annex : Case Studies (FDA, United States; EC, Europe; MHLW/PMDA, Japan, ANVISA, Brazil)
+
+
+
+
+                                                                                                                      111
+                       Annex : Case Studies – ANVISA, Brazil
+
+ANVISA, Brazil new ICH member and ICH E2B
+implementation
+• Becoming an ICH member in 2018, as part of the commitment, ANVISA,
+  Brazil was expected to align itself with five ICH guidelines within five
+  years, which include ICH E2B.
+• Before 2018, Brazil was using two ICSR management systems, Notivisa,
+  by ANVISA, Brazil, and Periweb by the state of São Paulo (80% of local
+  MAH).
+• Both systems weren’t compatible or adaptable to E2B XML files, so Brazil
+  drove the implementation of ICH E2B with a new system.
+• ANVISA, Brazil sought market systems meeting health surveillance
+  product monitoring needs and identified VigiFlow as a feasible solution
+  already aligned with ICH E2B.
+• In July 2019, at WG/IG ICH E2B(R3) meeting, ANVISA, Brazil announced
+  the adoption of VigiFlow as the system for receiving and managing ICSRs
+  and implement ICH E2B(R2) and ICH E2B(R3).                         112
+                       Annex : Case Studies – ANVISA, Brazil
+
+
+What is VigiFlow?
+• VigiFlow is an ICSR management system based on the international ICH
+  E2B(R3) standard.
+• Only members of the WHO Programme for International Drug Monitoring
+  are eligible to use VigiFlow, as the system is developed and maintained
+  by the WHO collaborating centre for international drug monitoring,
+  Uppsala Monitoring Centre (UMC).
+• Out of the 160 WHO PIDM members, at the beginning of 2025, around
+  100 national regulatory agencies, NRAs, use VigiFlow for ICSR
+  management.
+• VigiFlow cannot offer customer specific configurations but ensures
+  compliance with EU regional requirements for the European NRAs that
+  exchange ICSRs with Eudravigilance.
+• The name “VigiMed” is used instead of VigiFlow when referring to its use
+  within the Brazilian regulatory system.                              113
+                       Annex : Case Studies – ANVISA, Brazil
+
+
+ICH E2B Implementation in Brazil
+• In 2018, VigiFlow system already had solutions for patients, healthcare
+  professionals and services, making necessary to let it available in
+  Portuguese for Brazil and improve user registration.
+• The solution was development by UMC with ANVISA, Brazil
+  collaboration at the requirement gathering process and the call for
+  MAH to conduct a pilot.
+• The eReporting Industry developed by UMC, called in Brazil as
+  VigiMed Empresas, is an add-on module to VigiFlow that allows
+  various actions for the submission and tracking of MAH’s ICSRs.
+• Off-the-shelf solution with low implementation costs and no installation
+  necessary.
+
+
+
+                                                                        114
+                                            Annex : Case Studies – ANVISA, Brazil
+
+  ICH E2B(R3) Implementation Milestones in
+  ANVISA, Brazil
+ANVISA, BRAZIL NEW
+  ICH MEMBER &
+     VIGIFLOW               2019                PILOT            Jul 2020           VIGIMED EMPRESAS          2024             PV RESOLUTION
+    ADOPTION                                                                       (eReporting Industry)                       AMENDMENT
+                                       Brazilian’s s (13)                               LAUNCHED                               IMPLEMETATION
+ Adopting VigiFlow                     enrolled in 3 pilots
+(=VigiMed) for ICSR                                                                • Public meeting to
+ data management,                      • ICH E2B XML                                 communicate                            VigiMed to only
+introducing ICH E2B                      compliance                                • Published Regional IG                 accept ICSRs in ICH
+ and M1 Guidelines                     • Manual entry form                         • started report ICSRs                    E2B(R3) format
+                                       • ICH E2B XML upload                          using ICH E2B
+
+
+
+                           SYSTEM                               NATIONAL                                 PV RESOLUTION
+                        DEVELOPMENT                            REGULATIONS                                AMENDMENT
+                                                                UPDATES IN
+                      eReporting Industry                         PLACE                               • Use of PMPID with
+                      developed by UMC                                                                  WHODrug C3,
+                      with ANVISA, Brazil                     Implementation of                         forcing ICH E2B(R3)
+                      collaborated at the                      ICH E2B, ICH E2C,                      • Regional IG update
+       2018               requirement           2020           ICH E2D, ICH E2E         Q4 2020       • Communications            Q1 2026
+                       gathering process                          and ICH M1                            and trainings starts
+
+
+
+
+                                                                                                                                      115
+                      Annex : Case Studies – ANVISA, Brazil
+
+
+Regional Consideration in ANVISA, Brazil
+• MAH’s registration by ANVISA, Brazil is required to use VigiMed
+  Empresas.
+• MAH can report both using manual data entry or ICH-compliant E2B
+  XML files.
+• The manual data entry supporting stakeholders who do not have ICH
+  E2B system:
+   o An electronic form is used to submit and save ICRS in ICH E2B XML R3
+     format.
+   o The initial XML needs to be saved to be uploaded when case follow-up is
+     needed, without re-typing.
+
+
+
+
+                                                                          116
+                      Annex : Case Studies – ANVISA, Brazil
+
+
+Regional Consideration in ANVISA, Brazil
+• ICH-compliant E2B xml files:
+   o Interface to import XML files in ICH E2B(R2) or ICH E2B (R3).
+   o ICH E2B(R2) format is converted into ICH E2B(R3) in VigiFlow.
+
+• MAH can initiate annulment, make alterations, and access the system's
+  file acknowledgment messages (ICH E2B(R3)).
+• The Gateway is not yet available.
+
+
+
+
+                                                                     117
+                                 Annex : Case Studies – ANVISA, Brazil
+
+
+ ANVISA, Brazil’s Regional IG Package
+Dedicated VigiMed Empresas webpage at the ANVISA, Brazil corporate
+website:
+https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/notificacoes/vigimed/vigimed-empresas
+                      Annex : Case Studies – ANVISA, Brazil
+
+
+Go-live strategy and phasing out ICH E2B(R2)
+In 2024, ANVISA, Brazil amended the Pharmacovigilance Resolution and
+Regional IG to make the use of MPID and EDQM mandatory, by using
+WHODrug C3 coding, enforcing the adoption of ICH E2B(R3).
+• Since 2022, MAHs have been advised to code medicinal products with
+  WHODrug.
+• The new rules will take effect on 21 March 2026, allowing a period for
+  testing and implementation.
+• VigiMed Empresas will only accept ICH E2B(R3) files uploads.
+• MAHs without ICH E2B(R3) systems will be able to continue using
+  manual entry to submit ICRS in ICH E2B(R3) format.
+
+
+
+
+                                                                      119
+                      Annex : Case Studies – ANVISA, Brazil
+
+
+Stakeholder testing
+Testing with MAH supported by ANVISA, Brazil:
+• Stakeholders are expected to carry out their own development and
+  validation testing activities and share some samples of XML files with
+  ANVISA, Brazil for testing before going into production.
+• Until ANVISA, Brazil approves the ICH E2B upload by the MAH, they
+  can use the manual entry.
+• Since April 2025, MAHs will have direct access to the test platform,
+  enabling them to perform validations during development, upgrades, or
+  when required by ANVISA, Brazil as per the terms of the Regional IG
+  Package.
+
+
+
+
+                                                                         120
+                     Annex : Case Studies – ANVISA, Brazil
+
+
+Stakeholder testing
+Support for vendors provided by UMC:
+• The WHODrug Vendor Programme is available and important support
+  for compliance with regional requirements.
+• Two Brazilian vendors had already made tests with UMC and are
+  providing solutions with ICH E2B(R3) and WHODrug.
+
+
+
+
+                                                                  121
+                       Annex : Case Studies – ANVISA, Brazil
+
+
+Stakeholder training and communication strategy
+• Stakeholder training is provided by Information videos, User Guides,
+  Webinars and eLearning materials.
+• Communications strategy includes:
+   •   Public consultation for the amendment of PV Resolution.
+   •   ANVISA, Brazil’s official channels for communication.
+   •   ANVISA, Brazil’s webinars.
+   •   VigiMed Empresas dedicated page.
+
+
+
+
+                                                                         122
+Contact
+• For any questions, please contact the ICH Secretariat:
+
+                    admin@ich.org
+
+
+
+
+                                                       123
+
